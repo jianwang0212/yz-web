@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27T11:04:42.722Z",
-    "cpu": 4.173294637074763,
-    "memoryBytes": 5589483520,
-    "totalTokens": 6276515516,
-    "todayTokens": 55002817,
-    "activeAgents": 28,
-    "estimatedCostUsd": 3095.9289867,
-    "agents": [
-      {
-        "agentId": "d54ac43ba0ff125a",
-        "processName": "codex",
-        "status": "idle",
-        "sessionId": "01a21cab-c6ea-7671-9336-453156c40d00",
-        "sessionTitle": "",
-        "workspaceLabel": "Docking2611",
-        "cpu": 0.21429640546203974,
-        "memoryBytes": 883097600,
-        "confidence": "high"
-      },
-      {
-        "agentId": "1e01128371dc4ef6",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.007581335733180615,
-        "memoryBytes": 198262784,
-        "confidence": "low"
-      },
-      {
-        "agentId": "3923a522eb4b47ff",
-        "processName": "node",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.0654833938416028,
-        "memoryBytes": 436994048,
-        "confidence": "low"
-      },
-      {
-        "agentId": "5446f51576c7036a",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.0019742668765990947,
-        "memoryBytes": 106954752,
-        "confidence": "low"
-      },
-      {
-        "agentId": "3096a5e13b5110cf",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.010460510027234464,
-        "memoryBytes": 215433216,
-        "confidence": "low"
-      },
-      {
-        "agentId": "8813dc8e2c318be5",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000011513243107884844,
-        "memoryBytes": 8454144,
-        "confidence": "low"
-      },
-      {
-        "agentId": "d7f7d07ea9f04dcc",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000005756654692824906,
-        "memoryBytes": 7962624,
-        "confidence": "low"
-      },
-      {
-        "agentId": "4153ca12c43726eb",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.7963640968960118,
-        "memoryBytes": 148832256,
-        "confidence": "low"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-27T11:11:33.105Z",
     "cpu": 4.174280283471894,
     "memoryBytes": 5583372288,
@@ -57019,6 +56920,105 @@
         "workspaceLabel": "/",
         "cpu": 0.5998707264455574,
         "memoryBytes": 112197632,
+        "confidence": "low"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-11-29T15:28:38.147Z",
+    "cpu": 3.891446308042405,
+    "memoryBytes": 3494559744,
+    "totalTokens": 6837476241,
+    "todayTokens": 11158518,
+    "activeAgents": 25,
+    "estimatedCostUsd": 2849.0496518400014,
+    "agents": [
+      {
+        "agentId": "8699a21ec39bb6a3",
+        "processName": "codex",
+        "status": "running",
+        "sessionId": "01a227e9-9194-7201-8610-0cdc83094cb8",
+        "sessionTitle": "你查一下? 线上还没换。看板管家 23:16 最后一次连上服务器时，线上模板还是旧的。之后它从你 Mac 连服务器，SSH 一握手就被断开，文件没传上去，也没有替换或发布。登录墙还在。它说不再连续重连，免得被限得更久。\n\n我让它等 10 分钟左右只试一次。连上后先核对线上还是不是原来那版，是的话只把那份 `template.html` 发出去。要是还连不上，我再跟你说，可能需要看一下服务器有没有把 Mac 的地址暂时封了。",
+        "workspaceLabel": "Docking2611",
+        "cpu": 0.23032469055734175,
+        "memoryBytes": 681836544,
+        "confidence": "high"
+      },
+      {
+        "agentId": "57fee0a4885475ed",
+        "processName": "codex",
+        "status": "idle",
+        "sessionId": "01a227ea-8a21-7e81-bd51-685cc933bd62",
+        "sessionTitle": null,
+        "workspaceLabel": null,
+        "cpu": 0.23032469055734175,
+        "memoryBytes": 681836544,
+        "confidence": "high"
+      },
+      {
+        "agentId": "4ac9a1a55d992ba9",
+        "processName": "codex",
+        "status": "idle",
+        "sessionId": "01a227e9-932e-7343-aa14-999d62dddd4f",
+        "sessionTitle": null,
+        "workspaceLabel": null,
+        "cpu": 0.23032469055734175,
+        "memoryBytes": 681836544,
+        "confidence": "high"
+      },
+      {
+        "agentId": "afd86e46503c72c1",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.001352077930292871,
+        "memoryBytes": 52854784,
+        "confidence": "low"
+      },
+      {
+        "agentId": "e0062b3eedbafba3",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.03703854073021488,
+        "memoryBytes": 168230912,
+        "confidence": "low"
+      },
+      {
+        "agentId": "cdc4287f3c273985",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.004397693851568103,
+        "memoryBytes": 36880384,
+        "confidence": "low"
+      },
+      {
+        "agentId": "dc7a9bcefa47919c",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.006577081955000084,
+        "memoryBytes": 53035008,
+        "confidence": "low"
+      },
+      {
+        "agentId": "81a0849505553d0d",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.0012870687446129476,
+        "memoryBytes": 90767360,
         "confidence": "low"
       }
     ]
