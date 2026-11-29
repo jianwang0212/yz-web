@@ -1,55 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-11-29T15:28:38.147Z",
+  "syncedAt": "2026-11-29T15:34:00.061Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 25,
-    "todayTokens": 11158518,
-    "weekTokens": 942514075,
-    "totalTokens": 6837476241,
-    "estimatedCostUsd": 2849.0496518400014,
-    "cpu": 3.891446308042405,
-    "memoryBytes": 3494559744
+    "activeAgents": 22,
+    "todayTokens": 12447623,
+    "weekTokens": 943803180,
+    "totalTokens": 6838765346,
+    "estimatedCostUsd": 2849.306977040001,
+    "cpu": 3.8932659210831715,
+    "memoryBytes": 3429728256
   },
   "agents": [
-    {
-      "agentId": "8699a21ec39bb6a3",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a227e9-9194-7201-8610-0cdc83094cb8",
-      "sessionTitle": "你查一下? 线上还没换。看板管家 23:16 最后一次连上服务器时，线上模板还是旧的。之后它从你 Mac 连服务器，SSH 一握手就被断开，文件没传上去，也没有替换或发布。登录墙还在。它说不再连续重连，免得被限得更久。\n\n我让它等 10 分钟左右只试一次。连上后先核对线上还是不是原来那版，是的话只把那份 `template.html` 发出去。要是还连不上，我再跟你说，可能需要看一下服务器有没有把 Mac 的地址暂时封了。",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.23032469055734175,
-      "memoryBytes": 681836544,
-      "confidence": "high"
-    },
-    {
-      "agentId": "57fee0a4885475ed",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a227ea-8a21-7e81-bd51-685cc933bd62",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.23032469055734175,
-      "memoryBytes": 681836544,
-      "confidence": "high"
-    },
-    {
-      "agentId": "4ac9a1a55d992ba9",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a227e9-932e-7343-aa14-999d62dddd4f",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.23032469055734175,
-      "memoryBytes": 681836544,
-      "confidence": "high"
-    },
     {
       "agentId": "afd86e46503c72c1",
       "processName": "Codex (Aperitif Renderer)",
@@ -57,7 +24,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.001352077930292871,
+      "cpu": 0.0013565310661387763,
       "memoryBytes": 52854784,
       "confidence": "low"
     },
@@ -68,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.03703854073021488,
+      "cpu": 0.03697528612862328,
       "memoryBytes": 168230912,
       "confidence": "low"
     },
@@ -79,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004397693851568103,
-      "memoryBytes": 36880384,
+      "cpu": 0.00440093457425259,
+      "memoryBytes": 36683776,
       "confidence": "low"
     },
     {
@@ -90,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.006577081955000084,
-      "memoryBytes": 53035008,
+      "cpu": 0.006581977812186093,
+      "memoryBytes": 52920320,
       "confidence": "low"
     },
     {
@@ -101,8 +68,41 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0012870687446129476,
+      "cpu": 0.0012904725919897692,
       "memoryBytes": 90767360,
+      "confidence": "low"
+    },
+    {
+      "agentId": "8813dc8e2c318be5",
+      "processName": "browser_crashpad_handler",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.000005514624784929633,
+      "memoryBytes": 8372224,
+      "confidence": "low"
+    },
+    {
+      "agentId": "d7f7d07ea9f04dcc",
+      "processName": "browser_crashpad_handler",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.0000027573199952574096,
+      "memoryBytes": 7831552,
+      "confidence": "low"
+    },
+    {
+      "agentId": "4153ca12c43726eb",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.5997915466083585,
+      "memoryBytes": 118407168,
       "confidence": "low"
     }
   ],
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-11-29T15:28:41.199Z"
+  "receivedAt": "2026-11-29T15:34:02.905Z"
 }
