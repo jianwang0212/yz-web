@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-11-30T15:09:32.914Z",
+  "syncedAt": "2026-11-30T15:14:55.013Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 24,
-    "todayTokens": 26006789,
-    "weekTokens": 936679198,
-    "totalTokens": 6864772135,
-    "estimatedCostUsd": 2885.4531278400013,
-    "cpu": 3.704347186743464,
-    "memoryBytes": 3788963840
+    "activeAgents": 22,
+    "todayTokens": 27911219,
+    "weekTokens": 938583628,
+    "totalTokens": 6866676565,
+    "estimatedCostUsd": 2887.761411840001,
+    "cpu": 3.513181371891636,
+    "memoryBytes": 3770417152
   },
   "agents": [
+    {
+      "agentId": "b059bea1516218b5",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a22c9e-bf56-7380-b8ab-e8ab4788718a",
+      "sessionTitle": "查一下跟 max 最近的聊天记录, 中金所的规模从多少到 311w?",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.2076142721277365,
+      "memoryBytes": 773898240,
+      "confidence": "high"
+    },
     {
       "agentId": "afd86e46503c72c1",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,30 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0014499803992877622,
+      "cpu": 0.0014477785794792713,
       "memoryBytes": 52527104,
-      "confidence": "low"
-    },
-    {
-      "agentId": "983761fa8e15b251",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.2,
-      "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "e7c88948c56f1283",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -57,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.030597275585050647,
-      "memoryBytes": 167247872,
+      "cpu": 0.030578467549381375,
+      "memoryBytes": 167297024,
       "confidence": "low"
     },
     {
@@ -68,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004873228174199049,
+      "cpu": 0.004871083919772155,
       "memoryBytes": 36667392,
       "confidence": "low"
     },
@@ -79,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.007068443961647845,
+      "cpu": 0.007067404047558054,
       "memoryBytes": 53526528,
       "confidence": "low"
     },
@@ -90,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0013464973556504244,
+      "cpu": 0.0013486989136560624,
       "memoryBytes": 90472448,
       "confidence": "low"
     },
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0000044682253326035235,
+      "cpu": 0.000004465013272251952,
       "memoryBytes": 8372224,
+      "confidence": "low"
+    },
+    {
+      "agentId": "d7f7d07ea9f04dcc",
+      "processName": "browser_crashpad_handler",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.000002232511620222983,
+      "memoryBytes": 7831552,
       "confidence": "low"
     }
   ],
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-11-30T15:09:35.863Z"
+  "receivedAt": "2026-11-30T15:14:57.834Z"
 }
