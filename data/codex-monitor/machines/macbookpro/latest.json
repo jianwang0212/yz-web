@@ -1,42 +1,53 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-01T04:16:09.283Z",
+  "syncedAt": "2026-12-01T04:21:31.202Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 27,
-    "todayTokens": 188839897,
-    "weekTokens": 1108278063,
-    "totalTokens": 7076646181,
-    "estimatedCostUsd": 2974.769068920001,
-    "cpu": 10.18649348461755,
-    "memoryBytes": 5214830592
+    "activeAgents": 30,
+    "todayTokens": 190387060,
+    "weekTokens": 1109825226,
+    "totalTokens": 7078193344,
+    "estimatedCostUsd": 2977.118539720001,
+    "cpu": 11.039965723103515,
+    "memoryBytes": 5237407744
   },
   "agents": [
     {
-      "agentId": "2a1ba37c51bd4424",
+      "agentId": "c9ce6ca728864345",
       "processName": "codex",
-      "status": "running",
-      "sessionId": "01a22f66-3504-7a91-bc73-e66dd3cc4678",
-      "sessionTitle": "给我一个概述: [https://www.xiaoyuzhoufm.com/episode/6b03752e490afb36cfc9a73a?s=eyJ1IjoiNjE2ZDZhMzRlMGY1ZTcyM2JiZTE2NDQ3In0%3D](https://www.xiaoyuzhoufm.com/episode/6b03752e490afb36cfc9a73a?s=eyJ1IjoiNjE2ZDZhMzRlMGY1ZTcyM2JiZTE2NDQ3In0%3D)",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.7233743957586152,
-      "memoryBytes": 1095270400,
+      "status": "idle",
+      "sessionId": "01a22fd4-4509-75f0-99f8-6e51c1de5b79",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 1.7028445390933982,
+      "memoryBytes": 1106509824,
       "confidence": "high"
     },
     {
-      "agentId": "036f614ea2ec64fc",
+      "agentId": "8d617f449b54409e",
       "processName": "codex",
       "status": "idle",
-      "sessionId": "01a22f71-3eaa-7ae0-9cc0-a5073811e77c",
-      "sessionTitle": "Guardian review",
+      "sessionId": "01a22fd4-4516-78f3-9597-c75c35fcf640",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 1.7028445390933982,
+      "memoryBytes": 1106509824,
+      "confidence": "high"
+    },
+    {
+      "agentId": "2a1ba37c51bd4424",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": "01a22f66-3504-7a91-bc73-e66dd3cc4678",
+      "sessionTitle": "给我一个概述: [https://www.xiaoyuzhoufm.com/episode/6b03752e490afb36cfc9a73a?s=eyJ1IjoiNjE2ZDZhMzRlMGY1ZTcyM2JiZTE2NDQ3In0%3D](https://www.xiaoyuzhoufm.com/episode/6b03752e490afb36cfc9a73a?s=eyJ1IjoiNjE2ZDZhMzRlMGY1ZTcyM2JiZTE2NDQ3In0%3D)",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.7233743957586152,
-      "memoryBytes": 1095270400,
+      "cpu": 1.7028445390933982,
+      "memoryBytes": 1106509824,
       "confidence": "high"
     },
     {
@@ -46,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004287496102276271,
+      "cpu": 0.004182509505703422,
       "memoryBytes": 12648448,
       "confidence": "low"
     },
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.9197068911755535,
-      "memoryBytes": 148733952,
+      "cpu": 0.8977186311787072,
+      "memoryBytes": 149454848,
       "confidence": "low"
     },
     {
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.17196757093857187,
-      "memoryBytes": 98762752,
+      "cpu": 0.1704942965779468,
+      "memoryBytes": 98844672,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.005846585594013096,
+      "cpu": 0.005855513307984791,
       "memoryBytes": 46399488,
-      "confidence": "low"
-    },
-    {
-      "agentId": "7f9559cf6fb48893",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.5334840570671241,
-      "memoryBytes": 168689664,
       "confidence": "low"
     }
   ],
@@ -144,10 +144,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 111334063,
-      "inputTokens": 2493861,
-      "outputTokens": 568842,
-      "costUSD": 156.6255724
+      "totalTokens": 112799574,
+      "inputTokens": 2541656,
+      "outputTokens": 578046,
+      "costUSD": 158.97223440000002
     }
   ],
   "health": {
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-01T04:16:12.137Z"
+  "receivedAt": "2026-12-01T04:21:34.032Z"
 }
