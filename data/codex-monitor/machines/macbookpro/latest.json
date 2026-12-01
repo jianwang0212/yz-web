@@ -1,33 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-01T04:00:02.708Z",
+  "syncedAt": "2026-12-01T04:05:24.934Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 25,
+    "activeAgents": 27,
     "todayTokens": 187274066,
     "weekTokens": 1106712232,
     "totalTokens": 7075080350,
     "estimatedCostUsd": 2973.155073760001,
-    "cpu": 8.769594374855316,
-    "memoryBytes": 5204525056
+    "cpu": 8.562593836947691,
+    "memoryBytes": 5212471296
   },
   "agents": [
-    {
-      "agentId": "5a9694655882d7fc",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a227e9-9194-7201-8610-0cdc83094cb8",
-      "sessionTitle": "你查一下? 线上还没换。看板管家 23:16 最后一次连上服务器时，线上模板还是旧的。之后它从你 Mac 连服务器，SSH 一握手就被断开，文件没传上去，也没有替换或发布。登录墙还在。它说不再连续重连，免得被限得更久。\n\n我让它等 10 分钟左右只试一次。连上后先核对线上还是不是原来那版，是的话只把那份 `template.html` 发出去。要是还连不上，我再跟你说，可能需要看一下服务器有没有把 Mac 的地址暂时封了。",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.850505902192243,
-      "memoryBytes": 1092485120,
-      "confidence": "high"
-    },
     {
       "agentId": "05e2dd84eac33e43",
       "processName": "browser_crashpad_handler",
@@ -35,7 +24,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0046366548642724666,
+      "cpu": 0.004514116874589626,
       "memoryBytes": 12648448,
       "confidence": "low"
     },
@@ -57,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.9922441409543079,
-      "memoryBytes": 154484736,
+      "cpu": 0.9674162836506895,
+      "memoryBytes": 154533888,
       "confidence": "low"
     },
     {
@@ -68,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.1762771876580678,
-      "memoryBytes": 98910208,
+      "cpu": 0.17481943532501643,
+      "memoryBytes": 98566144,
       "confidence": "low"
     },
     {
@@ -79,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.005901197099983139,
-      "memoryBytes": 46383104,
+      "cpu": 0.005909389363099146,
+      "memoryBytes": 46415872,
       "confidence": "low"
     },
     {
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.5479301913835258,
-      "memoryBytes": 165593088,
+      "cpu": 0.5423130591808257,
+      "memoryBytes": 165986304,
       "confidence": "low"
     },
     {
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0051429053199561585,
+      "cpu": 0.005006976935073463,
       "memoryBytes": 94453760,
+      "confidence": "low"
+    },
+    {
+      "agentId": "db6b33a837f524d6",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "running",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 4.050233932528934,
+      "memoryBytes": 861356032,
       "confidence": "low"
     }
   ],
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-01T04:00:05.747Z"
+  "receivedAt": "2026-12-01T04:05:27.944Z"
 }
