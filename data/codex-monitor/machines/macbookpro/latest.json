@@ -1,44 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-01T03:43:53.254Z",
+  "syncedAt": "2026-12-01T03:49:17.110Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 26,
-    "todayTokens": 186307255,
-    "weekTokens": 1105745421,
-    "totalTokens": 7074113539,
-    "estimatedCostUsd": 2972.066771760001,
-    "cpu": 9.463032290218006,
-    "memoryBytes": 5389664256
+    "activeAgents": 27,
+    "todayTokens": 186788923,
+    "weekTokens": 1106227089,
+    "totalTokens": 7074595207,
+    "estimatedCostUsd": 2972.635179760001,
+    "cpu": 9.221669486827183,
+    "memoryBytes": 5375950848
   },
   "agents": [
-    {
-      "agentId": "2a1ba37c51bd4424",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a22f66-3504-7a91-bc73-e66dd3cc4678",
-      "sessionTitle": "给我一个概述: [https://www.xiaoyuzhoufm.com/episode/6b03752e490afb36cfc9a73a?s=eyJ1IjoiNjE2ZDZhMzRlMGY1ZTcyM2JiZTE2NDQ3In0%3D](https://www.xiaoyuzhoufm.com/episode/6b03752e490afb36cfc9a73a?s=eyJ1IjoiNjE2ZDZhMzRlMGY1ZTcyM2JiZTE2NDQ3In0%3D)",
-      "workspaceLabel": "Docking2611",
-      "cpu": 2.0032139577594124,
-      "memoryBytes": 1125990400,
-      "confidence": "high"
-    },
-    {
-      "agentId": "036f614ea2ec64fc",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a22f71-3eaa-7ae0-9cc0-a5073811e77c",
-      "sessionTitle": "Guardian review",
-      "workspaceLabel": "Docking2611",
-      "cpu": 2.0032139577594124,
-      "memoryBytes": 1125990400,
-      "confidence": "high"
-    },
     {
       "agentId": "05e2dd84eac33e43",
       "processName": "browser_crashpad_handler",
@@ -46,8 +24,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.005049577671685641,
-      "memoryBytes": 20480000,
+      "cpu": 0.00490414623272403,
+      "memoryBytes": 20758528,
       "confidence": "low"
     },
     {
@@ -68,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 1.067572530297466,
-      "memoryBytes": 142344192,
+      "cpu": 1.0460098082924654,
+      "memoryBytes": 142327808,
       "confidence": "low"
     },
     {
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.1802240176276166,
-      "memoryBytes": 100581376,
+      "cpu": 0.17833259028087384,
+      "memoryBytes": 100679680,
       "confidence": "low"
     },
     {
@@ -90,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.006059493206022769,
-      "memoryBytes": 46432256,
+      "cpu": 0.005974141774409273,
+      "memoryBytes": 46415872,
       "confidence": "low"
     },
     {
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.5702873932604903,
-      "memoryBytes": 177831936,
+      "cpu": 0.5609060103442126,
+      "memoryBytes": 177815552,
+      "confidence": "low"
+    },
+    {
+      "agentId": "195d046805fdc3a9",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.005261280542179419,
+      "memoryBytes": 94322688,
+      "confidence": "low"
+    },
+    {
+      "agentId": "db6b33a837f524d6",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "running",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 4.336276083467094,
+      "memoryBytes": 941490176,
       "confidence": "low"
     }
   ],
@@ -144,10 +144,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 108904541,
-      "inputTokens": 2489426,
-      "outputTokens": 564491,
-      "costUSD": 153.94293640000004
+      "totalTokens": 109386209,
+      "inputTokens": 2490712,
+      "outputTokens": 566025,
+      "costUSD": 154.51134440000004
     }
   ],
   "health": {
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-01T03:43:56.623Z"
+  "receivedAt": "2026-12-01T03:49:20.057Z"
 }
