@@ -1,33 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-02T16:32:25.465Z",
+  "syncedAt": "2026-12-02T16:37:49.675Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 36,
-    "todayTokens": 36896666,
-    "weekTokens": 1630169177,
-    "totalTokens": 7851681876,
-    "estimatedCostUsd": 3596.9126615200016,
-    "cpu": 3.7723896935462293,
-    "memoryBytes": 6964559872
+    "activeAgents": 37,
+    "todayTokens": 38931370,
+    "weekTokens": 1632203881,
+    "totalTokens": 7853716580,
+    "estimatedCostUsd": 3597.2455095200016,
+    "cpu": 3.777525196438058,
+    "memoryBytes": 6947766272
   },
   "agents": [
-    {
-      "agentId": "b2f8acd7cc721179",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a23599-40bf-7091-a8d3-a6d084e24524",
-      "sessionTitle": "在现在的 notion 里面; 对于个股. 我有没有可能每一个个股都有一个预测, 每天一个. \\* 并且是有结论的: 直接给我一条分布曲线是最好的.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.6192146498281044,
-      "memoryBytes": 1005813760,
-      "confidence": "high"
-    },
     {
       "agentId": "05e2dd84eac33e43",
       "processName": "browser_crashpad_handler",
@@ -35,7 +24,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0005578683849012921,
+      "cpu": 0.0005566107968579321,
       "memoryBytes": 9568256,
       "confidence": "low"
     },
@@ -57,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.3689183629352245,
-      "memoryBytes": 132481024,
+      "cpu": 0.37237262309795655,
+      "memoryBytes": 132399104,
       "confidence": "low"
     },
     {
@@ -68,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.14948083373430124,
-      "memoryBytes": 106053632,
+      "cpu": 0.14955436348076562,
+      "memoryBytes": 106004480,
       "confidence": "low"
     },
     {
@@ -79,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.006011031847311423,
+      "cpu": 0.006011396606065666,
       "memoryBytes": 46809088,
       "confidence": "low"
     },
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.36095730882414473,
-      "memoryBytes": 187629568,
+      "cpu": 0.3610411477394487,
+      "memoryBytes": 188956672,
       "confidence": "low"
     },
     {
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0022593827143275545,
+      "cpu": 0.0022542894117974477,
       "memoryBytes": 96452608,
+      "confidence": "low"
+    },
+    {
+      "agentId": "db6b33a837f524d6",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 1.7506783741285503,
+      "memoryBytes": 994033664,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 635110334,
-      "inputTokens": 8725802,
-      "outputTokens": 1982100,
-      "costUSD": 346.19270680000005
+      "totalTokens": 637145038,
+      "inputTokens": 8753368,
+      "outputTokens": 1989878,
+      "costUSD": 346.52555480000007
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-02T16:32:28.203Z"
+  "receivedAt": "2026-12-02T16:37:52.547Z"
 }
