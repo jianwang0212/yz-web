@@ -1,33 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-02T07:25:20.904Z",
+  "syncedAt": "2026-12-02T07:30:43.128Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 30,
-    "todayTokens": 87873809,
-    "weekTokens": 1063256987,
-    "totalTokens": 7181501493,
-    "estimatedCostUsd": 3415.5684123200017,
-    "cpu": 5.715165016853192,
-    "memoryBytes": 5414322176
+    "activeAgents": 26,
+    "todayTokens": 89470501,
+    "weekTokens": 1064853679,
+    "totalTokens": 7183098185,
+    "estimatedCostUsd": 3416.6462859200014,
+    "cpu": 2.9198923665639476,
+    "memoryBytes": 5337792512
   },
   "agents": [
-    {
-      "agentId": "b2f8acd7cc721179",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a23599-40bf-7091-a8d3-a6d084e24524",
-      "sessionTitle": "在现在的 notion 里面; 对于个股. 我有没有可能每一个个股都有一个预测, 每天一个. \\* 并且是有结论的: 直接给我一条分布曲线是最好的.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.40340215415502323,
-      "memoryBytes": 1185464320,
-      "confidence": "high"
-    },
     {
       "agentId": "daed853b97d68298",
       "processName": "codex",
@@ -35,19 +24,8 @@
       "sessionId": "01a22d16-c804-7891-bbd4-6a6b12cb364e",
       "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-7ea4267c-85fb-442e-8a8b-4b25204340b2.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-7ea4267c-85fb-442e-8a8b-4b25204340b2.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:\n根据[http://127.0.0.1:18780/index.html?account=max-fund&view=1&tab=dashboard](http://127.0.0.1:18780/index.html?account=max-fund\\&view=1\\&tab=dashboard) 这个里面的我用 gemni 更新完的去发布到线上的; [https://thisisyz.com/projects/broker-dashboard/?account=paper&tab=overview](https://thisisyz.com/projects/broker-dashboard/?account=paper\\&tab=overview) 确保字体大小一致;  采集完整; 你自己再复查一次.",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.40340215415502323,
-      "memoryBytes": 1185464320,
-      "confidence": "high"
-    },
-    {
-      "agentId": "ceae3f8568a04209",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a23579-55cf-79f1-b030-1f6deaaa5974",
-      "sessionTitle": "Guardian review",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.40340215415502323,
-      "memoryBytes": 1185464320,
+      "cpu": 0.40422001803426505,
+      "memoryBytes": 1173684224,
       "confidence": "high"
     },
     {
@@ -57,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00072346467231572,
+      "cpu": 0.0007213575949937783,
       "memoryBytes": 12419072,
       "confidence": "low"
     },
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.17432785610287668,
-      "memoryBytes": 140345344,
+      "cpu": 0.17464067374799372,
+      "memoryBytes": 140312576,
       "confidence": "low"
     },
     {
@@ -90,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.1441322493420993,
-      "memoryBytes": 103661568,
+      "cpu": 0.14427151899875565,
+      "memoryBytes": 103596032,
       "confidence": "low"
     },
     {
@@ -101,18 +79,40 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0060951898642599405,
+      "cpu": 0.006095471677697427,
       "memoryBytes": 45858816,
+      "confidence": "low"
+    },
+    {
+      "agentId": "7f9559cf6fb48893",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.3333152992308455,
+      "memoryBytes": 198524928,
+      "confidence": "low"
+    },
+    {
+      "agentId": "195d046805fdc3a9",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.002227211657243848,
+      "memoryBytes": 96960512,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.1-sol",
-      "totalTokens": 3543493053,
-      "inputTokens": 63955707,
-      "outputTokens": 11403074,
-      "costUSD": 850.1008654000005
+      "totalTokens": 3544661919,
+      "inputTokens": 63960449,
+      "outputTokens": 11414430,
+      "costUSD": 850.5207270000005
     },
     {
       "model": "gpt-5.6-sol",
@@ -144,10 +144,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 151221582,
-      "inputTokens": 3996362,
-      "outputTokens": 760324,
-      "costUSD": 215.30883680000005
+      "totalTokens": 151649408,
+      "inputTokens": 3999763,
+      "outputTokens": 764397,
+      "costUSD": 215.96684880000004
     }
   ],
   "health": {
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-02T07:25:23.889Z"
+  "receivedAt": "2026-12-02T07:30:46.183Z"
 }
