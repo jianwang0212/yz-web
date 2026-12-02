@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-02T11:52:08.455Z",
+  "syncedAt": "2026-12-02T11:57:37.686Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 35,
-    "todayTokens": 481946550,
-    "weekTokens": 1457329728,
-    "totalTokens": 7575574234,
-    "estimatedCostUsd": 3535.2935835200014,
-    "cpu": 3.3561704955263054,
-    "memoryBytes": 6276775936
+    "activeAgents": 33,
+    "todayTokens": 484675071,
+    "weekTokens": 1460058249,
+    "totalTokens": 7578302755,
+    "estimatedCostUsd": 3535.7667487200015,
+    "cpu": 3.3443995182046975,
+    "memoryBytes": 6233128960
   },
   "agents": [
     {
@@ -24,30 +24,8 @@
       "sessionId": "01a23599-40bf-7091-a8d3-a6d084e24524",
       "sessionTitle": "在现在的 notion 里面; 对于个股. 我有没有可能每一个个股都有一个预测, 每天一个. \\* 并且是有结论的: 直接给我一条分布曲线是最好的.",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.5734419313809911,
-      "memoryBytes": 1123532800,
-      "confidence": "high"
-    },
-    {
-      "agentId": "faf5964336c97a32",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a23570-540c-7c60-86b8-a90982f923f1",
-      "sessionTitle": "查一下[https://thisisyz.com/projects/broker-dashboard/?account=paper&tab=strategy-detail&desk-view=wheel](https://thisisyz.com/projects/broker-dashboard/?account=paper\\&tab=strategy-detail\\&desk-view=wheel) 为什么这么慢?",
-      "workspaceLabel": "Tiger-renew",
-      "cpu": 0.5734419313809911,
-      "memoryBytes": 1123532800,
-      "confidence": "high"
-    },
-    {
-      "agentId": "82bec26bc263fbbe",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a23570-ce04-7691-8b05-025526e29ce6",
-      "sessionTitle": "Guardian review",
-      "workspaceLabel": "Tiger-renew",
-      "cpu": 0.5734419313809911,
-      "memoryBytes": 1123532800,
+      "cpu": 0.574237063769098,
+      "memoryBytes": 1096941568,
       "confidence": "high"
     },
     {
@@ -57,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0006319864122921357,
+      "cpu": 0.0006303530765169841,
       "memoryBytes": 9568256,
       "confidence": "low"
     },
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.19665047201485167,
-      "memoryBytes": 129433600,
+      "cpu": 0.1962131538928242,
+      "memoryBytes": 129548288,
       "confidence": "low"
     },
     {
@@ -90,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.14710273729114826,
-      "memoryBytes": 104136704,
+      "cpu": 0.14699833744376067,
+      "memoryBytes": 104267776,
       "confidence": "low"
     },
     {
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.006019670577082593,
-      "memoryBytes": 46137344,
+      "cpu": 0.006011992467280736,
+      "memoryBytes": 46219264,
+      "confidence": "low"
+    },
+    {
+      "agentId": "7f9559cf6fb48893",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.3590677004538578,
+      "memoryBytes": 200671232,
+      "confidence": "low"
+    },
+    {
+      "agentId": "195d046805fdc3a9",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.0023559631870902673,
+      "memoryBytes": 96092160,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 359679917,
-      "inputTokens": 6342698,
-      "outputTokens": 1297795,
-      "costUSD": 284.995576
+      "totalTokens": 362408438,
+      "inputTokens": 6378258,
+      "outputTokens": 1311204,
+      "costUSD": 285.4687412
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-02T11:52:11.768Z"
+  "receivedAt": "2026-12-02T11:57:42.561Z"
 }
