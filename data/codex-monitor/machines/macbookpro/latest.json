@@ -1,64 +1,42 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-03T17:09:07.310Z",
+  "syncedAt": "2026-12-03T17:14:27.119Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 17,
-    "todayTokens": 33273903,
-    "weekTokens": 1539825788,
-    "totalTokens": 8081195721,
-    "estimatedCostUsd": 3795.489403520002,
-    "cpu": 5.841852219913013,
-    "memoryBytes": 2105442304
+    "activeAgents": 15,
+    "todayTokens": 35945434,
+    "weekTokens": 1542497319,
+    "totalTokens": 8083867252,
+    "estimatedCostUsd": 3800.3036895200016,
+    "cpu": 7.91982898548953,
+    "memoryBytes": 2134663168
   },
   "agents": [
     {
-      "agentId": "a4f12f2916744e1a",
+      "agentId": "88cd46a56b3b3355",
       "processName": "codex",
-      "status": "idle",
+      "status": "running",
       "sessionId": null,
       "sessionTitle": null,
-      "workspaceLabel": "forecast-ledger",
-      "cpu": 1.013179571663921,
-      "memoryBytes": 292896768,
+      "workspaceLabel": "broker-dashboard-replayfix2-20261204",
+      "cpu": 2.45,
+      "memoryBytes": 330571776,
       "confidence": "low"
     },
     {
-      "agentId": "69e8b18221ddc42a",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4079616,
-      "confidence": "low"
-    },
-    {
-      "agentId": "5f5dae8d9d102c50",
+      "agentId": "c45b158abb472a1d",
       "processName": "ssh",
       "status": "running",
       "sessionId": null,
       "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 2.3333333333333335,
-      "memoryBytes": 5193728,
-      "confidence": "low"
-    },
-    {
-      "agentId": "a2391d06e8abae2d",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
+      "cpu": 3,
+      "memoryBytes": 4521984,
       "confidence": "low"
     },
     {
@@ -68,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000051743764876332405,
+      "cpu": 0.00005089835598310175,
       "memoryBytes": 8093696,
       "confidence": "low"
     },
@@ -79,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000051746442432082794,
+      "cpu": 0.00005090094675760969,
       "memoryBytes": 7946240,
       "confidence": "low"
     },
@@ -90,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.12610608020698577,
+      "cpu": 0.12424921103532525,
       "memoryBytes": 110166016,
       "confidence": "low"
     },
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08310478654592496,
+      "cpu": 0.0830194441616614,
       "memoryBytes": 75366400,
+      "confidence": "low"
+    },
+    {
+      "agentId": "53fae700126646c6",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.004682887101700091,
+      "memoryBytes": 42090496,
+      "confidence": "low"
+    },
+    {
+      "agentId": "2bf003687b820ebc",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.24681804296914778,
+      "memoryBytes": 157679616,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 738270505,
-      "inputTokens": 11363221,
-      "outputTokens": 2488724,
-      "costUSD": 447.55028759999993
+      "totalTokens": 740942036,
+      "inputTokens": 11460860,
+      "outputTokens": 2514520,
+      "costUSD": 452.3645735999999
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-03T17:09:10.329Z"
+  "receivedAt": "2026-12-03T17:14:29.857Z"
 }
