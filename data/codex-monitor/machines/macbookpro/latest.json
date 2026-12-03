@@ -1,22 +1,44 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-03T00:38:04.185Z",
+  "syncedAt": "2026-12-03T00:43:29.048Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 37,
-    "todayTokens": 72318110,
-    "weekTokens": 1665590621,
-    "totalTokens": 7887103320,
-    "estimatedCostUsd": 3605.2371577200015,
-    "cpu": 4.1490677277889025,
-    "memoryBytes": 7118471168
+    "activeAgents": 39,
+    "todayTokens": 77186807,
+    "weekTokens": 1670459318,
+    "totalTokens": 7891972017,
+    "estimatedCostUsd": 3606.3735173200016,
+    "cpu": 6.193735394368155,
+    "memoryBytes": 7385907200
   },
   "agents": [
+    {
+      "agentId": "6efca4d98673bc67",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a2395a-2e3c-7871-adb9-dffc6b62a69a",
+      "sessionTitle": "",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.5439189189189189,
+      "memoryBytes": 1121681408,
+      "confidence": "high"
+    },
+    {
+      "agentId": "b2f8acd7cc721179",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a23599-40bf-7091-a8d3-a6d084e24524",
+      "sessionTitle": "在现在的 notion 里面; 对于个股. 我有没有可能每一个个股都有一个预测, 每天一个. \\* 并且是有结论的: 直接给我一条分布曲线是最好的.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.5439189189189189,
+      "memoryBytes": 1121681408,
+      "confidence": "high"
+    },
     {
       "agentId": "05e2dd84eac33e43",
       "processName": "browser_crashpad_handler",
@@ -24,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0004638864405993413,
+      "cpu": 0.00046278620434324856,
       "memoryBytes": 9568256,
       "confidence": "low"
     },
@@ -46,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.6317147562276755,
-      "memoryBytes": 157368320,
+      "cpu": 0.6355732185623546,
+      "memoryBytes": 141066240,
       "confidence": "low"
     },
     {
@@ -57,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.15601080855406596,
-      "memoryBytes": 105299968,
+      "cpu": 0.1560572929320977,
+      "memoryBytes": 105660416,
       "confidence": "low"
     },
     {
@@ -68,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0060247251472839445,
-      "memoryBytes": 46710784,
+      "cpu": 0.006022005484016522,
+      "memoryBytes": 46727168,
       "confidence": "low"
     },
     {
@@ -79,30 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.35352410773825055,
-      "memoryBytes": 185647104,
-      "confidence": "low"
-    },
-    {
-      "agentId": "195d046805fdc3a9",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0021570844568148213,
-      "memoryBytes": 92897280,
-      "confidence": "low"
-    },
-    {
-      "agentId": "db6b33a837f524d6",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 1.9323185758603694,
-      "memoryBytes": 1058078720,
+      "cpu": 0.35395250629103636,
+      "memoryBytes": 187613184,
       "confidence": "low"
     }
   ],
@@ -123,17 +123,17 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1340545750,
-      "inputTokens": 27890907,
-      "outputTokens": 3540859,
-      "costUSD": 294.54308560000004
+      "totalTokens": 1340910978,
+      "inputTokens": 27922288,
+      "outputTokens": 3542418,
+      "costUSD": 294.65466640000005
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 670531778,
-      "inputTokens": 9784083,
-      "outputTokens": 2064175,
-      "costUSD": 354.51720300000005
+      "totalTokens": 675035247,
+      "inputTokens": 9808669,
+      "outputTokens": 2073810,
+      "costUSD": 355.54198180000003
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-03T00:38:07.074Z"
+  "receivedAt": "2026-12-03T00:43:32.117Z"
 }
