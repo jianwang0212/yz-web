@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-03T13:23:50.753Z",
+  "syncedAt": "2026-12-03T13:29:24.794Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 15,
-    "todayTokens": 142071876,
-    "weekTokens": 1735344387,
-    "totalTokens": 7956857086,
-    "estimatedCostUsd": 3652.7745159200017,
-    "cpu": 4.864572916543383,
-    "memoryBytes": 1988362240
+    "activeAgents": 17,
+    "todayTokens": 145842007,
+    "weekTokens": 1739114518,
+    "totalTokens": 7960627217,
+    "estimatedCostUsd": 3656.0970231200017,
+    "cpu": 9.465721316751798,
+    "memoryBytes": 2396327936
   },
   "agents": [
     {
@@ -24,7 +24,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0003661494805254245,
+      "cpu": 0.0003655956238203829,
       "memoryBytes": 10059776,
       "confidence": "low"
     },
@@ -40,13 +40,35 @@
       "confidence": "low"
     },
     {
+      "agentId": "01af6e4e3489451e",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "broker-dashboard-strategy-subtabs-20261203",
+      "cpu": 4.814814814814815,
+      "memoryBytes": 413093888,
+      "confidence": "low"
+    },
+    {
+      "agentId": "49156341857b549c",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4177920,
+      "confidence": "low"
+    },
+    {
       "agentId": "7f01434e2e2ac37f",
       "processName": "browser_crashpad_handler",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00017214666896195557,
+      "cpu": 0.00016286644951140063,
       "memoryBytes": 8585216,
       "confidence": "low"
     },
@@ -57,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0001721763085399449,
+      "cpu": 0.00016289297931259162,
       "memoryBytes": 8011776,
       "confidence": "low"
     },
@@ -68,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.21969696969696967,
+      "cpu": 0.2081772275614921,
       "memoryBytes": 115933184,
       "confidence": "low"
     },
@@ -79,30 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08522727272727272,
+      "cpu": 0.08470434924254765,
       "memoryBytes": 80822272,
-      "confidence": "low"
-    },
-    {
-      "agentId": "53fae700126646c6",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.004993112947658402,
-      "memoryBytes": 44793856,
-      "confidence": "low"
-    },
-    {
-      "agentId": "2bf003687b820ebc",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.2817022742935906,
-      "memoryBytes": 170000384,
       "confidence": "low"
     }
   ],
@@ -137,10 +137,10 @@
     },
     {
       "model": "gpt-6.2-astra",
-      "totalTokens": 325562155,
-      "inputTokens": 5901216,
-      "outputTokens": 855947,
-      "costUSD": 197.21859179999996
+      "totalTokens": 329332286,
+      "inputTokens": 6040637,
+      "outputTokens": 875009,
+      "costUSD": 200.54109899999995
     },
     {
       "model": "gpt-5.5",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-03T13:23:54.058Z"
+  "receivedAt": "2026-12-03T13:29:31.354Z"
 }
