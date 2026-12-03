@@ -1,31 +1,31 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-03T16:31:38.065Z",
+  "syncedAt": "2026-12-03T16:37:01.070Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 19,
-    "todayTokens": 8718392,
-    "weekTokens": 1515270277,
-    "totalTokens": 8056640210,
-    "estimatedCostUsd": 3756.1318455200017,
-    "cpu": 21.487150013663996,
-    "memoryBytes": 2906238976
+    "activeAgents": 17,
+    "todayTokens": 24910382,
+    "weekTokens": 1531462267,
+    "totalTokens": 8072832200,
+    "estimatedCostUsd": 3779.6500015200018,
+    "cpu": 9.74844890700657,
+    "memoryBytes": 3047190528
   },
   "agents": [
     {
       "agentId": "cce2e3a2ab1ec076",
       "processName": "codex",
-      "status": "running",
+      "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "broker-dashboard-replayfix-20261204",
-      "cpu": 2.6714628297362113,
-      "memoryBytes": 400318464,
+      "cpu": 1.5922330097087378,
+      "memoryBytes": 403062784,
       "confidence": "low"
     },
     {
@@ -35,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "broker-dashboard-forecastv2-20261204",
-      "cpu": 6.087301587301587,
-      "memoryBytes": 411037696,
+      "cpu": 2.658536585365854,
+      "memoryBytes": 431087616,
       "confidence": "low"
     },
     {
@@ -46,12 +46,12 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "forecast-ledger",
-      "cpu": 10.026315789473685,
-      "memoryBytes": 298917888,
+      "cpu": 2.838202247191011,
+      "memoryBytes": 425840640,
       "confidence": "low"
     },
     {
-      "agentId": "d64015e961cb2031",
+      "agentId": "e9eff2cf4a03854a",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
@@ -59,28 +59,6 @@
       "workspaceLabel": "/",
       "cpu": 0,
       "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "c75a83107db29c2d",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "08a58fb26d3d3af6",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4177920,
       "confidence": "low"
     },
     {
@@ -90,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00005885122410546139,
+      "cpu": 0.000057474567503879534,
       "memoryBytes": 8093696,
       "confidence": "low"
     },
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00005885468777588135,
+      "cpu": 0.00005747787101965743,
       "memoryBytes": 7946240,
+      "confidence": "low"
+    },
+    {
+      "agentId": "047b89813f50869d",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.13639498792964708,
+      "memoryBytes": 101105664,
+      "confidence": "low"
+    },
+    {
+      "agentId": "8028648d04acb1e4",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.08133118749281526,
+      "memoryBytes": 75120640,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 713714994,
-      "inputTokens": 10684448,
-      "outputTokens": 2311314,
-      "costUSD": 408.19272959999995
+      "totalTokens": 729906984,
+      "inputTokens": 10964312,
+      "outputTokens": 2409424,
+      "costUSD": 431.7108855999999
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-03T16:31:41.375Z"
+  "receivedAt": "2026-12-03T16:37:04.095Z"
 }
