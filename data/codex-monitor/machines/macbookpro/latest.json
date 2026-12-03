@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-03T10:03:27.355Z",
+  "syncedAt": "2026-12-03T10:08:54.279Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 40,
-    "todayTokens": 112396955,
-    "weekTokens": 1705669466,
-    "totalTokens": 7927182165,
-    "estimatedCostUsd": 3633.4924703200018,
-    "cpu": 6.57485429569217,
-    "memoryBytes": 6112632832
+    "activeAgents": 37,
+    "todayTokens": 113592687,
+    "weekTokens": 1706865198,
+    "totalTokens": 7928377897,
+    "estimatedCostUsd": 3634.3831199200017,
+    "cpu": 6.777414455184696,
+    "memoryBytes": 5656461312
   },
   "agents": [
+    {
+      "agentId": "a1fb006023cecb06",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a23b19-e407-7742-9deb-2df87219427c",
+      "sessionTitle": "你跟我查一下我 tiger 和 futu 的每个月的交易费用",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.4819476952240943,
+      "memoryBytes": 674512896,
+      "confidence": "high"
+    },
     {
       "agentId": "05e2dd84eac33e43",
       "processName": "browser_crashpad_handler",
@@ -24,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0003874805048870979,
+      "cpu": 0.00038686590260650903,
       "memoryBytes": 9568256,
       "confidence": "low"
     },
@@ -46,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.6955565673102072,
-      "memoryBytes": 105857024,
+      "cpu": 0.6949078775569418,
+      "memoryBytes": 117899264,
       "confidence": "low"
     },
     {
@@ -57,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.15400412666737706,
-      "memoryBytes": 100401152,
+      "cpu": 0.15392427099956477,
+      "memoryBytes": 100073472,
       "confidence": "low"
     },
     {
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.005991417306816751,
-      "memoryBytes": 46120960,
+      "cpu": 0.005986749842835727,
+      "memoryBytes": 45891584,
       "confidence": "low"
     },
     {
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.34235037125655693,
-      "memoryBytes": 155205632,
+      "cpu": 0.3422377399184676,
+      "memoryBytes": 153436160,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002053656622800432,
-      "memoryBytes": 95944704,
-      "confidence": "low"
-    },
-    {
-      "agentId": "db6b33a837f524d6",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 1.7586905032911784,
-      "memoryBytes": 857391104,
+      "cpu": 0.002055235046351595,
+      "memoryBytes": 95928320,
       "confidence": "low"
     }
   ],
@@ -137,10 +137,10 @@
     },
     {
       "model": "gpt-6.2-astra",
-      "totalTokens": 296215660,
-      "inputTokens": 5351495,
-      "outputTokens": 774565,
-      "costUSD": 178.079387
+      "totalTokens": 297411392,
+      "inputTokens": 5388292,
+      "outputTokens": 777916,
+      "costUSD": 178.9700366
     },
     {
       "model": "gpt-5.5",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-03T10:03:30.397Z"
+  "receivedAt": "2026-12-03T10:08:57.577Z"
 }
