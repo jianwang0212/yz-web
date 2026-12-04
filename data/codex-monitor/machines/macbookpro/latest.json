@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-04T00:32:26.005Z",
+  "syncedAt": "2026-12-04T00:37:49.192Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,36 +9,14 @@
   },
   "summary": {
     "activeAgents": 15,
-    "todayTokens": 58562073,
-    "weekTokens": 1565113958,
-    "totalTokens": 8106483891,
-    "estimatedCostUsd": 3842.0550555200016,
-    "cpu": 8.445041980555459,
-    "memoryBytes": 2362273792
+    "todayTokens": 66513049,
+    "weekTokens": 1573064934,
+    "totalTokens": 8114434867,
+    "estimatedCostUsd": 3852.9360715200014,
+    "cpu": 5.633388345251302,
+    "memoryBytes": 2322997248
   },
   "agents": [
-    {
-      "agentId": "ae704a7f58d36326",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a23e73-d7e4-7033-826a-bce35ef3e1cb",
-      "sessionTitle": "**G-arb 报警邮件长期缺失**：最近 4 天都没收到黄警日汇总，也没有报警邮件，建议查一下这条推送。",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.1713097079131363,
-      "memoryBytes": 489078784,
-      "confidence": "high"
-    },
-    {
-      "agentId": "02b71494e7ab4102",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a23e74-28e3-7492-ac72-8eb115d85185",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.1713097079131363,
-      "memoryBytes": 489078784,
-      "confidence": "high"
-    },
     {
       "agentId": "0f5ed0ec5b641f4c",
       "processName": "codex",
@@ -46,8 +24,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "broker-dashboard-pnlmerge-20261204",
-      "cpu": 6.764044943820224,
-      "memoryBytes": 457633792,
+      "cpu": 3.9549019607843134,
+      "memoryBytes": 468688896,
+      "confidence": "low"
+    },
+    {
+      "agentId": "35aee09a8bca256b",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -57,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00002177842629091622,
+      "cpu": 0.00002162208912625138,
       "memoryBytes": 8093696,
       "confidence": "low"
     },
@@ -68,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000021778900601097655,
+      "cpu": 0.000021622556651098426,
       "memoryBytes": 7946240,
       "confidence": "low"
     },
@@ -79,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.06886488370067079,
-      "memoryBytes": 111050752,
+      "cpu": 0.0686083722539353,
+      "memoryBytes": 103399424,
       "confidence": "low"
     },
     {
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08944594476870808,
-      "memoryBytes": 76546048,
+      "cpu": 0.08932278152568761,
+      "memoryBytes": 76267520,
       "confidence": "low"
     },
     {
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00511804164125795,
-      "memoryBytes": 42450944,
+      "cpu": 0.005124545926310327,
+      "memoryBytes": 42270720,
+      "confidence": "low"
+    },
+    {
+      "agentId": "2bf003687b820ebc",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.2513839633249719,
+      "memoryBytes": 156909568,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 763558675,
-      "inputTokens": 12380441,
-      "outputTokens": 2736122,
-      "costUSD": 494.11593959999993
+      "totalTokens": 771509651,
+      "inputTokens": 12456934,
+      "outputTokens": 2781869,
+      "costUSD": 504.9969556
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-04T00:32:29.368Z"
+  "receivedAt": "2026-12-04T00:37:52.049Z"
 }
