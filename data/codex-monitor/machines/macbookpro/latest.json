@@ -1,24 +1,35 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-04T13:39:42.748Z",
+  "syncedAt": "2026-12-04T13:45:15.703Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 14,
-    "todayTokens": 224702227,
-    "weekTokens": 1731254112,
-    "totalTokens": 8272624045,
-    "estimatedCostUsd": 4086.297648320002,
-    "cpu": 1.9921002869418427,
-    "memoryBytes": 1535639552
+    "activeAgents": 16,
+    "todayTokens": 225850117,
+    "weekTokens": 1732402002,
+    "totalTokens": 8273771935,
+    "estimatedCostUsd": 4088.7742443200013,
+    "cpu": 11.511053982581894,
+    "memoryBytes": 1933258752
   },
   "agents": [
     {
-      "agentId": "4f0bbd62d6d1f2f2",
+      "agentId": "5e417124e29b4782",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "broker-dashboard-t29-same-structure-20261204",
+      "cpu": 8.521739130434783,
+      "memoryBytes": 379793408,
+      "confidence": "low"
+    },
+    {
+      "agentId": "acaa63d31d27b5aa",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
@@ -29,13 +40,24 @@
       "confidence": "low"
     },
     {
+      "agentId": "3e7edfd834cbcc75",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 1,
+      "memoryBytes": 4374528,
+      "confidence": "low"
+    },
+    {
       "agentId": "7f01434e2e2ac37f",
       "processName": "browser_crashpad_handler",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000010734796843969729,
+      "cpu": 0.00001069667440392782,
       "memoryBytes": 8060928,
       "confidence": "low"
     },
@@ -46,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000010734912081070056,
+      "cpu": 0.000010696788823995036,
       "memoryBytes": 7913472,
       "confidence": "low"
     },
@@ -57,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.07393133950232948,
-      "memoryBytes": 84279296,
+      "cpu": 0.0737222685749738,
+      "memoryBytes": 84246528,
       "confidence": "low"
     },
     {
@@ -68,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08869184361380081,
+      "cpu": 0.08867637935091885,
       "memoryBytes": 76070912,
       "confidence": "low"
     },
@@ -79,30 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004948794469373296,
-      "memoryBytes": 42057728,
-      "confidence": "low"
-    },
-    {
-      "agentId": "2bf003687b820ebc",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.24893183038110575,
-      "memoryBytes": 149045248,
-      "confidence": "low"
-    },
-    {
-      "agentId": "236f739a42fcbe44",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.9293183038110574,
-      "memoryBytes": 655392768,
+      "cpu": 0.004952613225509702,
+      "memoryBytes": 42041344,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 918890927,
-      "inputTokens": 16042705,
-      "outputTokens": 3735646,
-      "costUSD": 731.3852435999997
+      "totalTokens": 920038817,
+      "inputTokens": 16183675,
+      "outputTokens": 3736870,
+      "costUSD": 733.8618395999996
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-04T13:39:48.253Z"
+  "receivedAt": "2026-12-04T13:45:19.720Z"
 }
