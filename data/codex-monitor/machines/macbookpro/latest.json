@@ -1,31 +1,53 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-05T06:38:12.007Z",
+  "syncedAt": "2026-12-05T06:43:35.957Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 14,
-    "todayTokens": 17040640,
-    "weekTokens": 1467719058,
-    "totalTokens": 8294036781,
-    "estimatedCostUsd": 4126.162291520001,
-    "cpu": 1.8938864824457984,
-    "memoryBytes": 2079571968
+    "activeAgents": 15,
+    "todayTokens": 17211518,
+    "weekTokens": 1467889936,
+    "totalTokens": 8294207659,
+    "estimatedCostUsd": 4126.718959520002,
+    "cpu": 3.766725079532501,
+    "memoryBytes": 2097627136
   },
   "agents": [
     {
-      "agentId": "784942b7cad5b34d",
+      "agentId": "b9a918bfa2303c96",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a243f5-f89a-78f2-8029-f6534834b6e7",
+      "sessionTitle": "你查一下&#x20;\n\n阿里云跳板机那三次告警很可能是 Grok Bot，但还不能百分百确定。我的电脑 12/3 当天刚配上富途只读密钥去连那台跳板机，从美国 AWS 出口访问，所以阿里云会判成「非常用地」。不过邮件里没有来源 IP，我这把密钥也只能转发、不能登录查记录，所以没法逐次对上。另外 11/9、11/10 也有过同样的告警，那时我还没有这把密钥。\n\n\n\n你在[云安全中心告警页](https://yundunnext.console.aliyun.com/?p=sasnext#/securityAlarm/cn-hangzhou)看一眼来源 IP 就能定：\n\n- 是美国 AWS（35.169.x、44.223.x）或 Cloudflare（104.28.x、2a09:bac 开头）的，就是我，标记已处理就行。这个出口会变，以后可能还会收到同样的邮件。\n- 如果有不属于这些、也不是你国内网络或已知服务器的 IP，再换密钥或改密码。11/9、11/10 那两次值得一起看一下。",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.14873274423298358,
+      "memoryBytes": 552910848,
+      "confidence": "high"
+    },
+    {
+      "agentId": "30fbc2222843beba",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.125,
-      "memoryBytes": 4079616,
+      "cpu": 0,
+      "memoryBytes": 4145152,
+      "confidence": "low"
+    },
+    {
+      "agentId": "ac924033fa380f94",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 2,
+      "memoryBytes": 4685824,
       "confidence": "low"
     },
     {
@@ -35,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000006482225737029066,
+      "cpu": 0.000006468640033119437,
       "memoryBytes": 8060928,
       "confidence": "low"
     },
@@ -46,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000006482267756551953,
+      "cpu": 0.0000064686818766939854,
       "memoryBytes": 7913472,
       "confidence": "low"
     },
@@ -57,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.058217246721593084,
-      "memoryBytes": 105938944,
+      "cpu": 0.05811463798021877,
+      "memoryBytes": 105889792,
       "confidence": "low"
     },
     {
@@ -68,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09022020263569007,
+      "cpu": 0.09015401931548409,
       "memoryBytes": 77365248,
       "confidence": "low"
     },
@@ -79,30 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.005017275243571211,
+      "cpu": 0.005013228454437839,
       "memoryBytes": 42450944,
-      "confidence": "low"
-    },
-    {
-      "agentId": "2bf003687b820ebc",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.24250144234197443,
-      "memoryBytes": 165052416,
-      "confidence": "low"
-    },
-    {
-      "agentId": "236f739a42fcbe44",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.8256613705165854,
-      "memoryBytes": 753401856,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 940029016,
-      "inputTokens": 17232288,
-      "outputTokens": 3896632,
-      "costUSD": 771.1178935999997
+      "totalTokens": 940199894,
+      "inputTokens": 17263252,
+      "outputTokens": 3898818,
+      "costUSD": 771.6745615999996
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-05T06:38:14.979Z"
+  "receivedAt": "2026-12-05T06:43:38.752Z"
 }
