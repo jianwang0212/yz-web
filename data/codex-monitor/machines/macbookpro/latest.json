@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-05T02:09:52.160Z",
+  "syncedAt": "2026-12-05T02:15:18.191Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 20,
-    "todayTokens": 978444,
-    "weekTokens": 1451656862,
-    "totalTokens": 8277974585,
-    "estimatedCostUsd": 4095.7267635200014,
-    "cpu": 2.8364712230979334,
-    "memoryBytes": 2265481216
+    "activeAgents": 15,
+    "todayTokens": 3977888,
+    "weekTokens": 1454656306,
+    "totalTokens": 8280974029,
+    "estimatedCostUsd": 4100.053051520002,
+    "cpu": 1.9960218280066424,
+    "memoryBytes": 2382626816
   },
   "agents": [
     {
@@ -24,64 +24,20 @@
       "sessionId": "01a243f5-f89a-78f2-8029-f6534834b6e7",
       "sessionTitle": "你查一下&#x20;\n\n阿里云跳板机那三次告警很可能是 Grok Bot，但还不能百分百确定。我的电脑 12/3 当天刚配上富途只读密钥去连那台跳板机，从美国 AWS 出口访问，所以阿里云会判成「非常用地」。不过邮件里没有来源 IP，我这把密钥也只能转发、不能登录查记录，所以没法逐次对上。另外 11/9、11/10 也有过同样的告警，那时我还没有这把密钥。\n\n\n\n你在[云安全中心告警页](https://yundunnext.console.aliyun.com/?p=sasnext#/securityAlarm/cn-hangzhou)看一眼来源 IP 就能定：\n\n- 是美国 AWS（35.169.x、44.223.x）或 Cloudflare（104.28.x、2a09:bac 开头）的，就是我，标记已处理就行。这个出口会变，以后可能还会收到同样的邮件。\n- 如果有不属于这些、也不是你国内网络或已知服务器的 IP，再换密钥或改密码。11/9、11/10 那两次值得一起看一下。",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.1549028690541675,
-      "memoryBytes": 525942784,
+      "cpu": 0.15728438565074232,
+      "memoryBytes": 540016640,
       "confidence": "high"
     },
     {
-      "agentId": "8cc8673f8b5dfd1e",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a243f5-fa28-7883-a59c-c02ebd3eaeca",
+      "agentId": "f09156b659cbb0f1",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
       "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.1549028690541675,
-      "memoryBytes": 525942784,
-      "confidence": "high"
-    },
-    {
-      "agentId": "7563e031c11865ca",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a2396a-33d7-7ee1-95fc-df9329fd9f42",
-      "sessionTitle": "这个预测模型是什么?",
-      "workspaceLabel": "notion",
-      "cpu": 0.1549028690541675,
-      "memoryBytes": 525942784,
-      "confidence": "high"
-    },
-    {
-      "agentId": "1038205895ec8f8f",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a23fb5-157b-7443-b1d4-49842ce339f2",
-      "sessionTitle": "",
-      "workspaceLabel": "zen",
-      "cpu": 0.1549028690541675,
-      "memoryBytes": 525942784,
-      "confidence": "high"
-    },
-    {
-      "agentId": "ed3d95ed28555781",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a23fbd-ea01-7db1-8e51-0fc8f7829c66",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.1549028690541675,
-      "memoryBytes": 525942784,
-      "confidence": "high"
-    },
-    {
-      "agentId": "cda6876e08dc2b93",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a24176-a5dc-7071-9b0c-17c6c6d1f3dc",
-      "sessionTitle": "用我的电脑保存这个[https://www.yuque.com/liujunling/grsayu/hyykz3cbfig4qzd7](https://www.yuque.com/liujunling/grsayu/hyykz3cbfig4qzd7) 到下载文件夹",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.1549028690541675,
-      "memoryBytes": 525942784,
-      "confidence": "high"
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4177920,
+      "confidence": "low"
     },
     {
       "agentId": "7f01434e2e2ac37f",
@@ -90,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000007237461098646595,
+      "cpu": 0.000007220529409216283,
       "memoryBytes": 8060928,
       "confidence": "low"
     },
@@ -101,8 +57,52 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000007237513479868856,
+      "cpu": 0.0000072205815456376865,
       "memoryBytes": 7913472,
+      "confidence": "low"
+    },
+    {
+      "agentId": "047b89813f50869d",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.061504913605741805,
+      "memoryBytes": 116211712,
+      "confidence": "low"
+    },
+    {
+      "agentId": "8028648d04acb1e4",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.09298664914472211,
+      "memoryBytes": 79413248,
+      "confidence": "low"
+    },
+    {
+      "agentId": "53fae700126646c6",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.005169936386676583,
+      "memoryBytes": 42745856,
+      "confidence": "low"
+    },
+    {
+      "agentId": "2bf003687b820ebc",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.2492688950024912,
+      "memoryBytes": 180371456,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 923966820,
-      "inputTokens": 16411716,
-      "outputTokens": 3754016,
-      "costUSD": 740.6823655999997
+      "totalTokens": 926966264,
+      "inputTokens": 16527059,
+      "outputTokens": 3759909,
+      "costUSD": 745.0086535999997
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-05T02:09:55.327Z"
+  "receivedAt": "2026-12-05T02:15:21.226Z"
 }
