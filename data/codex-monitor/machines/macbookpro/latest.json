@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-06T01:58:33.208Z",
+  "syncedAt": "2026-12-06T02:03:55.544Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,16 +9,38 @@
   },
   "summary": {
     "activeAgents": 17,
-    "todayTokens": 91895344,
-    "weekTokens": 1542573762,
-    "totalTokens": 8368891485,
-    "estimatedCostUsd": 4260.878581120001,
-    "cpu": 2.6345178837481247,
-    "memoryBytes": 1727889408
+    "todayTokens": 737428,
+    "weekTokens": 1530863567,
+    "totalTokens": 8369628913,
+    "estimatedCostUsd": 4262.666221120001,
+    "cpu": 2.6401959647418027,
+    "memoryBytes": 1733197824
   },
   "agents": [
     {
-      "agentId": "4f9921bba3130e7f",
+      "agentId": "039f1ad16063903c",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4079616,
+      "confidence": "low"
+    },
+    {
+      "agentId": "b4d79f385f18a1eb",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4177920,
+      "confidence": "low"
+    },
+    {
+      "agentId": "744b9664240e016a",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
@@ -29,35 +51,13 @@
       "confidence": "low"
     },
     {
-      "agentId": "919529aa230c4598",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4177920,
-      "confidence": "low"
-    },
-    {
-      "agentId": "3e3062d28be8ce7c",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4177920,
-      "confidence": "low"
-    },
-    {
       "agentId": "208700f00e9660a8",
       "processName": "Autoupdate",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.015616427619719413,
+      "cpu": 0.015518214918514768,
       "memoryBytes": 14811136,
       "confidence": "low"
     },
@@ -68,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00000893295814909107,
+      "cpu": 0.000008920089379295582,
       "memoryBytes": 7307264,
       "confidence": "low"
     },
@@ -79,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0000044664990240699634,
+      "cpu": 0.000004460064581735143,
       "memoryBytes": 7307264,
       "confidence": "low"
     },
@@ -90,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08247837097847595,
-      "memoryBytes": 94109696,
+      "cpu": 0.08263607657038874,
+      "memoryBytes": 92160000,
       "confidence": "low"
     },
     {
@@ -101,8 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08459549151588511,
-      "memoryBytes": 70057984,
+      "cpu": 0.08460742511551567,
+      "memoryBytes": 70074368,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6-astra",
-      "totalTokens": 1014605902,
-      "inputTokens": 20003467,
-      "outputTokens": 4612163,
-      "costUSD": 905.6964095999998
+      "totalTokens": 1015343330,
+      "inputTokens": 20110673,
+      "outputTokens": 4613905,
+      "costUSD": 907.4840495999998
     },
     {
       "model": "gpt-6.2-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-06T01:58:36.247Z"
+  "receivedAt": "2026-12-06T02:03:58.524Z"
 }
