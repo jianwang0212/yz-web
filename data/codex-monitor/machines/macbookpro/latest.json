@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T12:07:16.174Z",
+  "syncedAt": "2026-12-07T12:12:50.172Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 14,
-    "todayTokens": 125429694,
-    "weekTokens": 1621731007,
-    "totalTokens": 8509537291,
-    "estimatedCostUsd": 4317.762173720002,
-    "cpu": 1.478062089732968,
-    "memoryBytes": 2091319296
+    "activeAgents": 18,
+    "todayTokens": 128794477,
+    "weekTokens": 1625095790,
+    "totalTokens": 8512902074,
+    "estimatedCostUsd": 4318.659957320002,
+    "cpu": 2.224512948852175,
+    "memoryBytes": 2106654720
   },
   "agents": [
     {
@@ -24,8 +24,19 @@
       "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
       "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.21538662061324904,
-      "memoryBytes": 503185408,
+      "cpu": 0.2181384402102073,
+      "memoryBytes": 503676928,
+      "confidence": "high"
+    },
+    {
+      "agentId": "2ea6791c9625fc8e",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a24fb1-4717-72d1-a92e-e3c185b0cd84",
+      "sessionTitle": "# Files mentioned by the user:\n\n## 8836cd7f6625dc9a664c065fe6c4186d.jpg: /Users/Zi/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/q953514896_e93a/temp/RWTemp/2026-12/e7dbb916ae569520c56225af13640a05/8836cd7f6625dc9a664c065fe6c4186d.jpg\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:\n做一个类似的; 说 百万老公给老婆的 100 块钱兑换券, 等他们扣款了找老公报销; 最好用我和我老婆的照片, 做好看点. 还要签字的那种. 搞笑的, 幽默的.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.2181384402102073,
+      "memoryBytes": 503676928,
       "confidence": "high"
     },
     {
@@ -35,8 +46,41 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0019120458891013384,
+      "cpu": 0.00197912918315941,
       "memoryBytes": 70008832,
+      "confidence": "low"
+    },
+    {
+      "agentId": "49afcca939674030",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.75,
+      "memoryBytes": 4702208,
+      "confidence": "low"
+    },
+    {
+      "agentId": "a6bf86df082b67f5",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
+      "confidence": "low"
+    },
+    {
+      "agentId": "02448b20f9abdb88",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -46,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000032579657262005605,
+      "cpu": 0.00003223518793114564,
       "memoryBytes": 7995392,
       "confidence": "low"
     },
@@ -57,52 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000032579657262005605,
+      "cpu": 0.00003223518793114564,
       "memoryBytes": 7831552,
-      "confidence": "low"
-    },
-    {
-      "agentId": "73ffece6bac581fb",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.15801133772072717,
-      "memoryBytes": 137854976,
-      "confidence": "low"
-    },
-    {
-      "agentId": "0a8d54ddb9f2270e",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.06952498859711996,
-      "memoryBytes": 78053376,
-      "confidence": "low"
-    },
-    {
-      "agentId": "22bf437cdde8d9ee",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.003746660585130644,
-      "memoryBytes": 44105728,
-      "confidence": "low"
-    },
-    {
-      "agentId": "1b86bf8ec0c2eb65",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.21397849462365592,
-      "memoryBytes": 177111040,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1474522283,
-      "inputTokens": 31777243,
-      "outputTokens": 4236368,
-      "costUSD": 329.2002714000001
+      "totalTokens": 1477887066,
+      "inputTokens": 31796324,
+      "outputTokens": 4252022,
+      "costUSD": 330.09805500000004
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T12:07:21.046Z"
+  "receivedAt": "2026-12-07T12:12:54.405Z"
 }
