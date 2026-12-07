@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05T05:38:03.856Z",
-    "cpu": 2.7919684528412647,
-    "memoryBytes": 2142191616,
-    "totalTokens": 8284692633,
-    "todayTokens": 7696492,
-    "activeAgents": 14,
-    "estimatedCostUsd": 4105.465315520001,
-    "agents": [
-      {
-        "agentId": "7f01434e2e2ac37f",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000006637417778987263,
-        "memoryBytes": 8060928,
-        "confidence": "low"
-      },
-      {
-        "agentId": "e97a1152edad64b9",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000006637461834594451,
-        "memoryBytes": 7913472,
-        "confidence": "low"
-      },
-      {
-        "agentId": "047b89813f50869d",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.05913314748440196,
-        "memoryBytes": 107184128,
-        "confidence": "low"
-      },
-      {
-        "agentId": "8028648d04acb1e4",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.09082039028275588,
-        "memoryBytes": 78217216,
-        "confidence": "low"
-      },
-      {
-        "agentId": "53fae700126646c6",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.0050511084561263775,
-        "memoryBytes": 42467328,
-        "confidence": "low"
-      },
-      {
-        "agentId": "2bf003687b820ebc",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.2443712829226848,
-        "memoryBytes": 167133184,
-        "confidence": "low"
-      },
-      {
-        "agentId": "236f739a42fcbe44",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.8340922366185216,
-        "memoryBytes": 788611072,
-        "confidence": "low"
-      },
-      {
-        "agentId": "8d887eae5dac1e15",
-        "processName": "codex",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.1518037901164913,
-        "memoryBytes": 569081856,
-        "confidence": "low"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-05T05:43:27.312Z",
     "cpu": 1.78979721269037,
     "memoryBytes": 2139668480,
@@ -57019,6 +56920,105 @@
         "workspaceLabel": "/",
         "cpu": 0.2206224154064415,
         "memoryBytes": 173457408,
+        "confidence": "low"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T12:53:30.670Z",
+    "cpu": 1.7307707277352027,
+    "memoryBytes": 2118320128,
+    "totalTokens": 8545125648,
+    "todayTokens": 161018051,
+    "activeAgents": 14,
+    "estimatedCostUsd": 4327.160278720002,
+    "agents": [
+      {
+        "agentId": "9246707dfa6c5e34",
+        "processName": "codex",
+        "status": "running",
+        "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
+        "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
+        "workspaceLabel": "Docking2611",
+        "cpu": 0.2659196175108322,
+        "memoryBytes": 507133952,
+        "confidence": "high"
+      },
+      {
+        "agentId": "31088cdd80f98dcc",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.0033486814566764337,
+        "memoryBytes": 70074368,
+        "confidence": "low"
+      },
+      {
+        "agentId": "f68357f3a00c9253",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.00002987750224081267,
+        "memoryBytes": 7995392,
+        "confidence": "low"
+      },
+      {
+        "agentId": "893f0316abf0f19f",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.00002987750224081267,
+        "memoryBytes": 7831552,
+        "confidence": "low"
+      },
+      {
+        "agentId": "73ffece6bac581fb",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.20624439796832986,
+        "memoryBytes": 139296768,
+        "confidence": "low"
+      },
+      {
+        "agentId": "0a8d54ddb9f2270e",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.06970421272781595,
+        "memoryBytes": 77905920,
+        "confidence": "low"
+      },
+      {
+        "agentId": "22bf437cdde8d9ee",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.003734687780101583,
+        "memoryBytes": 43745280,
+        "confidence": "low"
+      },
+      {
+        "agentId": "1b86bf8ec0c2eb65",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.22085101296838583,
+        "memoryBytes": 173768704,
         "confidence": "low"
       }
     ]
