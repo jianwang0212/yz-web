@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T00:27:03.912Z",
+  "syncedAt": "2026-12-07T00:32:33.650Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,24 +9,35 @@
   },
   "summary": {
     "activeAgents": 16,
-    "todayTokens": 3581680,
-    "weekTokens": 1499882993,
-    "totalTokens": 8387689277,
-    "estimatedCostUsd": 4286.801830720002,
-    "cpu": 7.283111379575255,
-    "memoryBytes": 2130530304
+    "todayTokens": 6138666,
+    "weekTokens": 1502439979,
+    "totalTokens": 8390246263,
+    "estimatedCostUsd": 4287.460239520002,
+    "cpu": 5.214032756756217,
+    "memoryBytes": 2061905920
   },
   "agents": [
     {
-      "agentId": "480ef843bf107e20",
+      "agentId": "88ea621c5ab4e618",
       "processName": "codex",
-      "status": "running",
-      "sessionId": "01a24dce-0072-74b3-a515-f99ea2ccf489",
-      "sessionTitle": "你再查一下 **DK 日销售又取数失败**（12-06 22:00），近 5 天已经失败 3 次（12/03、12/05、12/06），今天没法和上周对比。最近一次成功是 12/04：今日 42,840，上周 184,440。  为什么又出问题? 如何避免?",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.09664793288647855,
-      "memoryBytes": 416481280,
-      "confidence": "high"
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "strategy-lab-hk-replay",
+      "cpu": 1.5172413793103448,
+      "memoryBytes": 279883776,
+      "confidence": "low"
+    },
+    {
+      "agentId": "367e816cc54f8087",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0,
+      "memoryBytes": 4145152,
+      "confidence": "low"
     },
     {
       "agentId": "208700f00e9660a8",
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.006055369877755799,
+      "cpu": 0.006040263382698689,
       "memoryBytes": 9977856,
       "confidence": "low"
     },
@@ -46,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000006561615207199405,
+      "cpu": 0.00000655451884915758,
       "memoryBytes": 7028736,
       "confidence": "low"
     },
@@ -57,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0000032808183673335474,
+      "cpu": 0.0000032772701650433258,
       "memoryBytes": 6340608,
       "confidence": "low"
     },
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0893366841424925,
-      "memoryBytes": 105267200,
+      "cpu": 0.08925973021512001,
+      "memoryBytes": 90128384,
       "confidence": "low"
     },
     {
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0820893563690527,
-      "memoryBytes": 65650688,
+      "cpu": 0.08207595401334504,
+      "memoryBytes": 63897600,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004386454157124953,
+      "cpu": 0.004384987480827969,
       "memoryBytes": 31145984,
-      "confidence": "low"
-    },
-    {
-      "agentId": "2bf003687b820ebc",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.2910353742478625,
-      "memoryBytes": 142868480,
       "confidence": "low"
     }
   ],
@@ -119,14 +119,14 @@
       "totalTokens": 1586882364,
       "inputTokens": 78497441,
       "outputTokens": 5540891,
-      "costUSD": 1626.4455973999998
+      "costUSD": 1279.8613360000022
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1352674269,
-      "inputTokens": 28920164,
-      "outputTokens": 3594233,
-      "costUSD": 298.2399284
+      "totalTokens": 1355231255,
+      "inputTokens": 29010873,
+      "outputTokens": 3617502,
+      "costUSD": 298.89833719999996
     },
     {
       "model": "gpt-6-astra",
@@ -147,7 +147,7 @@
       "totalTokens": 181358549,
       "inputTokens": 18572047,
       "outputTokens": 1215174,
-      "costUSD": 210.101119
+      "costUSD": 204.80671260000003
     }
   ],
   "health": {
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T00:27:06.812Z"
+  "receivedAt": "2026-12-07T00:32:36.879Z"
 }
