@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T00:21:42.681Z",
+  "syncedAt": "2026-12-07T00:27:03.912Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 15,
-    "todayTokens": 2361509,
-    "weekTokens": 1498662822,
-    "totalTokens": 8386469106,
-    "estimatedCostUsd": 4286.423874320001,
-    "cpu": 3.6987645278779517,
-    "memoryBytes": 1805877248
+    "activeAgents": 16,
+    "todayTokens": 3581680,
+    "weekTokens": 1499882993,
+    "totalTokens": 8387689277,
+    "estimatedCostUsd": 4286.801830720002,
+    "cpu": 7.283111379575255,
+    "memoryBytes": 2130530304
   },
   "agents": [
+    {
+      "agentId": "480ef843bf107e20",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a24dce-0072-74b3-a515-f99ea2ccf489",
+      "sessionTitle": "你再查一下 **DK 日销售又取数失败**（12-06 22:00），近 5 天已经失败 3 次（12/03、12/05、12/06），今天没法和上周对比。最近一次成功是 12/04：今日 42,840，上周 184,440。  为什么又出问题? 如何避免?",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.09664793288647855,
+      "memoryBytes": 416481280,
+      "confidence": "high"
+    },
     {
       "agentId": "208700f00e9660a8",
       "processName": "Autoupdate",
@@ -24,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.006070137052906677,
-      "memoryBytes": 9994240,
+      "cpu": 0.006055369877755799,
+      "memoryBytes": 9977856,
       "confidence": "low"
     },
     {
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000006568532786831406,
+      "cpu": 0.000006561615207199405,
       "memoryBytes": 7028736,
       "confidence": "low"
     },
@@ -46,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0000032842771798568716,
+      "cpu": 0.0000032808183673335474,
       "memoryBytes": 6340608,
       "confidence": "low"
     },
@@ -57,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08880357066614994,
-      "memoryBytes": 99549184,
+      "cpu": 0.0893366841424925,
+      "memoryBytes": 105267200,
       "confidence": "low"
     },
     {
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08208393955616278,
-      "memoryBytes": 64815104,
+      "cpu": 0.0820893563690527,
+      "memoryBytes": 65650688,
       "confidence": "low"
     },
     {
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0043877943122887795,
-      "memoryBytes": 31195136,
+      "cpu": 0.004386454157124953,
+      "memoryBytes": 31145984,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.29109259484296024,
-      "memoryBytes": 140574720,
-      "confidence": "low"
-    },
-    {
-      "agentId": "236f739a42fcbe44",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "running",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 2.8674448316293186,
-      "memoryBytes": 744947712,
+      "cpu": 0.2910353742478625,
+      "memoryBytes": 142868480,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1351454098,
-      "inputTokens": 28836590,
-      "outputTokens": 3584420,
-      "costUSD": 297.861972
+      "totalTokens": 1352674269,
+      "inputTokens": 28920164,
+      "outputTokens": 3594233,
+      "costUSD": 298.2399284
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T00:21:45.549Z"
+  "receivedAt": "2026-12-07T00:27:06.812Z"
 }
