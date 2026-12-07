@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T14:08:47.512Z",
+  "syncedAt": "2026-12-07T14:15:42.749Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 18,
-    "todayTokens": 236000685,
-    "weekTokens": 1732301998,
-    "totalTokens": 8620108282,
-    "estimatedCostUsd": 4343.578373120002,
-    "cpu": 6.314363995027106,
-    "memoryBytes": 2631626752
+    "activeAgents": 15,
+    "todayTokens": 242094748,
+    "weekTokens": 1738396061,
+    "totalTokens": 8626202345,
+    "estimatedCostUsd": 4344.400897520001,
+    "cpu": 3.161136163004747,
+    "memoryBytes": 2133639168
   },
   "agents": [
     {
@@ -24,7 +24,7 @@
       "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
       "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.33096366508688785,
+      "cpu": 0.33454005625586,
       "memoryBytes": 513851392,
       "confidence": "high"
     },
@@ -35,52 +35,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0034465780403741997,
+      "cpu": 0.003269309358398038,
       "memoryBytes": 70057984,
       "confidence": "low"
     },
     {
-      "agentId": "96301ba9142c5ebc",
-      "processName": "node",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 1.0714285714285714,
-      "memoryBytes": 176205824,
-      "confidence": "low"
-    },
-    {
-      "agentId": "0cddca846308f8b6",
-      "processName": "node",
-      "status": "running",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 3.107142857142857,
-      "memoryBytes": 294813696,
-      "confidence": "low"
-    },
-    {
-      "agentId": "1c2543da20d0f525",
+      "agentId": "d80611c619e06eb6",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4079616,
-      "confidence": "low"
-    },
-    {
-      "agentId": "56e8675f16098c76",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
+      "workspaceLabel": null,
+      "cpu": 1,
+      "memoryBytes": 5160960,
       "confidence": "low"
     },
     {
@@ -90,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00002632618138738976,
+      "cpu": 0.000026040988515924066,
       "memoryBytes": 7979008,
       "confidence": "low"
     },
@@ -101,8 +68,41 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00002632618138738976,
+      "cpu": 0.000026040988515924066,
       "memoryBytes": 7815168,
+      "confidence": "low"
+    },
+    {
+      "agentId": "73ffece6bac581fb",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.29819535949584647,
+      "memoryBytes": 137838592,
+      "confidence": "low"
+    },
+    {
+      "agentId": "0a8d54ddb9f2270e",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.06937319340642172,
+      "memoryBytes": 78266368,
+      "confidence": "low"
+    },
+    {
+      "agentId": "22bf437cdde8d9ee",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.003697820369261217,
+      "memoryBytes": 44384256,
       "confidence": "low"
     }
   ],
@@ -115,18 +115,18 @@
       "costUSD": 876.8901852000005
     },
     {
+      "model": "gpt-6.2-sol",
+      "totalTokens": 1592276396,
+      "inputTokens": 33023882,
+      "outputTokens": 4569378,
+      "costUSD": 356.0229874000001
+    },
+    {
       "model": "gpt-5.6-sol",
       "totalTokens": 1586882364,
       "inputTokens": 78497441,
       "outputTokens": 5540891,
       "costUSD": 1626.4455973999998
-    },
-    {
-      "model": "gpt-6.2-sol",
-      "totalTokens": 1585093274,
-      "inputTokens": 32979935,
-      "outputTokens": 4551739,
-      "costUSD": 355.0164708000001
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T14:08:51.737Z"
+  "receivedAt": "2026-12-07T14:15:45.787Z"
 }
