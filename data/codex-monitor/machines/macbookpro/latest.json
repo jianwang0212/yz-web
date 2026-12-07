@@ -1,31 +1,31 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T12:42:24.054Z",
+  "syncedAt": "2026-12-07T12:48:00.155Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 15,
-    "todayTokens": 151919513,
-    "weekTokens": 1648220826,
-    "totalTokens": 8536027110,
-    "estimatedCostUsd": 4324.890484320002,
-    "cpu": 1.6783144028999373,
-    "memoryBytes": 2177892352
+    "activeAgents": 16,
+    "todayTokens": 158951905,
+    "weekTokens": 1655253218,
+    "totalTokens": 8543059502,
+    "estimatedCostUsd": 4326.621608120002,
+    "cpu": 3.0345343200883432,
+    "memoryBytes": 2114158592
   },
   "agents": [
     {
       "agentId": "9246707dfa6c5e34",
       "processName": "codex",
-      "status": "idle",
+      "status": "running",
       "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
       "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.2590785742598409,
-      "memoryBytes": 522846208,
+      "cpu": 0.26180270466071,
+      "memoryBytes": 506789888,
       "confidence": "high"
     },
     {
@@ -35,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004067402672864613,
+      "cpu": 0.0038986354775828462,
       "memoryBytes": 70074368,
       "confidence": "low"
     },
@@ -46,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000030485945978903728,
+      "cpu": 0.000030181390154830533,
       "memoryBytes": 7995392,
       "confidence": "low"
     },
@@ -57,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000030485945978903728,
+      "cpu": 0.000030181390154830533,
       "memoryBytes": 7831552,
       "confidence": "low"
     },
@@ -68,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.19221388939698797,
-      "memoryBytes": 145801216,
+      "cpu": 0.199106630851417,
+      "memoryBytes": 138199040,
       "confidence": "low"
     },
     {
@@ -79,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.06981281629168952,
-      "memoryBytes": 79052800,
+      "cpu": 0.06965864847734886,
+      "memoryBytes": 77905920,
       "confidence": "low"
     },
     {
@@ -90,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0037497713554051583,
-      "memoryBytes": 44269568,
+      "cpu": 0.0037424923791989856,
+      "memoryBytes": 43745280,
       "confidence": "low"
     },
     {
@@ -101,8 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.22037929142020857,
-      "memoryBytes": 176865280,
+      "cpu": 0.2206224154064415,
+      "memoryBytes": 173457408,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1501012102,
-      "inputTokens": 31975855,
-      "outputTokens": 4337623,
-      "costUSD": 336.3285820000001
+      "totalTokens": 1508044494,
+      "inputTokens": 31993282,
+      "outputTokens": 4355084,
+      "costUSD": 338.0597058000001
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T12:42:29.824Z"
+  "receivedAt": "2026-12-07T12:48:07.611Z"
 }
