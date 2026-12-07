@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T10:41:10.397Z",
+  "syncedAt": "2026-12-07T10:46:31.240Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 15,
-    "todayTokens": 68267101,
-    "weekTokens": 1564568414,
-    "totalTokens": 8452374698,
-    "estimatedCostUsd": 4303.346431520002,
-    "cpu": 4.433259949335536,
-    "memoryBytes": 2031763456
+    "activeAgents": 14,
+    "todayTokens": 71363182,
+    "weekTokens": 1567664495,
+    "totalTokens": 8455470779,
+    "estimatedCostUsd": 4304.019561520002,
+    "cpu": 1.482555010921396,
+    "memoryBytes": 2105671680
   },
   "agents": [
     {
@@ -24,30 +24,19 @@
       "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
       "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.12428268217907397,
-      "memoryBytes": 447037440,
+      "cpu": 0.141751779634788,
+      "memoryBytes": 482820096,
       "confidence": "high"
     },
     {
-      "agentId": "f602dc907f33819c",
+      "agentId": "e1281ea90b7aea04",
       "processName": "Codex (Aperitif Renderer)",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0018703241895261845,
-      "memoryBytes": 60325888,
-      "confidence": "low"
-    },
-    {
-      "agentId": "8f38f679639b935e",
-      "processName": "ssh",
-      "status": "running",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 3,
-      "memoryBytes": 4489216,
+      "cpu": 0.015424164524421594,
+      "memoryBytes": 68550656,
       "confidence": "low"
     },
     {
@@ -57,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00003929736314693284,
+      "cpu": 0.00003868023053417398,
       "memoryBytes": 8060928,
       "confidence": "low"
     },
@@ -68,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00003929736314693284,
+      "cpu": 0.00003868023053417398,
       "memoryBytes": 7897088,
       "confidence": "low"
     },
@@ -79,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.18359728062247024,
-      "memoryBytes": 146194432,
+      "cpu": 0.18369241480679224,
+      "memoryBytes": 142327808,
       "confidence": "low"
     },
     {
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.07101033520650764,
-      "memoryBytes": 78348288,
+      "cpu": 0.07105558349127761,
+      "memoryBytes": 78823424,
       "confidence": "low"
     },
     {
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0038118442252524855,
-      "memoryBytes": 44924928,
+      "cpu": 0.0038293428228832246,
+      "memoryBytes": 44908544,
+      "confidence": "low"
+    },
+    {
+      "agentId": "1b86bf8ec0c2eb65",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.20855739100158616,
+      "memoryBytes": 168165376,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1417359690,
-      "inputTokens": 30801048,
-      "outputTokens": 4002610,
-      "costUSD": 314.78452920000007
+      "totalTokens": 1420455771,
+      "inputTokens": 30883616,
+      "outputTokens": 4023483,
+      "costUSD": 315.4576592000001
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T10:41:13.408Z"
+  "receivedAt": "2026-12-07T10:46:34.265Z"
 }
