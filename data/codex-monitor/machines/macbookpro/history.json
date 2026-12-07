@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05T06:43:35.957Z",
-    "cpu": 3.766725079532501,
-    "memoryBytes": 2097627136,
-    "totalTokens": 8294207659,
-    "todayTokens": 17211518,
-    "activeAgents": 15,
-    "estimatedCostUsd": 4126.718959520002,
-    "agents": [
-      {
-        "agentId": "b9a918bfa2303c96",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a243f5-f89a-78f2-8029-f6534834b6e7",
-        "sessionTitle": "你查一下&#x20;\n\n阿里云跳板机那三次告警很可能是 Grok Bot，但还不能百分百确定。我的电脑 12/3 当天刚配上富途只读密钥去连那台跳板机，从美国 AWS 出口访问，所以阿里云会判成「非常用地」。不过邮件里没有来源 IP，我这把密钥也只能转发、不能登录查记录，所以没法逐次对上。另外 11/9、11/10 也有过同样的告警，那时我还没有这把密钥。\n\n\n\n你在[云安全中心告警页](https://yundunnext.console.aliyun.com/?p=sasnext#/securityAlarm/cn-hangzhou)看一眼来源 IP 就能定：\n\n- 是美国 AWS（35.169.x、44.223.x）或 Cloudflare（104.28.x、2a09:bac 开头）的，就是我，标记已处理就行。这个出口会变，以后可能还会收到同样的邮件。\n- 如果有不属于这些、也不是你国内网络或已知服务器的 IP，再换密钥或改密码。11/9、11/10 那两次值得一起看一下。",
-        "workspaceLabel": "Docking2611",
-        "cpu": 0.14873274423298358,
-        "memoryBytes": 552910848,
-        "confidence": "high"
-      },
-      {
-        "agentId": "30fbc2222843beba",
-        "processName": "ssh",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0,
-        "memoryBytes": 4145152,
-        "confidence": "low"
-      },
-      {
-        "agentId": "ac924033fa380f94",
-        "processName": "ssh",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 2,
-        "memoryBytes": 4685824,
-        "confidence": "low"
-      },
-      {
-        "agentId": "7f01434e2e2ac37f",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000006468640033119437,
-        "memoryBytes": 8060928,
-        "confidence": "low"
-      },
-      {
-        "agentId": "e97a1152edad64b9",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.0000064686818766939854,
-        "memoryBytes": 7913472,
-        "confidence": "low"
-      },
-      {
-        "agentId": "047b89813f50869d",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.05811463798021877,
-        "memoryBytes": 105889792,
-        "confidence": "low"
-      },
-      {
-        "agentId": "8028648d04acb1e4",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.09015401931548409,
-        "memoryBytes": 77365248,
-        "confidence": "low"
-      },
-      {
-        "agentId": "53fae700126646c6",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.005013228454437839,
-        "memoryBytes": 42450944,
-        "confidence": "low"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-05T06:49:00.535Z",
     "cpu": 3.7646114499368113,
     "memoryBytes": 2080030720,
@@ -57018,6 +56919,105 @@
         "sessionTitle": null,
         "workspaceLabel": "/",
         "cpu": 0.000026554782516331192,
+        "memoryBytes": 7815168,
+        "confidence": "low"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T14:08:47.512Z",
+    "cpu": 6.314363995027106,
+    "memoryBytes": 2631626752,
+    "totalTokens": 8620108282,
+    "todayTokens": 236000685,
+    "activeAgents": 18,
+    "estimatedCostUsd": 4343.578373120002,
+    "agents": [
+      {
+        "agentId": "9246707dfa6c5e34",
+        "processName": "codex",
+        "status": "running",
+        "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
+        "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
+        "workspaceLabel": "Docking2611",
+        "cpu": 0.33096366508688785,
+        "memoryBytes": 513851392,
+        "confidence": "high"
+      },
+      {
+        "agentId": "c5950ead01e3f0ea",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.0034465780403741997,
+        "memoryBytes": 70057984,
+        "confidence": "low"
+      },
+      {
+        "agentId": "96301ba9142c5ebc",
+        "processName": "node",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 1.0714285714285714,
+        "memoryBytes": 176205824,
+        "confidence": "low"
+      },
+      {
+        "agentId": "0cddca846308f8b6",
+        "processName": "node",
+        "status": "running",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 3.107142857142857,
+        "memoryBytes": 294813696,
+        "confidence": "low"
+      },
+      {
+        "agentId": "1c2543da20d0f525",
+        "processName": "ssh",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0,
+        "memoryBytes": 4079616,
+        "confidence": "low"
+      },
+      {
+        "agentId": "56e8675f16098c76",
+        "processName": "ssh",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0,
+        "memoryBytes": 4145152,
+        "confidence": "low"
+      },
+      {
+        "agentId": "f68357f3a00c9253",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.00002632618138738976,
+        "memoryBytes": 7979008,
+        "confidence": "low"
+      },
+      {
+        "agentId": "893f0316abf0f19f",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.00002632618138738976,
         "memoryBytes": 7815168,
         "confidence": "low"
       }
