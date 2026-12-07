@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05T02:09:52.160Z",
-    "cpu": 2.8364712230979334,
-    "memoryBytes": 2265481216,
-    "totalTokens": 8277974585,
-    "todayTokens": 978444,
-    "activeAgents": 20,
-    "estimatedCostUsd": 4095.7267635200014,
-    "agents": [
-      {
-        "agentId": "b9a918bfa2303c96",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a243f5-f89a-78f2-8029-f6534834b6e7",
-        "sessionTitle": "你查一下&#x20;\n\n阿里云跳板机那三次告警很可能是 Grok Bot，但还不能百分百确定。我的电脑 12/3 当天刚配上富途只读密钥去连那台跳板机，从美国 AWS 出口访问，所以阿里云会判成「非常用地」。不过邮件里没有来源 IP，我这把密钥也只能转发、不能登录查记录，所以没法逐次对上。另外 11/9、11/10 也有过同样的告警，那时我还没有这把密钥。\n\n\n\n你在[云安全中心告警页](https://yundunnext.console.aliyun.com/?p=sasnext#/securityAlarm/cn-hangzhou)看一眼来源 IP 就能定：\n\n- 是美国 AWS（35.169.x、44.223.x）或 Cloudflare（104.28.x、2a09:bac 开头）的，就是我，标记已处理就行。这个出口会变，以后可能还会收到同样的邮件。\n- 如果有不属于这些、也不是你国内网络或已知服务器的 IP，再换密钥或改密码。11/9、11/10 那两次值得一起看一下。",
-        "workspaceLabel": "Docking2611",
-        "cpu": 0.1549028690541675,
-        "memoryBytes": 525942784,
-        "confidence": "high"
-      },
-      {
-        "agentId": "8cc8673f8b5dfd1e",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a243f5-fa28-7883-a59c-c02ebd3eaeca",
-        "sessionTitle": null,
-        "workspaceLabel": null,
-        "cpu": 0.1549028690541675,
-        "memoryBytes": 525942784,
-        "confidence": "high"
-      },
-      {
-        "agentId": "7563e031c11865ca",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a2396a-33d7-7ee1-95fc-df9329fd9f42",
-        "sessionTitle": "这个预测模型是什么?",
-        "workspaceLabel": "notion",
-        "cpu": 0.1549028690541675,
-        "memoryBytes": 525942784,
-        "confidence": "high"
-      },
-      {
-        "agentId": "1038205895ec8f8f",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a23fb5-157b-7443-b1d4-49842ce339f2",
-        "sessionTitle": "",
-        "workspaceLabel": "zen",
-        "cpu": 0.1549028690541675,
-        "memoryBytes": 525942784,
-        "confidence": "high"
-      },
-      {
-        "agentId": "ed3d95ed28555781",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a23fbd-ea01-7db1-8e51-0fc8f7829c66",
-        "sessionTitle": null,
-        "workspaceLabel": null,
-        "cpu": 0.1549028690541675,
-        "memoryBytes": 525942784,
-        "confidence": "high"
-      },
-      {
-        "agentId": "cda6876e08dc2b93",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a24176-a5dc-7071-9b0c-17c6c6d1f3dc",
-        "sessionTitle": "用我的电脑保存这个[https://www.yuque.com/liujunling/grsayu/hyykz3cbfig4qzd7](https://www.yuque.com/liujunling/grsayu/hyykz3cbfig4qzd7) 到下载文件夹",
-        "workspaceLabel": "Docking2611",
-        "cpu": 0.1549028690541675,
-        "memoryBytes": 525942784,
-        "confidence": "high"
-      },
-      {
-        "agentId": "7f01434e2e2ac37f",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000007237461098646595,
-        "memoryBytes": 8060928,
-        "confidence": "low"
-      },
-      {
-        "agentId": "e97a1152edad64b9",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000007237513479868856,
-        "memoryBytes": 7913472,
-        "confidence": "low"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-05T02:15:18.191Z",
     "cpu": 1.9960218280066424,
     "memoryBytes": 2382626816,
@@ -57019,6 +56920,105 @@
         "workspaceLabel": "/",
         "cpu": 0.0038492999085791273,
         "memoryBytes": 44892160,
+        "confidence": "low"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T09:27:22.242Z",
+    "cpu": 1.2727134357660363,
+    "memoryBytes": 2031763456,
+    "totalTokens": 8449246475,
+    "todayTokens": 65138878,
+    "activeAgents": 14,
+    "estimatedCostUsd": 4302.322990320002,
+    "agents": [
+      {
+        "agentId": "f602dc907f33819c",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.003376748673420164,
+        "memoryBytes": 68632576,
+        "confidence": "low"
+      },
+      {
+        "agentId": "f68357f3a00c9253",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000047384382107657316,
+        "memoryBytes": 8273920,
+        "confidence": "low"
+      },
+      {
+        "agentId": "893f0316abf0f19f",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000047384382107657316,
+        "memoryBytes": 7897088,
+        "confidence": "low"
+      },
+      {
+        "agentId": "73ffece6bac581fb",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.14239006823351025,
+        "memoryBytes": 143605760,
+        "confidence": "low"
+      },
+      {
+        "agentId": "0a8d54ddb9f2270e",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.07008150113722517,
+        "memoryBytes": 78741504,
+        "confidence": "low"
+      },
+      {
+        "agentId": "22bf437cdde8d9ee",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.0038855193328279,
+        "memoryBytes": 44892160,
+        "confidence": "low"
+      },
+      {
+        "agentId": "1b86bf8ec0c2eb65",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.20222748815165878,
+        "memoryBytes": 165445632,
+        "confidence": "low"
+      },
+      {
+        "agentId": "05f0ec8ff14a9ace",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.6927962085308057,
+        "memoryBytes": 710410240,
         "confidence": "low"
       }
     ]
