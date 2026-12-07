@@ -1,22 +1,44 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T00:00:13.945Z",
+  "syncedAt": "2026-12-07T00:05:38.384Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 17,
-    "todayTokens": 15216112,
-    "weekTokens": 1545342251,
-    "totalTokens": 8384107597,
-    "estimatedCostUsd": 4285.957502720002,
-    "cpu": 3.7023698457815746,
-    "memoryBytes": 1572290560
+    "activeAgents": 16,
+    "todayTokens": 1868863,
+    "weekTokens": 1498170176,
+    "totalTokens": 8385976460,
+    "estimatedCostUsd": 4286.348787120001,
+    "cpu": 3.7059750803794698,
+    "memoryBytes": 1887993856
   },
   "agents": [
+    {
+      "agentId": "480ef843bf107e20",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a24dce-0072-74b3-a515-f99ea2ccf489",
+      "sessionTitle": "你再查一下 **DK 日销售又取数失败**（12-06 22:00），近 5 天已经失败 3 次（12/03、12/05、12/06），今天没法和上周对比。最近一次成功是 12/04：今日 42,840，上周 184,440。  为什么又出问题? 如何避免?",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.09589830944057673,
+      "memoryBytes": 410042368,
+      "confidence": "high"
+    },
+    {
+      "agentId": "5c32c8d460750700",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": "01a24dce-3b7a-7672-b789-d33fe6c99fb7",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.09589830944057673,
+      "memoryBytes": 410042368,
+      "confidence": "high"
+    },
     {
       "agentId": "208700f00e9660a8",
       "processName": "Autoupdate",
@@ -24,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.006130168253554193,
-      "memoryBytes": 9814016,
+      "cpu": 0.006115061112344157,
+      "memoryBytes": 9994240,
       "confidence": "low"
     },
     {
@@ -35,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000006596458361505707,
+      "cpu": 0.000006589460158476518,
       "memoryBytes": 7028736,
       "confidence": "low"
     },
@@ -46,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0000032982400591044622,
+      "cpu": 0.000003294740934520319,
       "memoryBytes": 6340608,
       "confidence": "low"
     },
@@ -57,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08856104382701391,
-      "memoryBytes": 87851008,
+      "cpu": 0.08888222619055464,
+      "memoryBytes": 106545152,
       "confidence": "low"
     },
     {
@@ -68,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08211628275152379,
-      "memoryBytes": 62980096,
+      "cpu": 0.08215765994319867,
+      "memoryBytes": 65716224,
       "confidence": "low"
     },
     {
@@ -79,30 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004389957518668039,
+      "cpu": 0.004388594924781064,
       "memoryBytes": 32079872,
-      "confidence": "low"
-    },
-    {
-      "agentId": "2bf003687b820ebc",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.291327493172553,
-      "memoryBytes": 127320064,
-      "confidence": "low"
-    },
-    {
-      "agentId": "236f739a42fcbe44",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "running",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 2.8723267411638984,
-      "memoryBytes": 686522368,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1349092589,
-      "inputTokens": 28764421,
-      "outputTokens": 3575016,
-      "costUSD": 297.3956004
+      "totalTokens": 1350961452,
+      "inputTokens": 28834306,
+      "outputTokens": 3582250,
+      "costUSD": 297.7868848
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T00:00:16.789Z"
+  "receivedAt": "2026-12-07T00:05:41.356Z"
 }
