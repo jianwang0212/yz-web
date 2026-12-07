@@ -1,35 +1,24 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T06:48:15.945Z",
+  "syncedAt": "2026-12-07T06:53:35.767Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 17,
-    "todayTokens": 56479893,
-    "weekTokens": 1552781206,
-    "totalTokens": 8440587490,
-    "estimatedCostUsd": 4300.180458720001,
-    "cpu": 2.5888096337732147,
-    "memoryBytes": 1922023424
+    "activeAgents": 15,
+    "todayTokens": 57122512,
+    "weekTokens": 1553423825,
+    "totalTokens": 8441230109,
+    "estimatedCostUsd": 4300.291661520002,
+    "cpu": 0.973679635285251,
+    "memoryBytes": 1542750208
   },
   "agents": [
     {
-      "agentId": "86d99179be5ad9b6",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "autopilot-src",
-      "cpu": 1.6091954022988506,
-      "memoryBytes": 324829184,
-      "confidence": "low"
-    },
-    {
-      "agentId": "8a460d3909f31a1b",
+      "agentId": "f8fddda8ea870ad4",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
@@ -40,24 +29,13 @@
       "confidence": "low"
     },
     {
-      "agentId": "fbf35a131b4e1776",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
       "agentId": "f68357f3a00c9253",
       "processName": "browser_crashpad_handler",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00008652764558276369,
+      "cpu": 0.00008418925745074928,
       "memoryBytes": 8273920,
       "confidence": "low"
     },
@@ -68,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00008652764558276369,
+      "cpu": 0.00008418925745074928,
       "memoryBytes": 7897088,
       "confidence": "low"
     },
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.03435147529635719,
-      "memoryBytes": 132120576,
+      "cpu": 0.033928270752651965,
+      "memoryBytes": 124469248,
       "confidence": "low"
     },
     {
@@ -90,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.06827031236480055,
-      "memoryBytes": 78069760,
+      "cpu": 0.06810910927765618,
+      "memoryBytes": 77447168,
       "confidence": "low"
     },
     {
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004066799342389894,
+      "cpu": 0.004041084357635966,
       "memoryBytes": 44646400,
+      "confidence": "low"
+    },
+    {
+      "agentId": "1b86bf8ec0c2eb65",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.19370052214923364,
+      "memoryBytes": 145129472,
+      "confidence": "low"
+    },
+    {
+      "agentId": "05f0ec8ff14a9ace",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.5474145191173994,
+      "memoryBytes": 542867456,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1405572482,
-      "inputTokens": 30276215,
-      "outputTokens": 3902603,
-      "costUSD": 311.61855640000005
+      "totalTokens": 1406215101,
+      "inputTokens": 30280558,
+      "outputTokens": 3906511,
+      "costUSD": 311.72975920000005
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T06:48:18.971Z"
+  "receivedAt": "2026-12-07T06:53:38.784Z"
 }
