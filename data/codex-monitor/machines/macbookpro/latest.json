@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T13:20:55.513Z",
+  "syncedAt": "2026-12-07T13:26:32.853Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 16,
-    "todayTokens": 184836055,
-    "weekTokens": 1681137368,
-    "totalTokens": 8568943652,
-    "estimatedCostUsd": 4330.820225320002,
-    "cpu": 2.748557834157487,
-    "memoryBytes": 2508455936
+    "activeAgents": 15,
+    "todayTokens": 188373057,
+    "weekTokens": 1684674370,
+    "totalTokens": 8572480654,
+    "estimatedCostUsd": 4331.843286720002,
+    "cpu": 2.3384819394674214,
+    "memoryBytes": 2132574208
   },
   "agents": [
     {
@@ -24,8 +24,8 @@
       "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
       "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.29096761329649357,
-      "memoryBytes": 509575168,
+      "cpu": 0.2947799097065463,
+      "memoryBytes": 510263296,
       "confidence": "high"
     },
     {
@@ -35,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000028480291638186374,
-      "memoryBytes": 7995392,
+      "cpu": 0.00002821272393849626,
+      "memoryBytes": 7979008,
       "confidence": "low"
     },
     {
@@ -46,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000028480291638186374,
-      "memoryBytes": 7831552,
+      "cpu": 0.00002821272393849626,
+      "memoryBytes": 7815168,
       "confidence": "low"
     },
     {
@@ -57,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.23806675780359993,
-      "memoryBytes": 139542528,
+      "cpu": 0.24457610382282408,
+      "memoryBytes": 138608640,
       "confidence": "low"
     },
     {
@@ -68,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.06952039188881294,
-      "memoryBytes": 78331904,
+      "cpu": 0.0695443645083933,
+      "memoryBytes": 78381056,
       "confidence": "low"
     },
     {
@@ -79,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0037309182046024155,
-      "memoryBytes": 44318720,
+      "cpu": 0.003724079559881507,
+      "memoryBytes": 44515328,
       "confidence": "low"
     },
     {
@@ -90,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.22342486043067109,
-      "memoryBytes": 169525248,
+      "cpu": 0.22369571964673685,
+      "memoryBytes": 172736512,
       "confidence": "low"
     },
     {
@@ -101,8 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.9864418366184344,
-      "memoryBytes": 755941376,
+      "cpu": 1.0026805112722554,
+      "memoryBytes": 756482048,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1533928644,
-      "inputTokens": 32246573,
-      "outputTokens": 4433943,
-      "costUSD": 342.2583230000001
+      "totalTokens": 1537465646,
+      "inputTokens": 32267618,
+      "outputTokens": 4449868,
+      "costUSD": 343.2813844000001
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T13:21:02.306Z"
+  "receivedAt": "2026-12-07T13:26:40.242Z"
 }
