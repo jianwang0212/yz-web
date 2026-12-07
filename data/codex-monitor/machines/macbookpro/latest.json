@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-07T00:05:38.384Z",
+  "syncedAt": "2026-12-07T00:11:00.587Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,36 +9,14 @@
   },
   "summary": {
     "activeAgents": 16,
-    "todayTokens": 1868863,
-    "weekTokens": 1498170176,
-    "totalTokens": 8385976460,
-    "estimatedCostUsd": 4286.348787120001,
-    "cpu": 3.7059750803794698,
-    "memoryBytes": 1887993856
+    "todayTokens": 2361509,
+    "weekTokens": 1498662822,
+    "totalTokens": 8386469106,
+    "estimatedCostUsd": 4286.423874320001,
+    "cpu": 3.705052366165115,
+    "memoryBytes": 1860698112
   },
   "agents": [
-    {
-      "agentId": "480ef843bf107e20",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a24dce-0072-74b3-a515-f99ea2ccf489",
-      "sessionTitle": "你再查一下 **DK 日销售又取数失败**（12-06 22:00），近 5 天已经失败 3 次（12/03、12/05、12/06），今天没法和上周对比。最近一次成功是 12/04：今日 42,840，上周 184,440。  为什么又出问题? 如何避免?",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.09589830944057673,
-      "memoryBytes": 410042368,
-      "confidence": "high"
-    },
-    {
-      "agentId": "5c32c8d460750700",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a24dce-3b7a-7672-b789-d33fe6c99fb7",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.09589830944057673,
-      "memoryBytes": 410042368,
-      "confidence": "high"
-    },
     {
       "agentId": "208700f00e9660a8",
       "processName": "Autoupdate",
@@ -46,7 +24,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.006115061112344157,
+      "cpu": 0.006099935107073329,
       "memoryBytes": 9994240,
       "confidence": "low"
     },
@@ -57,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000006589460158476518,
+      "cpu": 0.0000065824334598257625,
       "memoryBytes": 7028736,
       "confidence": "low"
     },
@@ -68,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000003294740934520319,
+      "cpu": 0.0000032912275620560958,
       "memoryBytes": 6340608,
       "confidence": "low"
     },
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08888222619055464,
-      "memoryBytes": 106545152,
+      "cpu": 0.08896188100237627,
+      "memoryBytes": 106971136,
       "confidence": "low"
     },
     {
@@ -90,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08215765994319867,
+      "cpu": 0.08213587503867192,
       "memoryBytes": 65716224,
       "confidence": "low"
     },
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004388594924781064,
+      "cpu": 0.004390497567782831,
       "memoryBytes": 32079872,
+      "confidence": "low"
+    },
+    {
+      "agentId": "2bf003687b820ebc",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.29135975565604905,
+      "memoryBytes": 146767872,
+      "confidence": "low"
+    },
+    {
+      "agentId": "236f739a42fcbe44",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "running",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 2.872640981588631,
+      "memoryBytes": 765050880,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1350961452,
-      "inputTokens": 28834306,
-      "outputTokens": 3582250,
-      "costUSD": 297.7868848
+      "totalTokens": 1351454098,
+      "inputTokens": 28836590,
+      "outputTokens": 3584420,
+      "costUSD": 297.861972
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-07T00:05:41.356Z"
+  "receivedAt": "2026-12-07T00:11:03.473Z"
 }
