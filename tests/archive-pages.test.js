@@ -216,3 +216,16 @@ test('dockingtech finance modal requires its own password before rendering chart
   expectIncludes(yearReviewHtml, "document.addEventListener('docking-tech-financial-locked', destroyDockingTechChart)");
   assert.equal(yearReviewHtml.includes('docking-tech-financial-authenticated'), false);
 });
+
+test('2025 public review keeps the feedback form and excludes private finance data', () => {
+  const localized = readFileSync(new URL('../i18n.js', import.meta.url), 'utf8');
+  const vercel = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url), 'utf8'));
+  for (const route of ['/year-review', '/year-review.html']) {
+    assert.equal(vercel.rewrites.find(({ source }) => source === route)?.destination, '/year-review.html');
+  }
+  expectIncludes(yearReviewHtml, '<section id="year-review"');
+  expectIncludes(yearReviewHtml, '<form id="year-review-form"');
+  expectIncludes(yearReviewHtml, "fetch('/api/submit-feedback'");
+  assert.doesNotMatch(yearReviewHtml, /id="financial-content"|financial-authenticated|incomePieChart|expensePieChart/);
+  assert.doesNotMatch(localized, /yearReview\.financial\.(?:salaryNote|assetScale|incomeDetails|expenseDetails|income2025|total2025)/);
+});
