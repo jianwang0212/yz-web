@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-08T10:55:38.592Z",
+  "syncedAt": "2026-12-08T11:07:30.239Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,23 +9,45 @@
   },
   "summary": {
     "activeAgents": 16,
-    "todayTokens": 227950221,
-    "weekTokens": 1857666305,
-    "totalTokens": 8951293989,
-    "estimatedCostUsd": 4415.790203720002,
-    "cpu": 3.4007773061753563,
-    "memoryBytes": 2354397184
+    "todayTokens": 228657876,
+    "weekTokens": 1858373960,
+    "totalTokens": 8952001644,
+    "estimatedCostUsd": 4416.066384120002,
+    "cpu": 3.523127464177469,
+    "memoryBytes": 2476883968
   },
   "agents": [
     {
-      "agentId": "65006be054c9dbc2",
+      "agentId": "ccd5eceb8961cd20",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a25555-6f7c-7661-b711-8772430798c5",
+      "sessionTitle": "帮我查下我最近 confluence 修改的内容,",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.2753687029760541,
+      "memoryBytes": 547962880,
+      "confidence": "high"
+    },
+    {
+      "agentId": "385133c35b02d1f1",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.10204081632653061,
+      "memoryBytes": 68714496,
+      "confidence": "low"
+    },
+    {
+      "agentId": "7c8e75e1f7e33891",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
       "cpu": 0,
-      "memoryBytes": 4325376,
+      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -35,19 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002276961291658042,
+      "cpu": 0.0022362536174690873,
       "memoryBytes": 105218048,
-      "confidence": "low"
-    },
-    {
-      "agentId": "aadd68d1ea1d5a35",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.015195179460309145,
-      "memoryBytes": 63455232,
       "confidence": "low"
     },
     {
@@ -57,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000008865248226950355,
+      "cpu": 0.00000880971888187048,
       "memoryBytes": 8372224,
       "confidence": "low"
     },
@@ -68,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000008865248226950355,
+      "cpu": 0.00000880971888187048,
       "memoryBytes": 7815168,
       "confidence": "low"
     },
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.590177304964539,
-      "memoryBytes": 151797760,
+      "cpu": 0.5923743073358528,
+      "memoryBytes": 146948096,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.07273936170212766,
-      "memoryBytes": 80412672,
-      "confidence": "low"
-    },
-    {
-      "agentId": "22bf437cdde8d9ee",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0037145390070921986,
-      "memoryBytes": 43565056,
+      "cpu": 0.07296209177965131,
+      "memoryBytes": 80969728,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1916278981,
-      "inputTokens": 35918685,
-      "outputTokens": 5268712,
-      "costUSD": 427.22830140000013
+      "totalTokens": 1916986636,
+      "inputTokens": 36011104,
+      "outputTokens": 5271724,
+      "costUSD": 427.5044818000002
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-08T10:55:41.637Z"
+  "receivedAt": "2026-12-08T11:07:33.877Z"
 }
