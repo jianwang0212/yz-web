@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-08T21:33:34.148Z",
+  "syncedAt": "2026-12-08T21:38:54.023Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 15,
-    "todayTokens": 5455054,
-    "weekTokens": 1142907115,
-    "totalTokens": 8957692325,
-    "estimatedCostUsd": 4417.397326920002,
-    "cpu": 3.090962138696314,
-    "memoryBytes": 1964867584
+    "activeAgents": 16,
+    "todayTokens": 11362417,
+    "weekTokens": 1148814478,
+    "totalTokens": 8963599688,
+    "estimatedCostUsd": 4418.235534520002,
+    "cpu": 3.089582537032622,
+    "memoryBytes": 1978810368
   },
   "agents": [
     {
@@ -24,9 +24,20 @@
       "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
       "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.22345122492073263,
-      "memoryBytes": 359383040,
+      "cpu": 0.2251124571473866,
+      "memoryBytes": 364085248,
       "confidence": "high"
+    },
+    {
+      "agentId": "476e299ba75b1711",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4079616,
+      "confidence": "low"
     },
     {
       "agentId": "385133c35b02d1f1",
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0017546658159196045,
+      "cpu": 0.0017662255496388465,
       "memoryBytes": 56885248,
       "confidence": "low"
     },
@@ -46,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0018002994182190302,
+      "cpu": 0.0017894479082295768,
       "memoryBytes": 100696064,
       "confidence": "low"
     },
@@ -57,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0000066191850459371445,
+      "cpu": 0.000006605194324817036,
       "memoryBytes": 7962624,
       "confidence": "low"
     },
@@ -68,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0000066191850459371445,
+      "cpu": 0.000006605194324817036,
       "memoryBytes": 7798784,
       "confidence": "low"
     },
@@ -79,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.46287299107733854,
+      "cpu": 0.46192765991175455,
       "memoryBytes": 99270656,
       "confidence": "low"
     },
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08005904313060976,
-      "memoryBytes": 78692352,
-      "confidence": "low"
-    },
-    {
-      "agentId": "22bf437cdde8d9ee",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.004163467393894464,
-      "memoryBytes": 43466752,
+      "cpu": 0.08007477079975693,
+      "memoryBytes": 78643200,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1922677317,
-      "inputTokens": 36327305,
-      "outputTokens": 5287996,
-      "costUSD": 428.8354246000001
+      "totalTokens": 1928584680,
+      "inputTokens": 36397632,
+      "outputTokens": 5299496,
+      "costUSD": 429.6736322000001
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-08T21:33:37.119Z"
+  "receivedAt": "2026-12-08T21:38:57.109Z"
 }
