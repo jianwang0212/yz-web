@@ -1,33 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-09T07:53:12.012Z",
+  "syncedAt": "2026-12-09T07:58:32.345Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 17,
-    "todayTokens": 44417661,
-    "weekTokens": 1181869722,
-    "totalTokens": 8996654932,
-    "estimatedCostUsd": 4427.070918720002,
-    "cpu": 2.96276595026577,
-    "memoryBytes": 2233303040
+    "activeAgents": 15,
+    "todayTokens": 44963796,
+    "weekTokens": 1182415857,
+    "totalTokens": 8997201067,
+    "estimatedCostUsd": 4427.160036720003,
+    "cpu": 2.9625488041699786,
+    "memoryBytes": 2175893504
   },
   "agents": [
-    {
-      "agentId": "7c0aefc3f310cfed",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a259c4-543c-7661-ba4f-a58fad8f39a0",
-      "sessionTitle": "帮我在本地实现一下 [https://linux.do/t/topic/3325100](https://linux.do/t/topic/3325100)",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.2024775827631635,
-      "memoryBytes": 509706240,
-      "confidence": "high"
-    },
     {
       "agentId": "a48993b95a0aa6af",
       "processName": "Codex (Aperitif Renderer)",
@@ -35,30 +24,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.04578313253012048,
-      "memoryBytes": 70713344,
-      "confidence": "low"
-    },
-    {
-      "agentId": "bc160193cee427bf",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "302050e0d4109174",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4177920,
+      "cpu": 0.04755434782608696,
+      "memoryBytes": 61095936,
       "confidence": "low"
     },
     {
@@ -68,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0016899028305872412,
-      "memoryBytes": 100728832,
+      "cpu": 0.0016838933386508913,
+      "memoryBytes": 100712448,
       "confidence": "low"
     },
     {
@@ -79,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000010624000679936044,
+      "cpu": 0.000010605915979933607,
       "memoryBytes": 8355840,
       "confidence": "low"
     },
@@ -90,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000005312000339968022,
+      "cpu": 0.000005302957989966803,
       "memoryBytes": 7798784,
       "confidence": "low"
     },
@@ -101,8 +68,41 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.47606147046793407,
-      "memoryBytes": 117833728,
+      "cpu": 0.475404880842534,
+      "memoryBytes": 116998144,
+      "confidence": "low"
+    },
+    {
+      "agentId": "0a8d54ddb9f2270e",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.08564277153796387,
+      "memoryBytes": 78413824,
+      "confidence": "low"
+    },
+    {
+      "agentId": "22bf437cdde8d9ee",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.004374940341722613,
+      "memoryBytes": 42729472,
+      "confidence": "low"
+    },
+    {
+      "agentId": "1b86bf8ec0c2eb65",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.23529723710028105,
+      "memoryBytes": 158629888,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1961639924,
-      "inputTokens": 37056415,
-      "outputTokens": 5376853,
-      "costUSD": 438.5090164000001
+      "totalTokens": 1962186059,
+      "inputTokens": 37061872,
+      "outputTokens": 5379291,
+      "costUSD": 438.59813440000016
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-09T07:53:15.235Z"
+  "receivedAt": "2026-12-09T07:58:35.041Z"
 }
