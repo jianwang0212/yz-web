@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-09T02:32:09.049Z",
+  "syncedAt": "2026-12-09T02:37:28.873Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 15,
-    "todayTokens": 34007345,
-    "weekTokens": 1171459406,
-    "totalTokens": 8986244616,
-    "estimatedCostUsd": 4424.492104920002,
-    "cpu": 2.977986306014314,
-    "memoryBytes": 2151645184
+    "activeAgents": 16,
+    "todayTokens": 38710385,
+    "weekTokens": 1176162446,
+    "totalTokens": 8990947656,
+    "estimatedCostUsd": 4425.690454120002,
+    "cpu": 2.9757922986037926,
+    "memoryBytes": 2135883776
   },
   "agents": [
     {
@@ -24,9 +24,20 @@
       "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
       "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.21451608130899194,
-      "memoryBytes": 458342400,
+      "cpu": 0.21539824576946928,
+      "memoryBytes": 460259328,
       "confidence": "high"
+    },
+    {
+      "agentId": "e136f7029b5f744d",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
+      "confidence": "low"
     },
     {
       "agentId": "385133c35b02d1f1",
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00172885751332661,
+      "cpu": 0.001736857183784558,
       "memoryBytes": 56426496,
       "confidence": "low"
     },
@@ -46,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0017826068503034678,
+      "cpu": 0.0017886568173175782,
       "memoryBytes": 101433344,
       "confidence": "low"
     },
@@ -57,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000005917509911829103,
+      "cpu": 0.000005906325674797708,
       "memoryBytes": 7962624,
       "confidence": "low"
     },
@@ -68,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000005917509911829103,
+      "cpu": 0.000005906325674797708,
       "memoryBytes": 7798784,
       "confidence": "low"
     },
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.44120953902597787,
-      "memoryBytes": 120078336,
+      "cpu": 0.4404169865926407,
+      "memoryBytes": 120127488,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08247825315107403,
-      "memoryBytes": 78856192,
-      "confidence": "low"
-    },
-    {
-      "agentId": "22bf437cdde8d9ee",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.004325699745547074,
-      "memoryBytes": 43253760,
+      "cpu": 0.08248774437422479,
+      "memoryBytes": 78905344,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1951229608,
-      "inputTokens": 36912072,
-      "outputTokens": 5341920,
-      "costUSD": 435.93020260000014
+      "totalTokens": 1955932648,
+      "inputTokens": 36925754,
+      "outputTokens": 5355822,
+      "costUSD": 437.12855180000014
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-09T02:32:12.037Z"
+  "receivedAt": "2026-12-09T02:37:31.757Z"
 }
