@@ -1,42 +1,53 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-09T02:00:05.588Z",
+  "syncedAt": "2026-12-09T02:05:26.246Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 16,
-    "todayTokens": 27287111,
-    "weekTokens": 1164739172,
-    "totalTokens": 8979524382,
-    "estimatedCostUsd": 4422.799094720002,
-    "cpu": 2.992664132235776,
-    "memoryBytes": 2173583360
+    "activeAgents": 17,
+    "todayTokens": 31560376,
+    "weekTokens": 1169012437,
+    "totalTokens": 8983797647,
+    "estimatedCostUsd": 4423.967182520002,
+    "cpu": 2.9964837732047056,
+    "memoryBytes": 2261794816
   },
   "agents": [
     {
-      "agentId": "9246707dfa6c5e34",
+      "agentId": "4990b1d0b42e3ab3",
       "processName": "codex",
-      "status": "running",
-      "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
-      "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
+      "status": "idle",
+      "sessionId": "01a25889-f4ee-7d71-8f02-56dd7149d6b0",
+      "sessionTitle": "",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.21464016137817923,
-      "memoryBytes": 461733888,
+      "cpu": 0.21586550525146075,
+      "memoryBytes": 459210752,
       "confidence": "high"
     },
     {
-      "agentId": "be7fe8ff96095fa5",
+      "agentId": "9246707dfa6c5e34",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
+      "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.21586550525146075,
+      "memoryBytes": 459210752,
+      "confidence": "high"
+    },
+    {
+      "agentId": "7e556f636f709403",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
       "cpu": 0,
-      "memoryBytes": 4063232,
+      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -46,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0017536004775763002,
+      "cpu": 0.0017431617987946223,
       "memoryBytes": 56426496,
       "confidence": "low"
     },
@@ -57,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.001788856731482424,
-      "memoryBytes": 101236736,
+      "cpu": 0.0017805442964678633,
+      "memoryBytes": 101138432,
       "confidence": "low"
     },
     {
@@ -68,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000005985658362563299,
+      "cpu": 0.000005974179595787008,
       "memoryBytes": 7962624,
       "confidence": "low"
     },
@@ -79,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000005985658362563299,
+      "cpu": 0.000005974179595787008,
       "memoryBytes": 7798784,
       "confidence": "low"
     },
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.4443752768366993,
-      "memoryBytes": 129236992,
-      "confidence": "low"
-    },
-    {
-      "agentId": "0a8d54ddb9f2270e",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.08235068775214587,
-      "memoryBytes": 78643200,
+      "cpu": 0.44515404422087734,
+      "memoryBytes": 120668160,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 1944509374,
-      "inputTokens": 36750804,
-      "outputTokens": 5331306,
-      "costUSD": 434.23719240000014
+      "totalTokens": 1948782639,
+      "inputTokens": 36908767,
+      "outputTokens": 5340368,
+      "costUSD": 435.40528020000016
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-09T02:00:08.649Z"
+  "receivedAt": "2026-12-09T02:05:29.277Z"
 }
