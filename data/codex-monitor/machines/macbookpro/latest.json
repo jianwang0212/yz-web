@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-10T04:25:32.722Z",
+  "syncedAt": "2026-12-10T04:32:18.305Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 20,
-    "todayTokens": 70629111,
-    "weekTokens": 1020773452,
-    "totalTokens": 9068695270,
-    "estimatedCostUsd": 4452.087595320001,
-    "cpu": 3.6996731106825167,
-    "memoryBytes": 2737766400
+    "activeAgents": 24,
+    "todayTokens": 72992235,
+    "weekTokens": 1023136576,
+    "totalTokens": 9071058394,
+    "estimatedCostUsd": 4452.577808120001,
+    "cpu": 32.27686007874095,
+    "memoryBytes": 2872877056
   },
   "agents": [
+    {
+      "agentId": "952025c8612ae729",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a25e36-d949-72b1-9f70-a25a02dc9221",
+      "sessionTitle": "语雀登录窗口准备好了，大约 2 分钟：\n\n1. 在 Mac 终端运行： `sh /Users/Zi/Code/CodexWorkspace/projects/ly-yuque-mac-20261210/src/open_login.sh`\n2. 会弹出一个新的 Chrome 窗口，用的是一套单独的配置，和你日常用的 Chrome 完全分开。在里面登录语雀，登录页有「记住我」或「保持登录」就勾上。\n3. 确认能看到「总表-第三期」这张表。\n4. 按 Command+Q 彻底退出这个 Chrome，然后告诉我一声。",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.17883060138432294,
+      "memoryBytes": 533807104,
+      "confidence": "high"
+    },
     {
       "agentId": "b5b73b206f6d6e49",
       "processName": "codex",
@@ -24,8 +35,19 @@
       "sessionId": "01a25d76-d083-7e50-b12d-8a3b620d2ca1",
       "sessionTitle": "/goal 跟我一比一复刻这个网站; [https://learnduan.com/](https://learnduan.com/) , 直接做到我的服务器上 8.216.38.222 一定要确保一模一样. 每一个细节. 你自己要审核好",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.17742612171418984,
-      "memoryBytes": 526630912,
+      "cpu": 0.17883060138432294,
+      "memoryBytes": 533807104,
+      "confidence": "high"
+    },
+    {
+      "agentId": "c585526eec71a2bd",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a25e37-0d46-7301-a343-d34dc1f0c3c9",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.17883060138432294,
+      "memoryBytes": 533807104,
       "confidence": "high"
     },
     {
@@ -35,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.007574453434326046,
-      "memoryBytes": 148766720,
+      "cpu": 0.007338551859099804,
+      "memoryBytes": 147554304,
       "confidence": "low"
     },
     {
@@ -46,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.003787226717163023,
-      "memoryBytes": 113049600,
+      "cpu": 0.0035877364644487935,
+      "memoryBytes": 113065984,
       "confidence": "low"
     },
     {
@@ -57,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.007060444291372481,
-      "memoryBytes": 137969664,
+      "cpu": 0.007504078303425776,
+      "memoryBytes": 136134656,
       "confidence": "low"
     },
     {
@@ -68,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0015803668403646437,
+      "cpu": 0.001583348050350468,
       "memoryBytes": 93634560,
       "confidence": "low"
     },
@@ -79,30 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.25382783259612113,
-      "memoryBytes": 29818880,
-      "confidence": "low"
-    },
-    {
-      "agentId": "23a18702f34936b2",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.007978723404255319,
-      "memoryBytes": 68714496,
-      "confidence": "low"
-    },
-    {
-      "agentId": "d11c4e44b7d23734",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0,
-      "memoryBytes": 4145152,
+      "cpu": 0.2286940527283875,
+      "memoryBytes": 29786112,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 2033680262,
-      "inputTokens": 38864346,
-      "outputTokens": 5577388,
-      "costUSD": 457.2576366
+      "totalTokens": 2036043386,
+      "inputTokens": 38936504,
+      "outputTokens": 5589186,
+      "costUSD": 457.7478494
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-10T04:25:35.753Z"
+  "receivedAt": "2026-12-10T04:32:21.354Z"
 }
