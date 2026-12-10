@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07T17:12:35.951Z",
-    "cpu": 2.72127224664289,
-    "memoryBytes": 2229878784,
-    "totalTokens": 8806692404,
-    "todayTokens": 83348636,
-    "activeAgents": 16,
-    "estimatedCostUsd": 4382.972819320002,
-    "agents": [
-      {
-        "agentId": "9246707dfa6c5e34",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
-        "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
-        "workspaceLabel": "Docking2611",
-        "cpu": 0.4102260670856117,
-        "memoryBytes": 505479168,
-        "confidence": "high"
-      },
-      {
-        "agentId": "c5950ead01e3f0ea",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.0013779376865957285,
-        "memoryBytes": 59736064,
-        "confidence": "low"
-      },
-      {
-        "agentId": "f68357f3a00c9253",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000020401085337739967,
-        "memoryBytes": 7979008,
-        "confidence": "low"
-      },
-      {
-        "agentId": "893f0316abf0f19f",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000020401085337739967,
-        "memoryBytes": 7815168,
-        "confidence": "low"
-      },
-      {
-        "agentId": "73ffece6bac581fb",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.42870840728726767,
-        "memoryBytes": 136085504,
-        "confidence": "low"
-      },
-      {
-        "agentId": "0a8d54ddb9f2270e",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.06828243262541567,
-        "memoryBytes": 77053952,
-        "confidence": "low"
-      },
-      {
-        "agentId": "22bf437cdde8d9ee",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.003651794275455454,
-        "memoryBytes": 44630016,
-        "confidence": "low"
-      },
-      {
-        "agentId": "1b86bf8ec0c2eb65",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.23701875012751716,
-        "memoryBytes": 179388416,
-        "confidence": "low"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-07T17:17:56.615Z",
     "cpu": 2.7349536048490575,
     "memoryBytes": 2174287872,
@@ -57019,6 +56920,105 @@
         "workspaceLabel": "/",
         "cpu": 0.23863197142132078,
         "memoryBytes": 154681344,
+        "confidence": "low"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-10T02:51:25.943Z",
+    "cpu": 4.365224618454093,
+    "memoryBytes": 2692497408,
+    "totalTokens": 9044707766,
+    "todayTokens": 46641607,
+    "activeAgents": 19,
+    "estimatedCostUsd": 4443.27777552,
+    "agents": [
+      {
+        "agentId": "f2f93c3ef730819f",
+        "processName": "codex",
+        "status": "idle",
+        "sessionId": "01a25dda-775e-7031-ad54-742533d66c1f",
+        "sessionTitle": null,
+        "workspaceLabel": null,
+        "cpu": 0.17528864488003837,
+        "memoryBytes": 466386944,
+        "confidence": "high"
+      },
+      {
+        "agentId": "76a350e61ff1f6a3",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.38461538461538464,
+        "memoryBytes": 164593664,
+        "confidence": "low"
+      },
+      {
+        "agentId": "efc429b7c09c4b68",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.19230769230769232,
+        "memoryBytes": 129613824,
+        "confidence": "low"
+      },
+      {
+        "agentId": "382fab51391f2d38",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.07894736842105263,
+        "memoryBytes": 68960256,
+        "confidence": "low"
+      },
+      {
+        "agentId": "f21971d708b7f38d",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.3289473684210526,
+        "memoryBytes": 161415168,
+        "confidence": "low"
+      },
+      {
+        "agentId": "203319276f52ab05",
+        "processName": "ssh",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0,
+        "memoryBytes": 4145152,
+        "confidence": "low"
+      },
+      {
+        "agentId": "7717ca3e0c968763",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.0016060194113369796,
+        "memoryBytes": 93241344,
+        "confidence": "low"
+      },
+      {
+        "agentId": "f68357f3a00c9253",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000007798426277577184,
+        "memoryBytes": 7962624,
         "confidence": "low"
       }
     ]
