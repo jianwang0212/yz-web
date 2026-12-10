@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-10T12:43:38.249Z",
+  "syncedAt": "2026-12-10T12:55:39.135Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 19,
-    "todayTokens": 158421742,
-    "weekTokens": 1108566083,
-    "totalTokens": 9156487901,
-    "estimatedCostUsd": 4478.9756921200005,
-    "cpu": 3.4664800525597403,
-    "memoryBytes": 2469986304
+    "activeAgents": 21,
+    "todayTokens": 159045779,
+    "weekTokens": 1109190120,
+    "totalTokens": 9157111938,
+    "estimatedCostUsd": 4479.359425320001,
+    "cpu": 4.920062777840129,
+    "memoryBytes": 2725212160
   },
   "agents": [
     {
@@ -24,8 +24,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002829527945090349,
-      "memoryBytes": 138838016,
+      "cpu": 0.0028011204481792717,
+      "memoryBytes": 137953280,
       "confidence": "low"
     },
     {
@@ -35,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0016809076901526825,
-      "memoryBytes": 98762752,
+      "cpu": 0.0016751798758719173,
+      "memoryBytes": 98680832,
       "confidence": "low"
     },
     {
@@ -46,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00316588686857367,
-      "memoryBytes": 120307712,
+      "cpu": 0.003158299461715918,
+      "memoryBytes": 114540544,
       "confidence": "low"
     },
     {
@@ -57,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0015482112998782072,
-      "memoryBytes": 100040704,
+      "cpu": 0.0015476294532908979,
+      "memoryBytes": 99860480,
       "confidence": "low"
     },
     {
@@ -68,8 +68,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.022787509520182787,
+      "cpu": 0.02229906987836871,
       "memoryBytes": 13533184,
+      "confidence": "low"
+    },
+    {
+      "agentId": "89a9e0ea3a081e4e",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "t46",
+      "cpu": 1.452012383900929,
+      "memoryBytes": 315764736,
+      "confidence": "low"
+    },
+    {
+      "agentId": "25b82be300c837da",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -79,30 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000006847462501583475,
+      "cpu": 0.000006830647750326164,
       "memoryBytes": 7962624,
-      "confidence": "low"
-    },
-    {
-      "agentId": "893f0316abf0f19f",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0000034237312507917374,
-      "memoryBytes": 7798784,
-      "confidence": "low"
-    },
-    {
-      "agentId": "73ffece6bac581fb",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.7099859969391843,
-      "memoryBytes": 135872512,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 2121472893,
-      "inputTokens": 43119073,
-      "outputTokens": 6578972,
-      "costUSD": 484.1457334000003
+      "totalTokens": 2122096930,
+      "inputTokens": 43194743,
+      "outputTokens": 6596907,
+      "costUSD": 484.5294666000003
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-10T12:43:42.566Z"
+  "receivedAt": "2026-12-10T12:55:43.405Z"
 }
