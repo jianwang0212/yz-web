@@ -1,22 +1,66 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-10T13:49:55.773Z",
+  "syncedAt": "2026-12-10T14:03:14.840Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 20,
+    "activeAgents": 23,
     "todayTokens": 161371093,
     "weekTokens": 1111515434,
     "totalTokens": 9159437252,
     "estimatedCostUsd": 4480.266894920001,
-    "cpu": 3.4743908172125053,
-    "memoryBytes": 2186231808
+    "cpu": 8.190072785982272,
+    "memoryBytes": 2649296896
   },
   "agents": [
+    {
+      "agentId": "6206092b4fdbd853",
+      "processName": "node",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 1.2428571428571429,
+      "memoryBytes": 165945344,
+      "confidence": "low"
+    },
+    {
+      "agentId": "fdbaca90b7ddcbcb",
+      "processName": "node",
+      "status": "running",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 3.471428571428571,
+      "memoryBytes": 286240768,
+      "confidence": "low"
+    },
+    {
+      "agentId": "e2ddde084c248d07",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4079616,
+      "confidence": "low"
+    },
+    {
+      "agentId": "f61c39fed028c11e",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
+      "confidence": "low"
+    },
     {
       "agentId": "76a350e61ff1f6a3",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002697252331736829,
-      "memoryBytes": 113410048,
+      "cpu": 0.0026685774999382276,
+      "memoryBytes": 113393664,
       "confidence": "low"
     },
     {
@@ -35,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0016637257373329972,
-      "memoryBytes": 96256000,
+      "cpu": 0.0016802154629240692,
+      "memoryBytes": 96239616,
       "confidence": "low"
     },
     {
@@ -46,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0030755268730462844,
-      "memoryBytes": 106610688,
+      "cpu": 0.0030640737354518275,
+      "memoryBytes": 106659840,
       "confidence": "low"
     },
     {
@@ -57,52 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.001542374852715844,
+      "cpu": 0.0015411890323750429,
       "memoryBytes": 99827712,
-      "confidence": "low"
-    },
-    {
-      "agentId": "dcc416b79985a81e",
-      "processName": "Autoupdate",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.020326086956521737,
-      "memoryBytes": 13516800,
-      "confidence": "low"
-    },
-    {
-      "agentId": "f68357f3a00c9253",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.000006755524330020874,
-      "memoryBytes": 7962624,
-      "confidence": "low"
-    },
-    {
-      "agentId": "893f0316abf0f19f",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.000003377762165010437,
-      "memoryBytes": 7798784,
-      "confidence": "low"
-    },
-    {
-      "agentId": "73ffece6bac581fb",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.716176778560668,
-      "memoryBytes": 119144448,
       "confidence": "low"
     }
   ],
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-10T13:49:59.862Z"
+  "receivedAt": "2026-12-10T14:03:17.871Z"
 }
