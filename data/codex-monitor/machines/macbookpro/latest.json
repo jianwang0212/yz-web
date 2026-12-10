@@ -1,22 +1,44 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-10T04:08:11.210Z",
+  "syncedAt": "2026-12-10T04:13:34.419Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 19,
-    "todayTokens": 56272672,
-    "weekTokens": 1006417013,
-    "totalTokens": 9054338831,
-    "estimatedCostUsd": 4446.95224372,
-    "cpu": 3.819915297927398,
-    "memoryBytes": 2646360064
+    "activeAgents": 22,
+    "todayTokens": 58450528,
+    "weekTokens": 1008594869,
+    "totalTokens": 9056516687,
+    "estimatedCostUsd": 4449.067945920001,
+    "cpu": 4.188971106816172,
+    "memoryBytes": 2845425664
   },
   "agents": [
+    {
+      "agentId": "e953919abb7f73a6",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a25e27-6cd3-7791-86db-569e0d470c45",
+      "sessionTitle": "帮我做了:&#x20;\n\n要你授权的只有老虎第二套只读这一个（语雀登录等看板管家把窗口准备好，我再叫你）。这套只读能查账户和成交，不能下单，大约 5 分钟，开始后 15 分钟内做完：\n\n1. Mac 上开一个终端，输入下面这行，窗口一直开着： `ssh -N -L 38461:127.0.0.1:38461 47.113.59.255`\n2. 再开第二个终端，输入： `ssh -t 47.113.59.255 /opt/tiger-readonly/tiger_trade_read.py authorize` 窗口里会出现一条以 `https://openapi-oauth2.tigerfintech.com/oauth2/authorize` 开头的链接。\n3. 在浏览器打开这条链接，登录老虎。账户选实盘 1692，只勾「账户查询、交易查询、基础读取」三项，**不要勾交易操作**，然后点「确认授权」。\n4. 第二个窗口出现 `authorized; credential values not displayed` 就成功了。关掉第一个窗口，跟我说一声，我去确认看板和 tiger-paper-ledger 都恢复了。",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.1747472931781588,
+      "memoryBytes": 539443200,
+      "confidence": "high"
+    },
+    {
+      "agentId": "b5b73b206f6d6e49",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a25d76-d083-7e50-b12d-8a3b620d2ca1",
+      "sessionTitle": "/goal 跟我一比一复刻这个网站; [https://learnduan.com/](https://learnduan.com/) , 直接做到我的服务器上 8.216.38.222 一定要确保一模一样. 每一个细节. 你自己要审核好",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.1747472931781588,
+      "memoryBytes": 539443200,
+      "confidence": "high"
+    },
     {
       "agentId": "76a350e61ff1f6a3",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.007340604026845637,
-      "memoryBytes": 143507456,
+      "cpu": 0.007072691552062868,
+      "memoryBytes": 144457728,
       "confidence": "low"
     },
     {
@@ -35,19 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0041946308724832215,
-      "memoryBytes": 113016832,
-      "confidence": "low"
-    },
-    {
-      "agentId": "382fab51391f2d38",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.00209819555182543,
-      "memoryBytes": 58998784,
+      "cpu": 0.00412573673870334,
+      "memoryBytes": 113164288,
       "confidence": "low"
     },
     {
@@ -57,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.007343684431389005,
-      "memoryBytes": 131301376,
+      "cpu": 0.0072720125786163515,
+      "memoryBytes": 137232384,
       "confidence": "low"
     },
     {
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0015843286560840064,
-      "memoryBytes": 92848128,
+      "cpu": 0.0015812020813032047,
+      "memoryBytes": 93995008,
       "confidence": "low"
     },
     {
@@ -79,30 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.39304531085353,
-      "memoryBytes": 44187648,
+      "cpu": 0.33603603603603605,
+      "memoryBytes": 44253184,
       "confidence": "low"
     },
     {
-      "agentId": "f68357f3a00c9253",
-      "processName": "browser_crashpad_handler",
+      "agentId": "23a18702f34936b2",
+      "processName": "Codex (Aperitif Renderer)",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000007658375199117755,
-      "memoryBytes": 8355840,
-      "confidence": "low"
-    },
-    {
-      "agentId": "893f0316abf0f19f",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0000038291875995588776,
-      "memoryBytes": 7798784,
+      "cpu": 0.18181818181818182,
+      "memoryBytes": 68681728,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 2019323823,
-      "inputTokens": 38314152,
-      "outputTokens": 5534983,
-      "costUSD": 452.12228500000003
+      "totalTokens": 2021501679,
+      "inputTokens": 38749266,
+      "outputTokens": 5540765,
+      "costUSD": 454.2379872
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-10T04:08:14.268Z"
+  "receivedAt": "2026-12-10T04:13:37.323Z"
 }
