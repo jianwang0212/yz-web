@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-10T09:15:16.049Z",
+  "syncedAt": "2026-12-10T09:21:17.058Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 20,
-    "todayTokens": 107408873,
-    "weekTokens": 1057553214,
-    "totalTokens": 9105475032,
-    "estimatedCostUsd": 4464.445376920001,
-    "cpu": 3.4727463343824727,
-    "memoryBytes": 2479177728
+    "activeAgents": 21,
+    "todayTokens": 108004591,
+    "weekTokens": 1058148932,
+    "totalTokens": 9106070750,
+    "estimatedCostUsd": 4464.658716920001,
+    "cpu": 3.4533229445421005,
+    "memoryBytes": 2485633024
   },
   "agents": [
     {
@@ -24,7 +24,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0033215425761366577,
+      "cpu": 0.0033119612755297015,
       "memoryBytes": 138788864,
       "confidence": "low"
     },
@@ -35,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0018980243292209473,
+      "cpu": 0.001910746889728674,
       "memoryBytes": 98844672,
       "confidence": "low"
     },
@@ -46,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0036669542709232097,
+      "cpu": 0.003609495095333135,
       "memoryBytes": 117456896,
       "confidence": "low"
     },
@@ -57,19 +57,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0015557848162022299,
+      "cpu": 0.0015581298037747485,
       "memoryBytes": 98402304,
       "confidence": "low"
     },
     {
-      "agentId": "6343dca777c8a36d",
+      "agentId": "a581cb7701c2cc43",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0,
+      "memoryBytes": 4145152,
+      "confidence": "low"
+    },
+    {
+      "agentId": "28824e96c186c733",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.019230769230769232,
-      "memoryBytes": 4112384,
+      "cpu": 0,
+      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -79,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.03677628987790469,
+      "cpu": 0.03612011024611963,
       "memoryBytes": 13631488,
       "confidence": "low"
     },
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000007153945758783258,
+      "cpu": 0.000007144515691142587,
       "memoryBytes": 7962624,
-      "confidence": "low"
-    },
-    {
-      "agentId": "893f0316abf0f19f",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.000003576972879391629,
-      "memoryBytes": 7798784,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 2070460024,
-      "inputTokens": 40947353,
-      "outputTokens": 6054367,
-      "costUSD": 469.6154182000002
+      "totalTokens": 2071055742,
+      "inputTokens": 40990549,
+      "outputTokens": 6061609,
+      "costUSD": 469.8287582000002
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-10T09:15:25.934Z"
+  "receivedAt": "2026-12-10T09:21:22.179Z"
 }
