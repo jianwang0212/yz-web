@@ -1,55 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-10T04:32:18.305Z",
+  "syncedAt": "2026-12-10T04:39:07.473Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 24,
-    "todayTokens": 72992235,
-    "weekTokens": 1023136576,
-    "totalTokens": 9071058394,
-    "estimatedCostUsd": 4452.577808120001,
-    "cpu": 32.27686007874095,
-    "memoryBytes": 2872877056
+    "activeAgents": 20,
+    "todayTokens": 73874947,
+    "weekTokens": 1024019288,
+    "totalTokens": 9071941106,
+    "estimatedCostUsd": 4452.969737720001,
+    "cpu": 6.753621113534647,
+    "memoryBytes": 3044716544
   },
   "agents": [
-    {
-      "agentId": "952025c8612ae729",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a25e36-d949-72b1-9f70-a25a02dc9221",
-      "sessionTitle": "语雀登录窗口准备好了，大约 2 分钟：\n\n1. 在 Mac 终端运行： `sh /Users/Zi/Code/CodexWorkspace/projects/ly-yuque-mac-20261210/src/open_login.sh`\n2. 会弹出一个新的 Chrome 窗口，用的是一套单独的配置，和你日常用的 Chrome 完全分开。在里面登录语雀，登录页有「记住我」或「保持登录」就勾上。\n3. 确认能看到「总表-第三期」这张表。\n4. 按 Command+Q 彻底退出这个 Chrome，然后告诉我一声。",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.17883060138432294,
-      "memoryBytes": 533807104,
-      "confidence": "high"
-    },
-    {
-      "agentId": "b5b73b206f6d6e49",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a25d76-d083-7e50-b12d-8a3b620d2ca1",
-      "sessionTitle": "/goal 跟我一比一复刻这个网站; [https://learnduan.com/](https://learnduan.com/) , 直接做到我的服务器上 8.216.38.222 一定要确保一模一样. 每一个细节. 你自己要审核好",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.17883060138432294,
-      "memoryBytes": 533807104,
-      "confidence": "high"
-    },
-    {
-      "agentId": "c585526eec71a2bd",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a25e37-0d46-7301-a343-d34dc1f0c3c9",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.17883060138432294,
-      "memoryBytes": 533807104,
-      "confidence": "high"
-    },
     {
       "agentId": "76a350e61ff1f6a3",
       "processName": "Codex (Aperitif Renderer)",
@@ -57,7 +24,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.007338551859099804,
+      "cpu": 0.007036867064402631,
       "memoryBytes": 147554304,
       "confidence": "low"
     },
@@ -68,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0035877364644487935,
+      "cpu": 0.0035184335322013156,
       "memoryBytes": 113065984,
       "confidence": "low"
     },
@@ -79,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.007504078303425776,
+      "cpu": 0.0071920428462127015,
       "memoryBytes": 136134656,
       "confidence": "low"
     },
@@ -90,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.001583348050350468,
+      "cpu": 0.0015794525374512496,
       "memoryBytes": 93634560,
       "confidence": "low"
     },
@@ -101,8 +68,41 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.2286940527283875,
+      "cpu": 0.20343605126806655,
       "memoryBytes": 29786112,
+      "confidence": "low"
+    },
+    {
+      "agentId": "f68357f3a00c9253",
+      "processName": "browser_crashpad_handler",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.000007606847684285394,
+      "memoryBytes": 8355840,
+      "confidence": "low"
+    },
+    {
+      "agentId": "893f0316abf0f19f",
+      "processName": "browser_crashpad_handler",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.000003803423842142697,
+      "memoryBytes": 7798784,
+      "confidence": "low"
+    },
+    {
+      "agentId": "73ffece6bac581fb",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.6908539066867995,
+      "memoryBytes": 125714432,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 2036043386,
-      "inputTokens": 38936504,
-      "outputTokens": 5589186,
-      "costUSD": 457.7478494
+      "totalTokens": 2036926098,
+      "inputTokens": 39034642,
+      "outputTokens": 5601024,
+      "costUSD": 458.13977900000003
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-10T04:32:21.354Z"
+  "receivedAt": "2026-12-10T04:39:10.521Z"
 }
