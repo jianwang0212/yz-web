@@ -1,44 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-10T10:29:32.639Z",
+  "syncedAt": "2026-12-10T10:34:54.556Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 23,
-    "todayTokens": 112168587,
-    "weekTokens": 1062312928,
-    "totalTokens": 9110234746,
-    "estimatedCostUsd": 4466.5453313200005,
-    "cpu": 3.908443063592527,
-    "memoryBytes": 2722611200
+    "activeAgents": 20,
+    "todayTokens": 112555874,
+    "weekTokens": 1062700215,
+    "totalTokens": 9110622033,
+    "estimatedCostUsd": 4466.672618920001,
+    "cpu": 3.471520396848271,
+    "memoryBytes": 2544189440
   },
   "agents": [
-    {
-      "agentId": "89f2fd0ee0954927",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a25f7e-b954-7a21-b85d-8a4ac8243b28",
-      "sessionTitle": "只读核对脚本已经改好，就差你在 Mac 上授权一次，最好在明早 08:30 之前做完。打开终端，原样跑这三行：\n```javascript\ncd /Users/Zi/zi/tiger-readonly\nexport TIGEROPEN_HOME=/Users/Zi/zi/tiger-readonly/oauth2-home\n.venv/bin/tigeropen -c /Users/Zi/zi/tiger-readonly/oauth2-config --auth oauth2 auth login --loopback\n\n```\n\n浏览器打开授权页以后，只勾账户查询和交易查询这两项，交易操作和行情都不要勾。原来的 key 和下单脚本都没动。授权最长 15 天，到期重新跑这三行就行。",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.17207166924271283,
-      "memoryBytes": 496304128,
-      "confidence": "high"
-    },
-    {
-      "agentId": "aba8bc10ea635123",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a25f7e-df02-7083-b5c7-962e9761999e",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.17207166924271283,
-      "memoryBytes": 496304128,
-      "confidence": "high"
-    },
     {
       "agentId": "76a350e61ff1f6a3",
       "processName": "Codex (Aperitif Renderer)",
@@ -46,8 +24,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0030381944444444445,
-      "memoryBytes": 137904128,
+      "cpu": 0.0030388616781666725,
+      "memoryBytes": 131809280,
       "confidence": "low"
     },
     {
@@ -57,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0018084490740740739,
-      "memoryBytes": 98779136,
+      "cpu": 0.0018233170069000037,
+      "memoryBytes": 98697216,
       "confidence": "low"
     },
     {
@@ -68,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.003472473413875425,
-      "memoryBytes": 123240448,
+      "cpu": 0.00346812542457721,
+      "memoryBytes": 121651200,
       "confidence": "low"
     },
     {
@@ -79,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0015506797684748956,
+      "cpu": 0.0015479876160990713,
       "memoryBytes": 90849280,
       "confidence": "low"
     },
@@ -90,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.030147711679715878,
+      "cpu": 0.029759770527070635,
       "memoryBytes": 13533184,
       "confidence": "low"
     },
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000007041460117169896,
+      "cpu": 0.000007033461694009249,
       "memoryBytes": 7962624,
+      "confidence": "low"
+    },
+    {
+      "agentId": "893f0316abf0f19f",
+      "processName": "browser_crashpad_handler",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.0000035167308470046243,
+      "memoryBytes": 7798784,
+      "confidence": "low"
+    },
+    {
+      "agentId": "73ffece6bac581fb",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.7008598406920926,
+      "memoryBytes": 128630784,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 2075219738,
-      "inputTokens": 41343466,
-      "outputTokens": 6142384,
-      "costUSD": 471.71537260000025
+      "totalTokens": 2075607025,
+      "inputTokens": 41370995,
+      "outputTokens": 6146046,
+      "costUSD": 471.84266020000024
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-10T10:29:36.043Z"
+  "receivedAt": "2026-12-10T10:34:57.599Z"
 }
