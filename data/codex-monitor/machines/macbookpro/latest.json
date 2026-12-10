@@ -1,33 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-10T04:13:34.419Z",
+  "syncedAt": "2026-12-10T04:25:32.722Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 22,
-    "todayTokens": 58450528,
-    "weekTokens": 1008594869,
-    "totalTokens": 9056516687,
-    "estimatedCostUsd": 4449.067945920001,
-    "cpu": 4.188971106816172,
-    "memoryBytes": 2845425664
+    "activeAgents": 20,
+    "todayTokens": 70629111,
+    "weekTokens": 1020773452,
+    "totalTokens": 9068695270,
+    "estimatedCostUsd": 4452.087595320001,
+    "cpu": 3.6996731106825167,
+    "memoryBytes": 2737766400
   },
   "agents": [
-    {
-      "agentId": "e953919abb7f73a6",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a25e27-6cd3-7791-86db-569e0d470c45",
-      "sessionTitle": "帮我做了:&#x20;\n\n要你授权的只有老虎第二套只读这一个（语雀登录等看板管家把窗口准备好，我再叫你）。这套只读能查账户和成交，不能下单，大约 5 分钟，开始后 15 分钟内做完：\n\n1. Mac 上开一个终端，输入下面这行，窗口一直开着： `ssh -N -L 38461:127.0.0.1:38461 47.113.59.255`\n2. 再开第二个终端，输入： `ssh -t 47.113.59.255 /opt/tiger-readonly/tiger_trade_read.py authorize` 窗口里会出现一条以 `https://openapi-oauth2.tigerfintech.com/oauth2/authorize` 开头的链接。\n3. 在浏览器打开这条链接，登录老虎。账户选实盘 1692，只勾「账户查询、交易查询、基础读取」三项，**不要勾交易操作**，然后点「确认授权」。\n4. 第二个窗口出现 `authorized; credential values not displayed` 就成功了。关掉第一个窗口，跟我说一声，我去确认看板和 tiger-paper-ledger 都恢复了。",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.1747472931781588,
-      "memoryBytes": 539443200,
-      "confidence": "high"
-    },
     {
       "agentId": "b5b73b206f6d6e49",
       "processName": "codex",
@@ -35,8 +24,8 @@
       "sessionId": "01a25d76-d083-7e50-b12d-8a3b620d2ca1",
       "sessionTitle": "/goal 跟我一比一复刻这个网站; [https://learnduan.com/](https://learnduan.com/) , 直接做到我的服务器上 8.216.38.222 一定要确保一模一样. 每一个细节. 你自己要审核好",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.1747472931781588,
-      "memoryBytes": 539443200,
+      "cpu": 0.17742612171418984,
+      "memoryBytes": 526630912,
       "confidence": "high"
     },
     {
@@ -46,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.007072691552062868,
-      "memoryBytes": 144457728,
+      "cpu": 0.007574453434326046,
+      "memoryBytes": 148766720,
       "confidence": "low"
     },
     {
@@ -57,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00412573673870334,
-      "memoryBytes": 113164288,
+      "cpu": 0.003787226717163023,
+      "memoryBytes": 113049600,
       "confidence": "low"
     },
     {
@@ -68,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0072720125786163515,
-      "memoryBytes": 137232384,
+      "cpu": 0.007060444291372481,
+      "memoryBytes": 137969664,
       "confidence": "low"
     },
     {
@@ -79,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0015812020813032047,
-      "memoryBytes": 93995008,
+      "cpu": 0.0015803668403646437,
+      "memoryBytes": 93634560,
       "confidence": "low"
     },
     {
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.33603603603603605,
-      "memoryBytes": 44253184,
+      "cpu": 0.25382783259612113,
+      "memoryBytes": 29818880,
       "confidence": "low"
     },
     {
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.18181818181818182,
-      "memoryBytes": 68681728,
+      "cpu": 0.007978723404255319,
+      "memoryBytes": 68714496,
+      "confidence": "low"
+    },
+    {
+      "agentId": "d11c4e44b7d23734",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0,
+      "memoryBytes": 4145152,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 2021501679,
-      "inputTokens": 38749266,
-      "outputTokens": 5540765,
-      "costUSD": 454.2379872
+      "totalTokens": 2033680262,
+      "inputTokens": 38864346,
+      "outputTokens": 5577388,
+      "costUSD": 457.2576366
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-10T04:13:37.323Z"
+  "receivedAt": "2026-12-10T04:25:35.753Z"
 }
