@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-10T06:58:54.525Z",
+  "syncedAt": "2026-12-10T07:10:48.115Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 20,
-    "todayTokens": 97042458,
-    "weekTokens": 1047186799,
-    "totalTokens": 9095108617,
-    "estimatedCostUsd": 4460.198466920001,
-    "cpu": 3.4691267287033787,
-    "memoryBytes": 2602287104
+    "activeAgents": 22,
+    "todayTokens": 98316552,
+    "weekTokens": 1048460893,
+    "totalTokens": 9096382711,
+    "estimatedCostUsd": 4460.578294920001,
+    "cpu": 5.070177451974411,
+    "memoryBytes": 2923806720
   },
   "agents": [
     {
@@ -24,8 +24,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004330157884218241,
-      "memoryBytes": 140918784,
+      "cpu": 0.004197405240396845,
+      "memoryBytes": 140869632,
       "confidence": "low"
     },
     {
@@ -35,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002265005662514156,
+      "cpu": 0.0021622996692953447,
       "memoryBytes": 100270080,
       "confidence": "low"
     },
@@ -46,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004463988273702446,
-      "memoryBytes": 121585664,
+      "cpu": 0.004325149472077344,
+      "memoryBytes": 121487360,
       "confidence": "low"
     },
     {
@@ -57,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.001577232390460344,
+      "cpu": 0.0015765156702205396,
       "memoryBytes": 100335616,
       "confidence": "low"
     },
@@ -68,12 +68,34 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.06152705707931801,
-      "memoryBytes": 14761984,
+      "cpu": 0.05811420569472538,
+      "memoryBytes": 14745600,
       "confidence": "low"
     },
     {
-      "agentId": "11d5aaf00fba8019",
+      "agentId": "f07f605fbc98f12c",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "t40-forecast-20261210",
+      "cpu": 1.611413043478261,
+      "memoryBytes": 319995904,
+      "confidence": "low"
+    },
+    {
+      "agentId": "dc9b897566983c89",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4063232,
+      "confidence": "low"
+    },
+    {
+      "agentId": "15a970ee286d92b5",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
@@ -81,28 +103,6 @@
       "workspaceLabel": "/",
       "cpu": 0,
       "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "f68357f3a00c9253",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.000007369332522706756,
-      "memoryBytes": 7962624,
-      "confidence": "low"
-    },
-    {
-      "agentId": "893f0316abf0f19f",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.000003684666261353378,
-      "memoryBytes": 7798784,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 2060093609,
-      "inputTokens": 40235462,
-      "outputTokens": 5866723,
-      "costUSD": 465.36850820000006
+      "totalTokens": 2061367703,
+      "inputTokens": 40290057,
+      "outputTokens": 5881742,
+      "costUSD": 465.74833620000004
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-10T06:58:57.382Z"
+  "receivedAt": "2026-12-10T07:10:51.182Z"
 }
