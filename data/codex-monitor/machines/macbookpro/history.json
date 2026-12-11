@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09T02:16:08.621Z",
-    "cpu": 2.9899800376487318,
-    "memoryBytes": 2164244480,
-    "totalTokens": 8985543102,
-    "todayTokens": 33305831,
-    "activeAgents": 15,
-    "estimatedCostUsd": 4424.345478520002,
-    "agents": [
-      {
-        "agentId": "9246707dfa6c5e34",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a24fb4-8b64-76d1-b23c-e808b925980b",
-        "sessionTitle": "你查下,&#x20;\n\nCodex 15:40 就跑完停下了，现在你可以直接跟它说。\n\n\n\n**做完的（都还只是空跑，没接管、没下单）**\n\n- 港股开仓脚本：按 draft.9 先挂卖一，没成交改一次中间价，再撤单收口。拿今天 13:03 的盘口重放，三笔选档和程序一致：腾讯 350C，智谱 315P，美团 61P。\n- 风控：1449 项测试通过。港股 2 倍止损只报警，对账差 0.5 港币就停新开仓，漏跑会报警。\n- 常驻引擎：骨架能跑，15 秒心跳，断线超过 2 分钟停新开仓。还没接富途和老虎的真实推送。\n\n**卡住的一处**：美股 0DTE 它找不到现行程序。原因是这部分一直是 Tiger 纸盘 bot 照规则手动跑的，本来就没有脚本。所以它的美股脚本现在一律跳过、不开仓。\n\n\n\n跟它说的时候，在 `~/paper-handoff-work` 里运行 `codex exec resume --last`，告诉它两件事：\n\n1. 美股 0DTE 照 Notion「策略｜Wheel 规则 v2.14.1」美股那一节写。\n2. 明天 12/8 港股整日空跑，跟 Tiger 纸盘的实际下单逐笔对账。",
-        "workspaceLabel": "Docking2611",
-        "cpu": 0.2154262758518078,
-        "memoryBytes": 459620352,
-        "confidence": "high"
-      },
-      {
-        "agentId": "385133c35b02d1f1",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.0017409470752089138,
-        "memoryBytes": 56426496,
-        "confidence": "low"
-      },
-      {
-        "agentId": "7717ca3e0c968763",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.001792808685799521,
-        "memoryBytes": 101433344,
-        "confidence": "low"
-      },
-      {
-        "agentId": "f68357f3a00c9253",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000005951318216985062,
-        "memoryBytes": 7962624,
-        "confidence": "low"
-      },
-      {
-        "agentId": "893f0316abf0f19f",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000005951318216985062,
-        "memoryBytes": 7798784,
-        "confidence": "low"
-      },
-      {
-        "agentId": "73ffece6bac581fb",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.4435815033029816,
-        "memoryBytes": 120651776,
-        "confidence": "low"
-      },
-      {
-        "agentId": "0a8d54ddb9f2270e",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.08247336785097899,
-        "memoryBytes": 78823424,
-        "confidence": "low"
-      },
-      {
-        "agentId": "22bf437cdde8d9ee",
-        "processName": "Codex (Aperitif)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.004320657025531155,
-        "memoryBytes": 43253760,
-        "confidence": "low"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-09T02:21:28.827Z",
     "cpu": 3.013592075664374,
     "memoryBytes": 2174517248,
@@ -57018,6 +56919,105 @@
         "sessionTitle": null,
         "workspaceLabel": "/",
         "cpu": 3.612868258136005,
+        "memoryBytes": 467861504,
+        "confidence": "low"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-11T13:28:26.319Z",
+    "cpu": 5.232122937634564,
+    "memoryBytes": 1377796096,
+    "totalTokens": 9888028968,
+    "todayTokens": 650658718,
+    "activeAgents": 16,
+    "estimatedCostUsd": 4628.34900292,
+    "agents": [
+      {
+        "agentId": "004611f3b1224e48",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000023991746839087353,
+        "memoryBytes": 7323648,
+        "confidence": "low"
+      },
+      {
+        "agentId": "c42651f42b091d12",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000011995873419543677,
+        "memoryBytes": 7323648,
+        "confidence": "low"
+      },
+      {
+        "agentId": "cc8dbc13be53d176",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 1.1807898083059427,
+        "memoryBytes": 82001920,
+        "confidence": "low"
+      },
+      {
+        "agentId": "31df8f6f17495f8e",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.094180731996977,
+        "memoryBytes": 68124672,
+        "confidence": "low"
+      },
+      {
+        "agentId": "c86d527ce76f34d1",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.004558486582454625,
+        "memoryBytes": 38748160,
+        "confidence": "low"
+      },
+      {
+        "agentId": "cf4e3e4eda01d8c7",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.0047026080280237045,
+        "memoryBytes": 61472768,
+        "confidence": "low"
+      },
+      {
+        "agentId": "135d1fe7d268ce04",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.2085582667530411,
+        "memoryBytes": 136314880,
+        "confidence": "low"
+      },
+      {
+        "agentId": "a1df4c983cb68e82",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "running",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 3.613150507449795,
         "memoryBytes": 467861504,
         "confidence": "low"
       }
