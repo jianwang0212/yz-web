@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-12T16:36:58.197Z",
+  "syncedAt": "2026-12-12T16:42:20.780Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 17,
+    "activeAgents": 18,
     "todayTokens": 334212,
     "weekTokens": 1519471695,
     "totalTokens": 9888363180,
     "estimatedCostUsd": 4628.54892292,
-    "cpu": 1.454060974911153,
-    "memoryBytes": 1889140736
+    "cpu": 1.438524374496145,
+    "memoryBytes": 1888010240
   },
   "agents": [
+    {
+      "agentId": "4d02786c78a647c7",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
+      "confidence": "low"
+    },
     {
       "agentId": "fe08e57ab790df00",
       "processName": "browser_crashpad_handler",
@@ -24,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00002193896579715232,
+      "cpu": 0.000021844076978527275,
       "memoryBytes": 8454144,
       "confidence": "low"
     },
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00001096948289857616,
+      "cpu": 0.000010922038489263637,
       "memoryBytes": 7913472,
       "confidence": "low"
     },
@@ -46,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000004177065820114661,
+      "cpu": 0.000004173613994962448,
       "memoryBytes": 7569408,
       "confidence": "low"
     },
@@ -57,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0000020885329100573303,
+      "cpu": 0.000002086806997481224,
       "memoryBytes": 7225344,
       "confidence": "low"
     },
@@ -68,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00043318171973142733,
+      "cpu": 0.0003989626969878316,
       "memoryBytes": 10305536,
       "confidence": "low"
     },
@@ -79,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00021659085986571366,
+      "cpu": 0.0001994813484939158,
       "memoryBytes": 10043392,
       "confidence": "low"
     },
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.23001949317738793,
-      "memoryBytes": 128630784,
-      "confidence": "low"
-    },
-    {
-      "agentId": "83e5514f27aac8d3",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.12518951700238248,
-      "memoryBytes": 84148224,
+      "cpu": 0.2319968082984241,
+      "memoryBytes": 124190720,
       "confidence": "low"
     }
   ],
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-12T16:37:01.014Z"
+  "receivedAt": "2026-12-12T16:42:23.585Z"
 }
