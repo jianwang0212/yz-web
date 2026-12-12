@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10T04:13:34.419Z",
-    "cpu": 4.188971106816172,
-    "memoryBytes": 2845425664,
-    "totalTokens": 9056516687,
-    "todayTokens": 58450528,
-    "activeAgents": 22,
-    "estimatedCostUsd": 4449.067945920001,
-    "agents": [
-      {
-        "agentId": "e953919abb7f73a6",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a25e27-6cd3-7791-86db-569e0d470c45",
-        "sessionTitle": "帮我做了:&#x20;\n\n要你授权的只有老虎第二套只读这一个（语雀登录等看板管家把窗口准备好，我再叫你）。这套只读能查账户和成交，不能下单，大约 5 分钟，开始后 15 分钟内做完：\n\n1. Mac 上开一个终端，输入下面这行，窗口一直开着： `ssh -N -L 38461:127.0.0.1:38461 47.113.59.255`\n2. 再开第二个终端，输入： `ssh -t 47.113.59.255 /opt/tiger-readonly/tiger_trade_read.py authorize` 窗口里会出现一条以 `https://openapi-oauth2.tigerfintech.com/oauth2/authorize` 开头的链接。\n3. 在浏览器打开这条链接，登录老虎。账户选实盘 1692，只勾「账户查询、交易查询、基础读取」三项，**不要勾交易操作**，然后点「确认授权」。\n4. 第二个窗口出现 `authorized; credential values not displayed` 就成功了。关掉第一个窗口，跟我说一声，我去确认看板和 tiger-paper-ledger 都恢复了。",
-        "workspaceLabel": "Docking2611",
-        "cpu": 0.1747472931781588,
-        "memoryBytes": 539443200,
-        "confidence": "high"
-      },
-      {
-        "agentId": "b5b73b206f6d6e49",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a25d76-d083-7e50-b12d-8a3b620d2ca1",
-        "sessionTitle": "/goal 跟我一比一复刻这个网站; [https://learnduan.com/](https://learnduan.com/) , 直接做到我的服务器上 8.216.38.222 一定要确保一模一样. 每一个细节. 你自己要审核好",
-        "workspaceLabel": "Docking2611",
-        "cpu": 0.1747472931781588,
-        "memoryBytes": 539443200,
-        "confidence": "high"
-      },
-      {
-        "agentId": "76a350e61ff1f6a3",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.007072691552062868,
-        "memoryBytes": 144457728,
-        "confidence": "low"
-      },
-      {
-        "agentId": "efc429b7c09c4b68",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.00412573673870334,
-        "memoryBytes": 113164288,
-        "confidence": "low"
-      },
-      {
-        "agentId": "f21971d708b7f38d",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.0072720125786163515,
-        "memoryBytes": 137232384,
-        "confidence": "low"
-      },
-      {
-        "agentId": "7717ca3e0c968763",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.0015812020813032047,
-        "memoryBytes": 93995008,
-        "confidence": "low"
-      },
-      {
-        "agentId": "dcc416b79985a81e",
-        "processName": "Autoupdate",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.33603603603603605,
-        "memoryBytes": 44253184,
-        "confidence": "low"
-      },
-      {
-        "agentId": "23a18702f34936b2",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.18181818181818182,
-        "memoryBytes": 68681728,
-        "confidence": "low"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-10T04:25:32.722Z",
     "cpu": 3.6996731106825167,
     "memoryBytes": 2737766400,
@@ -57019,6 +56920,105 @@
         "workspaceLabel": "/",
         "cpu": 0.16040955631399317,
         "memoryBytes": 82067456,
+        "confidence": "low"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-12T15:33:55.216Z",
+    "cpu": 2.526688860930834,
+    "memoryBytes": 1871904768,
+    "totalTokens": 9888363180,
+    "todayTokens": 334212,
+    "activeAgents": 18,
+    "estimatedCostUsd": 4628.54892292,
+    "agents": [
+      {
+        "agentId": "fe08e57ab790df00",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.00002286942700650635,
+        "memoryBytes": 8454144,
+        "confidence": "low"
+      },
+      {
+        "agentId": "81ee073533df6611",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000011434713503253175,
+        "memoryBytes": 7913472,
+        "confidence": "low"
+      },
+      {
+        "agentId": "f68357f3a00c9253",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000004209675518211056,
+        "memoryBytes": 7569408,
+        "confidence": "low"
+      },
+      {
+        "agentId": "893f0316abf0f19f",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000002104837759105528,
+        "memoryBytes": 7225344,
+        "confidence": "low"
+      },
+      {
+        "agentId": "2cd0089f3e9f5fac",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.0022026431718061676,
+        "memoryBytes": 10321920,
+        "confidence": "low"
+      },
+      {
+        "agentId": "af3224a73998359e",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.0011013215859030838,
+        "memoryBytes": 10059776,
+        "confidence": "low"
+      },
+      {
+        "agentId": "84621e95af1da3d5",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.2731277533039647,
+        "memoryBytes": 123142144,
+        "confidence": "low"
+      },
+      {
+        "agentId": "83e5514f27aac8d3",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.14537444933920707,
+        "memoryBytes": 82296832,
         "confidence": "low"
       }
     ]
