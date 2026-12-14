@@ -1,22 +1,44 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-14T14:49:25.548Z",
+  "syncedAt": "2026-12-14T14:54:48.006Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 23,
+    "activeAgents": 24,
     "todayTokens": 76336592,
     "weekTokens": 1580592175,
     "totalTokens": 9964699772,
     "estimatedCostUsd": 4647.87391482,
-    "cpu": 2.628644218251456,
-    "memoryBytes": 2733916160
+    "cpu": 2.6366841944016843,
+    "memoryBytes": 2868215808
   },
   "agents": [
+    {
+      "agentId": "c4c5ba38c5a00f0a",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
+      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.2071638977259338,
+      "memoryBytes": 579649536,
+      "confidence": "high"
+    },
+    {
+      "agentId": "be8cf687ab2a25b0",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a2750c-2ed5-7932-b103-1e4efbb5c3da",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.2071638977259338,
+      "memoryBytes": 579649536,
+      "confidence": "high"
+    },
     {
       "agentId": "e2a8e453e43848df",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0034694686756542425,
-      "memoryBytes": 103268352,
+      "cpu": 0.003414800721986438,
+      "memoryBytes": 103235584,
       "confidence": "low"
     },
     {
@@ -35,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08064036478984932,
-      "memoryBytes": 223477760,
+      "cpu": 0.07980877115956876,
+      "memoryBytes": 216121344,
       "confidence": "low"
     },
     {
@@ -46,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.003271213322759715,
+      "cpu": 0.003268452119615591,
       "memoryBytes": 101056512,
       "confidence": "low"
     },
@@ -57,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.017248215701823947,
+      "cpu": 0.017317917947216935,
       "memoryBytes": 103579648,
       "confidence": "low"
     },
@@ -68,41 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0029508196721311475,
-      "memoryBytes": 58458112,
+      "cpu": 0.0029647198339756895,
+      "memoryBytes": 58425344,
       "confidence": "low"
     },
     {
-      "agentId": "4461274cdd9cc0fe",
+      "agentId": "2587f55cf53fe41b",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
       "cpu": 0,
-      "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "f2b2dfb1a0b345bf",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "e520f02e7b02412c",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0000236540826946731,
-      "memoryBytes": 8028160,
+      "memoryBytes": 4079616,
       "confidence": "low"
     }
   ],
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-14T14:49:28.795Z"
+  "receivedAt": "2026-12-14T14:54:51.178Z"
 }
