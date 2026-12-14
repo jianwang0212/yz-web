@@ -1,22 +1,66 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-14T13:52:17.225Z",
+  "syncedAt": "2026-12-14T13:59:14.578Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 22,
+    "activeAgents": 26,
     "todayTokens": 53117525,
     "weekTokens": 1557373108,
     "totalTokens": 9941480705,
-    "estimatedCostUsd": 4634.8954188200005,
-    "cpu": 2.5116021552772363,
-    "memoryBytes": 3082911744
+    "estimatedCostUsd": 4629.26745882,
+    "cpu": 2.660680544286235,
+    "memoryBytes": 3372711936
   },
   "agents": [
+    {
+      "agentId": "7cd153176ac22f7d",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274d8-5d70-74b1-a754-0fdf0fcf71cc",
+      "sessionTitle": "我想卖 PDD 的 put; 3 个月的. 我想在 84 左右接股, 你看看哪个 strike price 最好?",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.17667909532453513,
+      "memoryBytes": 782123008,
+      "confidence": "high"
+    },
+    {
+      "agentId": "4850032c537a6708",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274d9-4730-7e21-863f-57feb8a76a48",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.17667909532453513,
+      "memoryBytes": 782123008,
+      "confidence": "high"
+    },
+    {
+      "agentId": "c4c5ba38c5a00f0a",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
+      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.17667909532453513,
+      "memoryBytes": 782123008,
+      "confidence": "high"
+    },
+    {
+      "agentId": "ed2b3bd879a8c85a",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274d9-3a8d-7680-89f5-74040111d3af",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.17667909532453513,
+      "memoryBytes": 782123008,
+      "confidence": "high"
+    },
     {
       "agentId": "e2a8e453e43848df",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0037808317829922584,
-      "memoryBytes": 109641728,
+      "cpu": 0.0037293863993939744,
+      "memoryBytes": 108511232,
       "confidence": "low"
     },
     {
@@ -35,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09140010802376522,
-      "memoryBytes": 357433344,
+      "cpu": 0.08985490356039857,
+      "memoryBytes": 356319232,
       "confidence": "low"
     },
     {
@@ -46,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0036007921742783416,
-      "memoryBytes": 101253120,
+      "cpu": 0.0035545714119223823,
+      "memoryBytes": 100188160,
       "confidence": "low"
     },
     {
@@ -57,52 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.017463842045249953,
-      "memoryBytes": 103792640,
-      "confidence": "low"
-    },
-    {
-      "agentId": "07baf139425e4a25",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "e520f02e7b02412c",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.00002467947531435482,
-      "memoryBytes": 8028160,
-      "confidence": "low"
-    },
-    {
-      "agentId": "a657753dd9e09c95",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.000012339889928181841,
-      "memoryBytes": 7880704,
-      "confidence": "low"
-    },
-    {
-      "agentId": "b683b91c53d706ca",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.8654828598928898,
-      "memoryBytes": 125861888,
+      "cpu": 0.017772857059611912,
+      "memoryBytes": 102825984,
       "confidence": "low"
     }
   ],
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-14T13:52:24.463Z"
+  "receivedAt": "2026-12-14T13:59:18.944Z"
 }
