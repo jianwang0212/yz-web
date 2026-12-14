@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-14T02:57:43.191Z",
+  "syncedAt": "2026-12-14T03:03:04.315Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 15,
-    "todayTokens": 334212,
-    "weekTokens": 1519471695,
-    "totalTokens": 9888363180,
-    "estimatedCostUsd": 4628.54892292,
-    "cpu": 2.801574162564697,
-    "memoryBytes": 1522925568
+    "activeAgents": 16,
+    "todayTokens": 4087104,
+    "weekTokens": 1508342687,
+    "totalTokens": 9892450284,
+    "estimatedCostUsd": 4628.6086833,
+    "cpu": 3.020450834274316,
+    "memoryBytes": 1839431680
   },
   "agents": [
+    {
+      "agentId": "727abcd5901d0e11",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a25d76-d083-7e50-b12d-8a3b620d2ca1",
+      "sessionTitle": "/goal 跟我一比一复刻这个网站; [https://learnduan.com/](https://learnduan.com/) , 直接做到我的服务器上 8.216.38.222 一定要确保一模一样. 每一个细节. 你自己要审核好",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.05397585789835654,
+      "memoryBytes": 367591424,
+      "confidence": "high"
+    },
     {
       "agentId": "e520f02e7b02412c",
       "processName": "browser_crashpad_handler",
@@ -24,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00004778858330744785,
+      "cpu": 0.00004742483164184767,
       "memoryBytes": 8585216,
       "confidence": "low"
     },
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00002389486260454002,
+      "cpu": 0.000023712978112921203,
       "memoryBytes": 7979008,
       "confidence": "low"
     },
@@ -46,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 1.4164396654719236,
-      "memoryBytes": 102645760,
+      "cpu": 1.4115624481278604,
+      "memoryBytes": 121323520,
       "confidence": "low"
     },
     {
@@ -57,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.10788530465949821,
-      "memoryBytes": 75612160,
+      "cpu": 0.10765692063266226,
+      "memoryBytes": 76431360,
       "confidence": "low"
     },
     {
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.005400238948626046,
-      "memoryBytes": 46055424,
+      "cpu": 0.005382846031633113,
+      "memoryBytes": 46153728,
       "confidence": "low"
     },
     {
@@ -79,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0053528329390398355,
+      "cpu": 0.005335799658508822,
       "memoryBytes": 75284480,
       "confidence": "low"
     },
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.19193729538557125,
-      "memoryBytes": 146636800,
-      "confidence": "low"
-    },
-    {
-      "agentId": "cf550637110fd586",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.8960737926255168,
-      "memoryBytes": 456425472,
+      "cpu": 0.19398596091823184,
+      "memoryBytes": 170377216,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.2-sol",
-      "totalTokens": 2852012478,
-      "inputTokens": 61730514,
-      "outputTokens": 10651628,
-      "costUSD": 632.8807241999997
+      "totalTokens": 2777696649,
+      "inputTokens": 60103254,
+      "outputTokens": 10437939,
+      "costUSD": 614.1176051999996
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-14T02:57:46.262Z"
+  "receivedAt": "2026-12-14T03:03:07.315Z"
 }
