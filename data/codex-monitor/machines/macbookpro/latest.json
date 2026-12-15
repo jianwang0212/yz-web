@@ -1,44 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-15T02:42:36.507Z",
+  "syncedAt": "2026-12-15T02:47:59.410Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 26,
-    "todayTokens": 35152352,
-    "weekTokens": 1306150035,
-    "totalTokens": 10029493803,
-    "estimatedCostUsd": 4688.5076302200005,
-    "cpu": 2.482257503643823,
-    "memoryBytes": 3418718208
+    "activeAgents": 25,
+    "todayTokens": 49885087,
+    "weekTokens": 1320882770,
+    "totalTokens": 10044226538,
+    "estimatedCostUsd": 4697.68498542,
+    "cpu": 2.5003833556856048,
+    "memoryBytes": 3431874560
   },
   "agents": [
-    {
-      "agentId": "c4c5ba38c5a00f0a",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
-      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.20928881070553496,
-      "memoryBytes": 644907008,
-      "confidence": "high"
-    },
-    {
-      "agentId": "0b4bce1dd8cdb17a",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a27524-6b90-7451-84c8-86ad861b0769",
-      "sessionTitle": "",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.20928881070553496,
-      "memoryBytes": 644907008,
-      "confidence": "high"
-    },
     {
       "agentId": "90ed432bb0ca529f",
       "processName": "codex",
@@ -46,19 +24,30 @@
       "sessionId": "01a27524-81ef-7891-9ef3-c1fdd49f85a9",
       "sessionTitle": "",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.20928881070553496,
-      "memoryBytes": 644907008,
+      "cpu": 0.21440713149875842,
+      "memoryBytes": 644448256,
+      "confidence": "high"
+    },
+    {
+      "agentId": "c4c5ba38c5a00f0a",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
+      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.21440713149875842,
+      "memoryBytes": 644448256,
       "confidence": "high"
     },
     {
       "agentId": "984632bce588c396",
       "processName": "codex",
-      "status": "running",
+      "status": "idle",
       "sessionId": "01a27524-5922-7d91-9f09-08598afa18d2",
       "sessionTitle": "",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.20928881070553496,
-      "memoryBytes": 644907008,
+      "cpu": 0.21440713149875842,
+      "memoryBytes": 644448256,
       "confidence": "high"
     },
     {
@@ -68,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002382275867545462,
-      "memoryBytes": 99745792,
+      "cpu": 0.0023701175578308684,
+      "memoryBytes": 99762176,
       "confidence": "low"
     },
     {
@@ -79,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.05676169300404987,
-      "memoryBytes": 394182656,
+      "cpu": 0.05708823157628618,
+      "memoryBytes": 393494528,
       "confidence": "low"
     },
     {
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0022711029937266735,
-      "memoryBytes": 97009664,
+      "cpu": 0.002275312855517634,
+      "memoryBytes": 97075200,
       "confidence": "low"
     },
     {
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.015993011990788533,
-      "memoryBytes": 99811328,
+      "cpu": 0.01602199469093667,
+      "memoryBytes": 99909632,
+      "confidence": "low"
+    },
+    {
+      "agentId": "e520f02e7b02412c",
+      "processName": "browser_crashpad_handler",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.000015666123574382754,
+      "memoryBytes": 8011776,
       "confidence": "low"
     }
   ],
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-15T02:42:39.484Z"
+  "receivedAt": "2026-12-15T02:48:02.249Z"
 }
