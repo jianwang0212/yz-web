@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-15T18:09:15.752Z",
+  "syncedAt": "2026-12-15T18:14:45.615Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,25 +9,14 @@
   },
   "summary": {
     "activeAgents": 56,
-    "todayTokens": 130363050,
-    "weekTokens": 2367876513,
-    "totalTokens": 11320113784,
-    "estimatedCostUsd": 5437.92524662,
-    "cpu": 5.004748079119522,
-    "memoryBytes": 6376587264
+    "todayTokens": 140834654,
+    "weekTokens": 2378348117,
+    "totalTokens": 11330585388,
+    "estimatedCostUsd": 5443.32834302,
+    "cpu": 5.2663115367399165,
+    "memoryBytes": 6456066048
   },
   "agents": [
-    {
-      "agentId": "dc99be4ee58a3f8b",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a279a4-5bac-7b62-b80d-c15da21a19c6",
-      "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.5970524566505587,
-      "memoryBytes": 854867968,
-      "confidence": "high"
-    },
     {
       "agentId": "c4c5ba38c5a00f0a",
       "processName": "codex",
@@ -35,8 +24,19 @@
       "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
       "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.5970524566505587,
-      "memoryBytes": 854867968,
+      "cpu": 0.5980814248530784,
+      "memoryBytes": 833060864,
+      "confidence": "high"
+    },
+    {
+      "agentId": "dc99be4ee58a3f8b",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": "01a279a4-5bac-7b62-b80d-c15da21a19c6",
+      "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.5980814248530784,
+      "memoryBytes": 833060864,
       "confidence": "high"
     },
     {
@@ -46,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.019172946286053677,
-      "memoryBytes": 87867392,
+      "cpu": 0.019130370616341062,
+      "memoryBytes": 87834624,
       "confidence": "low"
     },
     {
@@ -57,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002243570820084176,
+      "cpu": 0.0022373622676423585,
       "memoryBytes": 62636032,
       "confidence": "low"
     },
@@ -68,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08572802186216379,
-      "memoryBytes": 552058880,
+      "cpu": 0.08559172344183699,
+      "memoryBytes": 550469632,
       "confidence": "low"
     },
     {
@@ -79,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0021254881453429035,
+      "cpu": 0.0021280174951635966,
       "memoryBytes": 61702144,
       "confidence": "low"
     },
@@ -90,19 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.014726596435590118,
+      "cpu": 0.014685844057532173,
       "memoryBytes": 66125824,
       "confidence": "low"
     },
     {
-      "agentId": "f8e78cd67c549c58",
-      "processName": "ssh",
+      "agentId": "ef62e4a2a092fd7e",
+      "processName": "codex",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4079616,
+      "workspaceLabel": ".codex",
+      "cpu": 0.2456140350877193,
+      "memoryBytes": 90521600,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 1338772430,
-      "inputTokens": 14806528,
-      "outputTokens": 3272687,
-      "costUSD": 777.6369900000002
+      "totalTokens": 1349244034,
+      "inputTokens": 14864016,
+      "outputTokens": 3292322,
+      "costUSD": 783.0400864000002
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-15T18:09:18.790Z"
+  "receivedAt": "2026-12-15T18:14:48.907Z"
 }
