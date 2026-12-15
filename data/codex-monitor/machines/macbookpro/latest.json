@@ -1,43 +1,43 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-15T20:56:18.912Z",
+  "syncedAt": "2026-12-15T21:08:38.582Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 56,
-    "todayTokens": 319992549,
-    "weekTokens": 2557506012,
-    "totalTokens": 11509743283,
-    "estimatedCostUsd": 5539.61462062,
-    "cpu": 5.497856807674244,
-    "memoryBytes": 6050955264
+    "activeAgents": 55,
+    "todayTokens": 330768813,
+    "weekTokens": 2568282276,
+    "totalTokens": 11520519547,
+    "estimatedCostUsd": 5545.3466658199995,
+    "cpu": 5.531665969842864,
+    "memoryBytes": 6018646016
   },
   "agents": [
     {
-      "agentId": "492e7a0b990db19b",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
-      "confidence": "low"
+      "agentId": "dc99be4ee58a3f8b",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a279a4-5bac-7b62-b80d-c15da21a19c6",
+      "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.6098040734143886,
+      "memoryBytes": 691879936,
+      "confidence": "high"
     },
     {
-      "agentId": "904ad192c7c58afa",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4177920,
-      "confidence": "low"
+      "agentId": "c4c5ba38c5a00f0a",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
+      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.6098040734143886,
+      "memoryBytes": 691879936,
+      "confidence": "high"
     },
     {
       "agentId": "39e94f57cd971ab1",
@@ -46,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.01780935538897322,
-      "memoryBytes": 87916544,
+      "cpu": 0.01768227595488931,
+      "memoryBytes": 87883776,
       "confidence": "low"
     },
     {
@@ -57,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002162044454122661,
-      "memoryBytes": 62570496,
+      "cpu": 0.002157372181497634,
+      "memoryBytes": 62537728,
       "confidence": "low"
     },
     {
@@ -68,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08202547790515002,
-      "memoryBytes": 416612352,
+      "cpu": 0.08176363242708237,
+      "memoryBytes": 419250176,
       "confidence": "low"
     },
     {
@@ -79,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00205316451758411,
-      "memoryBytes": 61652992,
+      "cpu": 0.0020491169465837737,
+      "memoryBytes": 61620224,
       "confidence": "low"
     },
     {
@@ -90,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.01434882020811622,
-      "memoryBytes": 66207744,
+      "cpu": 0.01434381862608642,
+      "memoryBytes": 66191360,
       "confidence": "low"
     },
     {
@@ -101,8 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.001974793288913864,
-      "memoryBytes": 76988416,
+      "cpu": 0.0019515445761340378,
+      "memoryBytes": 76955648,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 1528401929,
-      "inputTokens": 16321129,
-      "outputTokens": 3634470,
-      "costUSD": 879.3263640000002
+      "totalTokens": 1539178193,
+      "inputTokens": 16421309,
+      "outputTokens": 3651141,
+      "costUSD": 885.0584092000003
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-15T20:56:22.123Z"
+  "receivedAt": "2026-12-15T21:08:41.582Z"
 }
