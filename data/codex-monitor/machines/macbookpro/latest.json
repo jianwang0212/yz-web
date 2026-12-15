@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-15T23:10:59.577Z",
+  "syncedAt": "2026-12-15T23:16:28.123Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 57,
-    "todayTokens": 512188242,
-    "weekTokens": 2749701705,
-    "totalTokens": 11701938976,
-    "estimatedCostUsd": 5645.6156058199995,
-    "cpu": 5.891135606835296,
-    "memoryBytes": 6122078208
+    "activeAgents": 54,
+    "todayTokens": 520350539,
+    "weekTokens": 2757864002,
+    "totalTokens": 11710101273,
+    "estimatedCostUsd": 5649.95036302,
+    "cpu": 5.90631713706786,
+    "memoryBytes": 6120701952
   },
   "agents": [
     {
@@ -24,30 +24,8 @@
       "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
       "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.628285481207346,
-      "memoryBytes": 778797056,
-      "confidence": "high"
-    },
-    {
-      "agentId": "de06358ce6b78154",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a27915-eedf-7333-ba96-fe0325ee2436",
-      "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-40df4b14-4c68-4d2c-a5af-4f1d7d9c9393.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-40df4b14-4c68-4d2c-a5af-4f1d7d9c9393.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:\n这个现在的 status 是什么?",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.628285481207346,
-      "memoryBytes": 778797056,
-      "confidence": "high"
-    },
-    {
-      "agentId": "dc99be4ee58a3f8b",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a279a4-5bac-7b62-b80d-c15da21a19c6",
-      "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.628285481207346,
-      "memoryBytes": 778797056,
+      "cpu": 0.6291243717844301,
+      "memoryBytes": 778354688,
       "confidence": "high"
     },
     {
@@ -57,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.016920896890889388,
+      "cpu": 0.016844143272023233,
       "memoryBytes": 87785472,
       "confidence": "low"
     },
@@ -68,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002107342772472835,
+      "cpu": 0.002102297197667034,
       "memoryBytes": 62554112,
       "confidence": "low"
     },
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.07934730911352578,
-      "memoryBytes": 438157312,
+      "cpu": 0.07924492492317126,
+      "memoryBytes": 440680448,
       "confidence": "low"
     },
     {
@@ -90,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002004902498810961,
+      "cpu": 0.0020001021950026643,
       "memoryBytes": 61652992,
       "confidence": "low"
     },
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.014129440602934184,
+      "cpu": 0.014095610724635565,
       "memoryBytes": 66142208,
+      "confidence": "low"
+    },
+    {
+      "agentId": "dd9438f6f43419fa",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.0018388593414054542,
+      "memoryBytes": 76922880,
+      "confidence": "low"
+    },
+    {
+      "agentId": "c44632c69ef8f14c",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.012914109124930894,
+      "memoryBytes": 79118336,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 1720597622,
-      "inputTokens": 18149372,
-      "outputTokens": 4019017,
-      "costUSD": 985.3273492000002
+      "totalTokens": 1728759919,
+      "inputTokens": 18209549,
+      "outputTokens": 4034484,
+      "costUSD": 989.6621064000002
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-15T23:11:03.611Z"
+  "receivedAt": "2026-12-15T23:16:31.145Z"
 }
