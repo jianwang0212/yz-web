@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-15T06:55:48.225Z",
+  "syncedAt": "2026-12-15T07:01:11.187Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 35,
-    "todayTokens": 213392079,
-    "weekTokens": 1484389762,
-    "totalTokens": 10207733530,
-    "estimatedCostUsd": 4798.40227282,
-    "cpu": 3.2483465135518688,
-    "memoryBytes": 5270323200
+    "activeAgents": 34,
+    "todayTokens": 216490098,
+    "weekTokens": 1487487781,
+    "totalTokens": 10210831549,
+    "estimatedCostUsd": 4800.27286322,
+    "cpu": 3.2202632302603065,
+    "memoryBytes": 5170348032
   },
   "agents": [
     {
@@ -24,9 +24,20 @@
       "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
       "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.2878662438257746,
-      "memoryBytes": 714866688,
+      "cpu": 0.2887414158808829,
+      "memoryBytes": 708313088,
       "confidence": "high"
+    },
+    {
+      "agentId": "2100f9448bfc135c",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
+      "confidence": "low"
     },
     {
       "agentId": "39e94f57cd971ab1",
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.03703428825886893,
+      "cpu": 0.036167282742625206,
       "memoryBytes": 149929984,
       "confidence": "low"
     },
@@ -46,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002277467149455583,
-      "memoryBytes": 101711872,
+      "cpu": 0.002280835881753313,
+      "memoryBytes": 100122624,
       "confidence": "low"
     },
     {
@@ -57,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.07007689650319229,
-      "memoryBytes": 635191296,
+      "cpu": 0.0710881753312946,
+      "memoryBytes": 636125184,
       "confidence": "low"
     },
     {
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0022006985938559567,
-      "memoryBytes": 98795520,
+      "cpu": 0.002204383282364934,
+      "memoryBytes": 97353728,
       "confidence": "low"
     },
     {
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.015571222027457553,
-      "memoryBytes": 101449728,
+      "cpu": 0.0156855249745158,
+      "memoryBytes": 100253696,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004468802698145025,
-      "memoryBytes": 119029760,
-      "confidence": "low"
-    },
-    {
-      "agentId": "c44632c69ef8f14c",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.01734005295976766,
-      "memoryBytes": 121405440,
+      "cpu": 0.004432405811376508,
+      "memoryBytes": 118996992,
       "confidence": "low"
     }
   ],
@@ -144,10 +144,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 250749923,
-      "inputTokens": 3599095,
-      "outputTokens": 673144,
-      "costUSD": 154.30959359999997
+      "totalTokens": 253847942,
+      "inputTokens": 3629561,
+      "outputTokens": 683241,
+      "costUSD": 156.180184
     }
   ],
   "health": {
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-15T06:55:51.223Z"
+  "receivedAt": "2026-12-15T07:01:14.251Z"
 }
