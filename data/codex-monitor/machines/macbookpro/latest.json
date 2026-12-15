@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-15T06:38:12.052Z",
+  "syncedAt": "2026-12-15T06:45:00.080Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 32,
-    "todayTokens": 198987905,
-    "weekTokens": 1469985588,
-    "totalTokens": 10193329356,
-    "estimatedCostUsd": 4786.00780462,
-    "cpu": 3.1133671889455106,
-    "memoryBytes": 4485398528
+    "activeAgents": 35,
+    "todayTokens": 203709800,
+    "weekTokens": 1474707483,
+    "totalTokens": 10198051251,
+    "estimatedCostUsd": 4788.52773462,
+    "cpu": 3.5099395013324575,
+    "memoryBytes": 4506435584
   },
   "agents": [
+    {
+      "agentId": "e95cdf400d717a3a",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a277bd-b084-7db2-b74e-05380162b552",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.28088944681091144,
+      "memoryBytes": 698679296,
+      "confidence": "high"
+    },
     {
       "agentId": "c4c5ba38c5a00f0a",
       "processName": "codex",
@@ -24,19 +35,52 @@
       "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
       "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.2776925632452836,
-      "memoryBytes": 618037248,
+      "cpu": 0.28088944681091144,
+      "memoryBytes": 698679296,
       "confidence": "high"
     },
     {
-      "agentId": "8eb68270028ac541",
+      "agentId": "f986935bcc0b02dc",
       "processName": "codex",
       "status": "running",
-      "sessionId": "01a27864-28fa-7481-bee3-13068fd43263",
-      "sessionTitle": "",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.2776925632452836,
-      "memoryBytes": 618037248,
+      "sessionId": "01a2786f-fad5-7b21-87c5-d485e229be0d",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.28088944681091144,
+      "memoryBytes": 698679296,
+      "confidence": "high"
+    },
+    {
+      "agentId": "fbdc58295c27e7dc",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a27870-5d1d-7421-adb2-110ceff83883",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.28088944681091144,
+      "memoryBytes": 698679296,
+      "confidence": "high"
+    },
+    {
+      "agentId": "927119c04670e997",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": "01a27870-2d7b-7192-b161-6580cc12e6f6",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.28088944681091144,
+      "memoryBytes": 698679296,
+      "confidence": "high"
+    },
+    {
+      "agentId": "f1e6ec48913a4f79",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": "01a2786f-fa26-7d50-a2a8-04993865f13a",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.28088944681091144,
+      "memoryBytes": 698679296,
       "confidence": "high"
     },
     {
@@ -46,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.03856993316692165,
-      "memoryBytes": 157941760,
+      "cpu": 0.0381415790299796,
+      "memoryBytes": 157663232,
       "confidence": "low"
     },
     {
@@ -57,52 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00226972062981505,
-      "memoryBytes": 101810176,
-      "confidence": "low"
-    },
-    {
-      "agentId": "944248248e905cef",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.057793572151176364,
-      "memoryBytes": 352223232,
-      "confidence": "low"
-    },
-    {
-      "agentId": "006decb5680eb3b7",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.00219190163679282,
-      "memoryBytes": 98877440,
-      "confidence": "low"
-    },
-    {
-      "agentId": "3a7945d2fd991e9e",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0154989494435942,
-      "memoryBytes": 101433344,
-      "confidence": "low"
-    },
-    {
-      "agentId": "dd9438f6f43419fa",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.004812586765386395,
-      "memoryBytes": 122732544,
+      "cpu": 0.0022731675815305134,
+      "memoryBytes": 101826560,
       "confidence": "low"
     }
   ],
@@ -144,10 +144,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 238086210,
-      "inputTokens": 3355570,
-      "outputTokens": 630314,
-      "costUSD": 145.69725039999997
+      "totalTokens": 242808105,
+      "inputTokens": 3381522,
+      "outputTokens": 641272,
+      "costUSD": 148.21718039999996
     }
   ],
   "health": {
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-15T06:38:14.931Z"
+  "receivedAt": "2026-12-15T06:45:02.970Z"
 }
