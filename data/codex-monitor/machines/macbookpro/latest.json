@@ -1,44 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-15T15:53:39.623Z",
+  "syncedAt": "2026-12-15T16:00:41.410Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 56,
-    "todayTokens": 1194514471,
-    "weekTokens": 2465512154,
-    "totalTokens": 11188855922,
-    "estimatedCostUsd": 5364.04726502,
-    "cpu": 5.095911849173314,
-    "memoryBytes": 6709755904
+    "activeAgents": 55,
+    "todayTokens": 1195409283,
+    "weekTokens": 2466406966,
+    "totalTokens": 11189750734,
+    "estimatedCostUsd": 5364.54816382,
+    "cpu": 4.976274803846153,
+    "memoryBytes": 6565494784
   },
   "agents": [
-    {
-      "agentId": "c4c5ba38c5a00f0a",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
-      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.5783975514173746,
-      "memoryBytes": 898449408,
-      "confidence": "high"
-    },
-    {
-      "agentId": "dc99be4ee58a3f8b",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a279a4-5bac-7b62-b80d-c15da21a19c6",
-      "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-fc410b05-eb05-44e5-91a1-1336f5df84b8.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.5783975514173746,
-      "memoryBytes": 898449408,
-      "confidence": "high"
-    },
     {
       "agentId": "39e94f57cd971ab1",
       "processName": "Codex (Aperitif Renderer)",
@@ -46,8 +24,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.020419317461358517,
-      "memoryBytes": 90849280,
+      "cpu": 0.020421450118275137,
+      "memoryBytes": 90996736,
       "confidence": "low"
     },
     {
@@ -57,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002291168586539158,
-      "memoryBytes": 61833216,
+      "cpu": 0.0022932052508983225,
+      "memoryBytes": 61849600,
       "confidence": "low"
     },
     {
@@ -68,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08814207056437007,
-      "memoryBytes": 392937472,
+      "cpu": 0.0880175511456998,
+      "memoryBytes": 389201920,
       "confidence": "low"
     },
     {
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0021734405564007827,
-      "memoryBytes": 60784640,
+      "cpu": 0.00217583647821455,
+      "memoryBytes": 60948480,
       "confidence": "low"
     },
     {
@@ -90,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.014960515829892052,
-      "memoryBytes": 65306624,
+      "cpu": 0.014914862497968619,
+      "memoryBytes": 65421312,
       "confidence": "low"
     },
     {
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0023341718222403517,
-      "memoryBytes": 79069184,
+      "cpu": 0.002338918250309232,
+      "memoryBytes": 79151104,
+      "confidence": "low"
+    },
+    {
+      "agentId": "c44632c69ef8f14c",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.01421736775591262,
+      "memoryBytes": 80592896,
+      "confidence": "low"
+    },
+    {
+      "agentId": "7cf53ff8539fff51",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
       "confidence": "low"
     }
   ],
@@ -130,10 +130,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 1207514568,
-      "inputTokens": 13494160,
-      "outputTokens": 2984787,
-      "costUSD": 703.7590084000002
+      "totalTokens": 1208409380,
+      "inputTokens": 13497940,
+      "outputTokens": 2987672,
+      "costUSD": 704.2599072000003
     },
     {
       "model": "gpt-6-astra",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-15T15:53:42.511Z"
+  "receivedAt": "2026-12-15T16:00:44.456Z"
 }
