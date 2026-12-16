@@ -1,42 +1,31 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-16T02:13:19.243Z",
+  "syncedAt": "2026-12-16T02:18:50.626Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 57,
-    "todayTokens": 708962497,
-    "weekTokens": 2946475960,
-    "totalTokens": 11898713231,
-    "estimatedCostUsd": 5750.69186582,
-    "cpu": 7.324614030732293,
-    "memoryBytes": 6888620032
+    "activeAgents": 54,
+    "todayTokens": 713183291,
+    "weekTokens": 2950696754,
+    "totalTokens": 11902934025,
+    "estimatedCostUsd": 5753.08039862,
+    "cpu": 6.445013131946406,
+    "memoryBytes": 6518931456
   },
   "agents": [
     {
       "agentId": "c4c5ba38c5a00f0a",
       "processName": "codex",
-      "status": "running",
+      "status": "idle",
       "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
       "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.6445177238717956,
-      "memoryBytes": 948142080,
-      "confidence": "high"
-    },
-    {
-      "agentId": "3e3d1aaf15a141aa",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a27c9c-9dd9-7d03-95db-7972881bf027",
-      "sessionTitle": "帮我查一下, 解决了 **看板数据链路（长期存在，还在变长）**：ly-funds-yuque 从 12/14 01:52 起数据过期，到 12/15 15:43 已经持续 2,270 分钟，一直没收到恢复邮件。告警提示检查 Mac 同步和服务器回执。",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.6445177238717956,
-      "memoryBytes": 948142080,
+      "cpu": 0.644820943256699,
+      "memoryBytes": 960987136,
       "confidence": "high"
     },
     {
@@ -46,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.015955137481910273,
-      "memoryBytes": 85164032,
+      "cpu": 0.015975400285875584,
+      "memoryBytes": 87048192,
       "confidence": "low"
     },
     {
@@ -57,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0020392539447030207,
-      "memoryBytes": 60555264,
+      "cpu": 0.0020414233181916507,
+      "memoryBytes": 62210048,
       "confidence": "low"
     },
     {
@@ -68,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.07656348448202271,
-      "memoryBytes": 307773440,
+      "cpu": 0.0764992969932944,
+      "memoryBytes": 330481664,
       "confidence": "low"
     },
     {
@@ -79,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0019444049240191594,
-      "memoryBytes": 59752448,
+      "cpu": 0.0019467878001297857,
+      "memoryBytes": 61308928,
       "confidence": "low"
     },
     {
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.01384795701984377,
-      "memoryBytes": 64569344,
+      "cpu": 0.0138573437162016,
+      "memoryBytes": 65929216,
       "confidence": "low"
     },
     {
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0017218901434088508,
-      "memoryBytes": 73859072,
+      "cpu": 0.0017271157167530226,
+      "memoryBytes": 76136448,
+      "confidence": "low"
+    },
+    {
+      "agentId": "c44632c69ef8f14c",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.012591119946984758,
+      "memoryBytes": 78626816,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 1917570960,
-      "inputTokens": 19786684,
-      "outputTokens": 4372531,
-      "costUSD": 1090.5594100000008
+      "totalTokens": 1921592671,
+      "inputTokens": 19812402,
+      "outputTokens": 4383354,
+      "costUSD": 1092.7921420000007
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-16T02:13:24.666Z"
+  "receivedAt": "2026-12-16T02:18:53.696Z"
 }
