@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-17T18:34:07.611Z",
+  "syncedAt": "2026-12-17T18:40:09.661Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 36,
-    "todayTokens": 214350876,
-    "weekTokens": 3730830507,
-    "totalTokens": 12968200757,
-    "estimatedCostUsd": 6389.9915905,
-    "cpu": 7.524864951241787,
-    "memoryBytes": 4233019392
+    "activeAgents": 33,
+    "todayTokens": 219287105,
+    "weekTokens": 3735766736,
+    "totalTokens": 12973136986,
+    "estimatedCostUsd": 6393.1981705,
+    "cpu": 7.533045493641469,
+    "memoryBytes": 4178100224
   },
   "agents": [
     {
@@ -24,19 +24,8 @@
       "sessionId": "01a283bf-6649-7cc3-a4e6-bde602073d94",
       "sessionTitle": "查一下我的 GT 的服务器, 这个&#x20;\n\n**GT 仓位**：\n\n- 「币安人生」净偏仓 −$49,813（阈值 ±$15,000），已持续约 16 小时（12/16 22:08 起标新增风险）。\n- BAN 单币杠杆 20 倍、对冲 78%、总敞口 $42,925，已持续 8 天 7 小时（长期存在）。, 这两个币分别是什么?",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1768987087978184,
-      "memoryBytes": 869842944,
-      "confidence": "high"
-    },
-    {
-      "agentId": "6d8fe50a0e8b716f",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a284df-ec64-7fa1-8743-7c8de432d351",
-      "sessionTitle": "查一下 GT 过去三个月的交易. 帮我做一下回测. 如果把交易延后 5s, 是否还能有这样的 PnL. 我的目的: GT 是我在专业服务器上, 用低延迟和 colocation跑的套利策略. 我想知道. 如果我在一般服务器上跑, 如果只跑仓位最重的几个 pair, 是否还能盈利. 你测试一下.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.1768987087978184,
-      "memoryBytes": 869842944,
+      "cpu": 1.1745854813989132,
+      "memoryBytes": 873775104,
       "confidence": "high"
     },
     {
@@ -46,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.14903649036490366,
-      "memoryBytes": 192577536,
+      "cpu": 0.14915363794287562,
+      "memoryBytes": 193150976,
       "confidence": "low"
     },
     {
@@ -57,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.5828989574979953,
-      "memoryBytes": 121094144,
+      "cpu": 0.5865493700615011,
+      "memoryBytes": 122044416,
       "confidence": "low"
     },
     {
@@ -68,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09234161988773056,
-      "memoryBytes": 80855040,
+      "cpu": 0.09241088310809466,
+      "memoryBytes": 80887808,
       "confidence": "low"
     },
     {
@@ -79,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004330392943063352,
+      "cpu": 0.00433891288338674,
       "memoryBytes": 43614208,
       "confidence": "low"
     },
@@ -90,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004691541191330673,
+      "cpu": 0.004697452229299363,
       "memoryBytes": 64782336,
       "confidence": "low"
     },
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.31659883312949855,
-      "memoryBytes": 194297856,
+      "cpu": 0.31642117834394906,
+      "memoryBytes": 194494464,
+      "confidence": "low"
+    },
+    {
+      "agentId": "09987d37652f4025",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.00788436268068331,
+      "memoryBytes": 90685440,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 2978336645,
-      "inputTokens": 32292077,
-      "outputTokens": 7200913,
-      "costUSD": 1721.9105980000004
+      "totalTokens": 2983272874,
+      "inputTokens": 32365047,
+      "outputTokens": 7218022,
+      "costUSD": 1725.1171780000006
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-17T18:34:18.709Z"
+  "receivedAt": "2026-12-17T18:40:18.653Z"
 }
