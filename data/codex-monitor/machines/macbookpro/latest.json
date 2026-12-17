@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-17T20:21:22.853Z",
+  "syncedAt": "2026-12-17T20:27:18.443Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,14 +9,25 @@
   },
   "summary": {
     "activeAgents": 35,
-    "todayTokens": 248482691,
-    "weekTokens": 3764962322,
-    "totalTokens": 13002332572,
-    "estimatedCostUsd": 6410.935343699999,
-    "cpu": 7.576792501296468,
-    "memoryBytes": 4185128960
+    "todayTokens": 250318875,
+    "weekTokens": 3766798506,
+    "totalTokens": 13004168756,
+    "estimatedCostUsd": 6412.0068120999995,
+    "cpu": 7.5655174524689714,
+    "memoryBytes": 4250550272
   },
   "agents": [
+    {
+      "agentId": "6d8fe50a0e8b716f",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a284df-ec64-7fa1-8743-7c8de432d351",
+      "sessionTitle": "查一下 GT 过去三个月的交易. 帮我做一下回测. 如果把交易延后 5s, 是否还能有这样的 PnL. 我的目的: GT 是我在专业服务器上, 用低延迟和 colocation跑的套利策略. 我想知道. 如果我在一般服务器上跑, 如果只跑仓位最重的几个 pair, 是否还能盈利. 你测试一下.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 1.080523055746731,
+      "memoryBytes": 870088704,
+      "confidence": "high"
+    },
     {
       "agentId": "4ea7f6a131776f5b",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.15204697333419842,
-      "memoryBytes": 197410816,
+      "cpu": 0.15182322568230655,
+      "memoryBytes": 197443584,
       "confidence": "low"
     },
     {
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.010294117647058823,
+      "cpu": 0.006763285024154589,
       "memoryBytes": 68616192,
       "confidence": "low"
     },
@@ -46,30 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "Zi",
-      "cpu": 0.05217391304347826,
+      "cpu": 0.031428571428571424,
       "memoryBytes": 58605568,
-      "confidence": "low"
-    },
-    {
-      "agentId": "2f60cd619acd7993",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "1f30cc7e3eece41d",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -79,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.6252397187300234,
-      "memoryBytes": 118931456,
+      "cpu": 0.6281166734308553,
+      "memoryBytes": 120504320,
       "confidence": "low"
     },
     {
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09471553377370552,
-      "memoryBytes": 81002496,
+      "cpu": 0.0947574597236682,
+      "memoryBytes": 81117184,
       "confidence": "low"
     },
     {
@@ -101,8 +90,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0043859649122807015,
+      "cpu": 0.00437613594254557,
       "memoryBytes": 43941888,
+      "confidence": "low"
+    },
+    {
+      "agentId": "3721d2d838c8faea",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.0047822404178725205,
+      "memoryBytes": 64847872,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3012468460,
-      "inputTokens": 32804198,
-      "outputTokens": 7286744,
-      "costUSD": 1742.8543512000006
+      "totalTokens": 3014304644,
+      "inputTokens": 32818829,
+      "outputTokens": 7292446,
+      "costUSD": 1743.9258196000005
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-17T20:21:33.539Z"
+  "receivedAt": "2026-12-17T20:27:28.960Z"
 }
