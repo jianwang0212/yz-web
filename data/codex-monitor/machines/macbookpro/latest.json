@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-17T23:14:44.579Z",
+  "syncedAt": "2026-12-17T23:20:40.207Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 35,
-    "todayTokens": 307839909,
-    "weekTokens": 3824319540,
-    "totalTokens": 13061689790,
-    "estimatedCostUsd": 6447.794444499999,
-    "cpu": 7.584192259592526,
-    "memoryBytes": 4327325696
+    "activeAgents": 33,
+    "todayTokens": 311002678,
+    "weekTokens": 3827482309,
+    "totalTokens": 13064852559,
+    "estimatedCostUsd": 6449.4757709,
+    "cpu": 7.617217265145301,
+    "memoryBytes": 4380639232
   },
   "agents": [
+    {
+      "agentId": "6d8fe50a0e8b716f",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": "01a284df-ec64-7fa1-8743-7c8de432d351",
+      "sessionTitle": "查一下 GT 过去三个月的交易. 帮我做一下回测. 如果把交易延后 5s, 是否还能有这样的 PnL. 我的目的: GT 是我在专业服务器上, 用低延迟和 colocation跑的套利策略. 我想知道. 如果我在一般服务器上跑, 如果只跑仓位最重的几个 pair, 是否还能盈利. 你测试一下.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.9660951244967945,
+      "memoryBytes": 971669504,
+      "confidence": "high"
+    },
     {
       "agentId": "4ea7f6a131776f5b",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,19 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.1546559293666772,
-      "memoryBytes": 201654272,
-      "confidence": "low"
-    },
-    {
-      "agentId": "886f0c90c54c726b",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0018951358180669614,
-      "memoryBytes": 68681728,
+      "cpu": 0.15467487495190457,
+      "memoryBytes": 201588736,
       "confidence": "low"
     },
     {
@@ -46,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "Zi",
-      "cpu": 0.015819839940442955,
-      "memoryBytes": 61767680,
+      "cpu": 0.015581374403314419,
+      "memoryBytes": 61784064,
       "confidence": "low"
     },
     {
@@ -57,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.6827495241092975,
-      "memoryBytes": 120160256,
+      "cpu": 0.6849897128544592,
+      "memoryBytes": 120487936,
       "confidence": "low"
     },
     {
@@ -68,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09660206544059236,
-      "memoryBytes": 81166336,
+      "cpu": 0.09675880370933596,
+      "memoryBytes": 81133568,
       "confidence": "low"
     },
     {
@@ -79,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00442166164545768,
+      "cpu": 0.004413036347914244,
       "memoryBytes": 43958272,
       "confidence": "low"
     },
@@ -90,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004886530563300057,
+      "cpu": 0.004875430513932996,
       "memoryBytes": 64995328,
       "confidence": "low"
     },
@@ -101,8 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.2807506670264112,
-      "memoryBytes": 207273984,
+      "cpu": 0.28074726782066767,
+      "memoryBytes": 199491584,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3071825678,
-      "inputTokens": 33762182,
-      "outputTokens": 7434106,
-      "costUSD": 1779.7134520000004
+      "totalTokens": 3074988447,
+      "inputTokens": 33782876,
+      "outputTokens": 7440645,
+      "costUSD": 1781.3947784000004
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-17T23:14:54.934Z"
+  "receivedAt": "2026-12-17T23:20:50.808Z"
 }
