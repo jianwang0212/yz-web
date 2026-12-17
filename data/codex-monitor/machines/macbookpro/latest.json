@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-17T17:40:10.328Z",
+  "syncedAt": "2026-12-17T17:46:07.860Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 36,
-    "todayTokens": 144509465,
-    "weekTokens": 3660989096,
-    "totalTokens": 12898359346,
-    "estimatedCostUsd": 6351.057136099999,
-    "cpu": 7.505071488375649,
-    "memoryBytes": 4329373696
+    "activeAgents": 35,
+    "todayTokens": 151619559,
+    "weekTokens": 3668099190,
+    "totalTokens": 12905469440,
+    "estimatedCostUsd": 6355.112439699999,
+    "cpu": 7.398336265463014,
+    "memoryBytes": 4260904960
   },
   "agents": [
     {
@@ -24,8 +24,8 @@
       "sessionId": "01a283bf-6649-7cc3-a4e6-bde602073d94",
       "sessionTitle": "查一下我的 GT 的服务器, 这个&#x20;\n\n**GT 仓位**：\n\n- 「币安人生」净偏仓 −$49,813（阈值 ±$15,000），已持续约 16 小时（12/16 22:08 起标新增风险）。\n- BAN 单币杠杆 20 倍、对冲 78%、总敞口 $42,925，已持续 8 天 7 小时（长期存在）。, 这两个币分别是什么?",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1769977915478462,
-      "memoryBytes": 954597376,
+      "cpu": 1.1785433112751877,
+      "memoryBytes": 905707520,
       "confidence": "high"
     },
     {
@@ -35,8 +35,8 @@
       "sessionId": "01a284df-ec64-7fa1-8743-7c8de432d351",
       "sessionTitle": "查一下 GT 过去三个月的交易. 帮我做一下回测. 如果把交易延后 5s, 是否还能有这样的 PnL. 我的目的: GT 是我在专业服务器上, 用低延迟和 colocation跑的套利策略. 我想知道. 如果我在一般服务器上跑, 如果只跑仓位最重的几个 pair, 是否还能盈利. 你测试一下.",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1769977915478462,
-      "memoryBytes": 954597376,
+      "cpu": 1.1785433112751877,
+      "memoryBytes": 905707520,
       "confidence": "high"
     },
     {
@@ -46,30 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.1466458658346334,
-      "memoryBytes": 192741376,
-      "confidence": "low"
-    },
-    {
-      "agentId": "c27abfbf085fd35a",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.00004287796929937398,
-      "memoryBytes": 7225344,
-      "confidence": "low"
-    },
-    {
-      "agentId": "c4c0e5d2d47657ba",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.00002143898464968699,
-      "memoryBytes": 7225344,
+      "cpu": 0.1467621217051741,
+      "memoryBytes": 191594496,
       "confidence": "low"
     },
     {
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.5518512960144073,
-      "memoryBytes": 124502016,
+      "cpu": 0.5553924384587562,
+      "memoryBytes": 122732544,
       "confidence": "low"
     },
     {
@@ -90,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09146066933945071,
-      "memoryBytes": 81231872,
+      "cpu": 0.09138103444607562,
+      "memoryBytes": 80642048,
       "confidence": "low"
     },
     {
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00433076774650001,
-      "memoryBytes": 43565056,
+      "cpu": 0.004319057041339546,
+      "memoryBytes": 43548672,
+      "confidence": "low"
+    },
+    {
+      "agentId": "3721d2d838c8faea",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.004681050257457764,
+      "memoryBytes": 64651264,
+      "confidence": "low"
+    },
+    {
+      "agentId": "c22c14bfcad108b8",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.3155453423549938,
+      "memoryBytes": 198115328,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 2908495234,
-      "inputTokens": 31837258,
-      "outputTokens": 7010477,
-      "costUSD": 1682.9761436000006
+      "totalTokens": 2915605328,
+      "inputTokens": 31877882,
+      "outputTokens": 7033268,
+      "costUSD": 1687.0314472000007
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-17T17:40:20.905Z"
+  "receivedAt": "2026-12-17T17:46:18.194Z"
 }
