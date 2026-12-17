@@ -1,32 +1,43 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-17T01:36:51.064Z",
+  "syncedAt": "2026-12-17T01:42:49.053Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 20,
-    "todayTokens": 756473369,
-    "weekTokens": 2993986832,
-    "totalTokens": 11946224103,
-    "estimatedCostUsd": 5779.6840956999995,
-    "cpu": 1.0580095270994907,
-    "memoryBytes": 2057748480
+    "activeAgents": 19,
+    "todayTokens": 1730080,
+    "weekTokens": 2949888024,
+    "totalTokens": 11947954183,
+    "estimatedCostUsd": 5781.8009809,
+    "cpu": 1.1252349667062302,
+    "memoryBytes": 2142109696
   },
   "agents": [
     {
-      "agentId": "380f9b52822a18e0",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
+      "agentId": "0184cb64052af590",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a281a9-88b6-7293-b4c6-c5847414c2f6",
       "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0019959071271569693,
-      "memoryBytes": 58179584,
-      "confidence": "low"
+      "workspaceLabel": null,
+      "cpu": 0.10969616908850727,
+      "memoryBytes": 450674688,
+      "confidence": "high"
+    },
+    {
+      "agentId": "e49f2548e86a9183",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
+      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.10969616908850727,
+      "memoryBytes": 450674688,
+      "confidence": "high"
     },
     {
       "agentId": "aa94f041753ecc39",
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000007767110945412744,
+      "cpu": 0.000007745693394472673,
       "memoryBytes": 8011776,
       "confidence": "low"
     },
@@ -51,25 +62,14 @@
       "confidence": "low"
     },
     {
-      "agentId": "62fcb3e0096e2347",
-      "processName": "ssh",
+      "agentId": "3e0fa81f6a282561",
+      "processName": "Codex (Aperitif Renderer)",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
-      "confidence": "low"
-    },
-    {
-      "agentId": "d23233bf806e9794",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4145152,
+      "cpu": 0.045112781954887216,
+      "memoryBytes": 66912256,
       "confidence": "low"
     },
     {
@@ -79,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000026542800265428002,
+      "cpu": 0.000026417985364436108,
       "memoryBytes": 8060928,
       "confidence": "low"
     },
@@ -90,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000013271576265113008,
+      "cpu": 0.000013209167162010437,
       "memoryBytes": 7913472,
       "confidence": "low"
     },
@@ -101,8 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.05617858233022337,
-      "memoryBytes": 117768192,
+      "cpu": 0.060009246417013405,
+      "memoryBytes": 127238144,
       "confidence": "low"
     }
   ],
@@ -123,10 +123,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 1964860816,
-      "inputTokens": 20386901,
-      "outputTokens": 4507755,
-      "costUSD": 1119.3918720000008
+      "totalTokens": 1966590896,
+      "inputTokens": 20555926,
+      "outputTokens": 4511297,
+      "costUSD": 1121.508757200001
     },
     {
       "model": "gpt-5.6-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-17T01:37:01.052Z"
+  "receivedAt": "2026-12-17T01:42:59.686Z"
 }
