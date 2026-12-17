@@ -1,31 +1,42 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-17T21:26:42.851Z",
+  "syncedAt": "2026-12-17T21:32:40.609Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 34,
-    "todayTokens": 266324783,
-    "weekTokens": 3782804414,
-    "totalTokens": 13020174664,
-    "estimatedCostUsd": 6420.9460272999995,
-    "cpu": 7.6050363874252085,
-    "memoryBytes": 4257726464
+    "activeAgents": 37,
+    "todayTokens": 271308388,
+    "weekTokens": 3787788019,
+    "totalTokens": 13025158269,
+    "estimatedCostUsd": 6424.1109141,
+    "cpu": 8.164657755187156,
+    "memoryBytes": 4372856832
   },
   "agents": [
     {
+      "agentId": "8d5a91d23ae4ef18",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
+      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 1.028041856473229,
+      "memoryBytes": 931676160,
+      "confidence": "high"
+    },
+    {
       "agentId": "bc63c0acdb00e7db",
       "processName": "codex",
-      "status": "idle",
+      "status": "running",
       "sessionId": "01a283b2-26c9-7261-927c-2ac50e173ba8",
       "sessionTitle": "我授权你可以跟 grobot 里面的 预测王直接沟通; 这个 session 的目标就是系统化预测王. 可以让他自己不断迭代.  你需要先跟他沟通完, 也去看我的 notion, 了解完现在预测王的框架, 然后给出建议.",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.0301656871534348,
-      "memoryBytes": 916307968,
+      "cpu": 1.028041856473229,
+      "memoryBytes": 931676160,
       "confidence": "high"
     },
     {
@@ -35,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.15295844365143316,
-      "memoryBytes": 200441856,
+      "cpu": 0.15298273602643725,
+      "memoryBytes": 200294400,
       "confidence": "low"
     },
     {
@@ -46,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002824858757062147,
+      "cpu": 0.002623083131557708,
       "memoryBytes": 68681728,
       "confidence": "low"
     },
@@ -57,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "Zi",
-      "cpu": 0.01593625498007968,
+      "cpu": 0.016013849816057128,
       "memoryBytes": 58916864,
       "confidence": "low"
     },
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.6548026162887214,
-      "memoryBytes": 120553472,
+      "cpu": 0.6569349088988645,
+      "memoryBytes": 120537088,
       "confidence": "low"
     },
     {
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09557090208838274,
-      "memoryBytes": 81215488,
+      "cpu": 0.0956561922365989,
+      "memoryBytes": 81297408,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004399216441448919,
+      "cpu": 0.004406522313176657,
       "memoryBytes": 43958272,
-      "confidence": "low"
-    },
-    {
-      "agentId": "3721d2d838c8faea",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0048310782767493985,
-      "memoryBytes": 64880640,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3030310552,
-      "inputTokens": 33042480,
-      "outputTokens": 7313585,
-      "costUSD": 1752.8650348000003
+      "totalTokens": 3035294157,
+      "inputTokens": 33147081,
+      "outputTokens": 7323092,
+      "costUSD": 1756.0299216000005
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-17T21:26:53.244Z"
+  "receivedAt": "2026-12-17T21:32:49.181Z"
 }
