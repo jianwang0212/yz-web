@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-17T20:51:03.323Z",
+  "syncedAt": "2026-12-17T21:03:01.961Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,14 +9,25 @@
   },
   "summary": {
     "activeAgents": 35,
-    "todayTokens": 250318875,
-    "weekTokens": 3766798506,
-    "totalTokens": 13004168756,
-    "estimatedCostUsd": 6412.0068120999995,
-    "cpu": 7.550423169597539,
-    "memoryBytes": 4188602368
+    "todayTokens": 253890206,
+    "weekTokens": 3770369837,
+    "totalTokens": 13007740087,
+    "estimatedCostUsd": 6414.9739537,
+    "cpu": 7.550750112996686,
+    "memoryBytes": 4232642560
   },
   "agents": [
+    {
+      "agentId": "bc63c0acdb00e7db",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": "01a283b2-26c9-7261-927c-2ac50e173ba8",
+      "sessionTitle": "我授权你可以跟 grobot 里面的 预测王直接沟通; 这个 session 的目标就是系统化预测王. 可以让他自己不断迭代.  你需要先跟他沟通完, 也去看我的 notion, 了解完现在预测王的框架, 然后给出建议.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 1.0463126743315871,
+      "memoryBytes": 911196160,
+      "confidence": "high"
+    },
     {
       "agentId": "4ea7f6a131776f5b",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.15214991105931425,
-      "memoryBytes": 198885376,
+      "cpu": 0.15238667066946862,
+      "memoryBytes": 198950912,
       "confidence": "low"
     },
     {
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0036585365853658534,
+      "cpu": 0.00347661188369153,
       "memoryBytes": 68681728,
       "confidence": "low"
     },
@@ -46,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "Zi",
-      "cpu": 0.01788235294117647,
-      "memoryBytes": 58687488,
+      "cpu": 0.015906680805938496,
+      "memoryBytes": 58703872,
       "confidence": "low"
     },
     {
@@ -57,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.6391145689892592,
+      "cpu": 0.644608843537415,
       "memoryBytes": 120553472,
       "confidence": "low"
     },
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09503236023134122,
-      "memoryBytes": 81068032,
+      "cpu": 0.09520408163265306,
+      "memoryBytes": 81199104,
       "confidence": "low"
     },
     {
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004389286697879372,
-      "memoryBytes": 43941888,
+      "cpu": 0.004404761904761904,
+      "memoryBytes": 43974656,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004802644036286644,
+      "cpu": 0.004813170740003742,
       "memoryBytes": 64864256,
-      "confidence": "low"
-    },
-    {
-      "agentId": "c22c14bfcad108b8",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.29772950269395626,
-      "memoryBytes": 199720960,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3014304644,
-      "inputTokens": 32818829,
-      "outputTokens": 7292446,
-      "costUSD": 1743.9258196000005
+      "totalTokens": 3017875975,
+      "inputTokens": 32984262,
+      "outputTokens": 7299550,
+      "costUSD": 1746.8929612000004
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-17T20:51:13.479Z"
+  "receivedAt": "2026-12-17T21:03:12.293Z"
 }
