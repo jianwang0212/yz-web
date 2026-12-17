@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-17T21:56:23.872Z",
+  "syncedAt": "2026-12-17T22:02:19.836Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 35,
-    "todayTokens": 286995315,
-    "weekTokens": 3803474946,
-    "totalTokens": 13040845196,
-    "estimatedCostUsd": 6433.0891833,
-    "cpu": 7.572949628184901,
-    "memoryBytes": 4271964160
+    "activeAgents": 34,
+    "todayTokens": 289987725,
+    "weekTokens": 3806467356,
+    "totalTokens": 13043837606,
+    "estimatedCostUsd": 6436.077293699999,
+    "cpu": 7.574949994883169,
+    "memoryBytes": 4293623808
   },
   "agents": [
+    {
+      "agentId": "36483588bcecad81",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a283d0-4dd5-7090-9256-e2af1f57c4dd",
+      "sessionTitle": "这个是我想做的: 回测 (OA = 我们自己系统的回测) = 模拟盘 = 实盘. 这就是为什么要建立系统和回测: 更方便的做研究: https\\://thisisyz.com/projects/learnchuan/#read-569  我们意识到, 真正的问题, 真正最困难的, 同时也是潜力最大的地方 – 是制造一个制造机器的机器。换句话说, 是建造工厂, 把工厂本身看成一个产品.  你首先看看现在的 XSP 的回测, notion 里面有, 我的服务器上也有 code, 然后分析现状是什么, 然后设计出一个框架来.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 1.014638682678895,
+      "memoryBytes": 946307072,
+      "confidence": "high"
+    },
     {
       "agentId": "4ea7f6a131776f5b",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.15339757980616547,
-      "memoryBytes": 201392128,
+      "cpu": 0.15343112002819725,
+      "memoryBytes": 200081408,
       "confidence": "low"
     },
     {
@@ -35,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0023510971786833853,
+      "cpu": 0.002374944337242096,
       "memoryBytes": 68681728,
       "confidence": "low"
     },
@@ -46,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "Zi",
-      "cpu": 0.016542597187758478,
+      "cpu": 0.016088722274289282,
       "memoryBytes": 58933248,
       "confidence": "low"
     },
@@ -57,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.6636996904024768,
-      "memoryBytes": 120635392,
+      "cpu": 0.6654481907235502,
+      "memoryBytes": 120586240,
       "confidence": "low"
     },
     {
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09605585655314758,
-      "memoryBytes": 81182720,
+      "cpu": 0.09625959950619659,
+      "memoryBytes": 81281024,
       "confidence": "low"
     },
     {
@@ -79,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004418214654282765,
+      "cpu": 0.004408959004697546,
       "memoryBytes": 43958272,
       "confidence": "low"
     },
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0048538209730217855,
+      "cpu": 0.004858104858104858,
       "memoryBytes": 64962560,
-      "confidence": "low"
-    },
-    {
-      "agentId": "c22c14bfcad108b8",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.2899069549933078,
-      "memoryBytes": 204685312,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3050981084,
-      "inputTokens": 33309619,
-      "outputTokens": 7360168,
-      "costUSD": 1765.0081908000004
+      "totalTokens": 3053973494,
+      "inputTokens": 33529378,
+      "outputTokens": 7363223,
+      "costUSD": 1767.9963012000003
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-17T21:56:34.052Z"
+  "receivedAt": "2026-12-17T22:02:30.222Z"
 }
