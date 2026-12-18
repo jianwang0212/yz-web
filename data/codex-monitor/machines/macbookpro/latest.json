@@ -1,44 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T00:49:34.007Z",
+  "syncedAt": "2026-12-18T00:55:30.757Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 37,
-    "todayTokens": 328908690,
-    "weekTokens": 3845388321,
-    "totalTokens": 13082758571,
-    "estimatedCostUsd": 6461.093381299999,
-    "cpu": 7.757457893330955,
-    "memoryBytes": 4492148736
+    "activeAgents": 35,
+    "todayTokens": 332695032,
+    "weekTokens": 3849174663,
+    "totalTokens": 13086544913,
+    "estimatedCostUsd": 6463.139250499999,
+    "cpu": 7.722258088702662,
+    "memoryBytes": 4401414144
   },
   "agents": [
-    {
-      "agentId": "8d5a91d23ae4ef18",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
-      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.912752234023452,
-      "memoryBytes": 1020510208,
-      "confidence": "high"
-    },
-    {
-      "agentId": "bc63c0acdb00e7db",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a283b2-26c9-7261-927c-2ac50e173ba8",
-      "sessionTitle": "我授权你可以跟 grobot 里面的 预测王直接沟通; 这个 session 的目标就是系统化预测王. 可以让他自己不断迭代.  你需要先跟他沟通完, 也去看我的 notion, 了解完现在预测王的框架, 然后给出建议.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.912752234023452,
-      "memoryBytes": 1020510208,
-      "confidence": "high"
-    },
     {
       "agentId": "4ea7f6a131776f5b",
       "processName": "Codex (Aperitif Renderer)",
@@ -46,8 +24,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.1558283777735149,
-      "memoryBytes": 201850880,
+      "cpu": 0.15594195540889283,
+      "memoryBytes": 202915840,
       "confidence": "low"
     },
     {
@@ -57,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "Zi",
-      "cpu": 0.015210513506935995,
-      "memoryBytes": 62193664,
+      "cpu": 0.0150658012267016,
+      "memoryBytes": 62177280,
       "confidence": "low"
     },
     {
@@ -68,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.7121825237891364,
-      "memoryBytes": 121454592,
+      "cpu": 0.7134434610521686,
+      "memoryBytes": 121470976,
       "confidence": "low"
     },
     {
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09735246592180315,
-      "memoryBytes": 81346560,
+      "cpu": 0.09741080754219118,
+      "memoryBytes": 81362944,
       "confidence": "low"
     },
     {
@@ -90,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0044608946648804675,
+      "cpu": 0.0044664944203177395,
       "memoryBytes": 43974656,
       "confidence": "low"
     },
@@ -101,8 +79,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004930666813988177,
+      "cpu": 0.004933961875180385,
       "memoryBytes": 65077248,
+      "confidence": "low"
+    },
+    {
+      "agentId": "c22c14bfcad108b8",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.2725361113783483,
+      "memoryBytes": 205127680,
+      "confidence": "low"
+    },
+    {
+      "agentId": "a1d6f40d474c7ff2",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.911874656404618,
+      "memoryBytes": 1020559360,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3092894459,
-      "inputTokens": 34214220,
-      "outputTokens": 7470367,
-      "costUSD": 1793.0123888000007
+      "totalTokens": 3096680801,
+      "inputTokens": 34239504,
+      "outputTokens": 7478932,
+      "costUSD": 1795.058258000001
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T00:49:44.578Z"
+  "receivedAt": "2026-12-18T00:55:37.355Z"
 }
