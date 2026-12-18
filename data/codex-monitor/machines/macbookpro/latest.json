@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T15:31:10.703Z",
+  "syncedAt": "2026-12-18T15:36:35.254Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,12 +9,12 @@
   },
   "summary": {
     "activeAgents": 22,
-    "todayTokens": 1437921280,
-    "weekTokens": 4954400911,
-    "totalTokens": 14191771161,
-    "estimatedCostUsd": 7099.383899949999,
-    "cpu": 11.867305975166904,
-    "memoryBytes": 3408855040
+    "todayTokens": 1447089938,
+    "weekTokens": 4963569569,
+    "totalTokens": 14200939819,
+    "estimatedCostUsd": 7104.742893549999,
+    "cpu": 12.675516059391814,
+    "memoryBytes": 3543105536
   },
   "agents": [
     {
@@ -24,8 +24,8 @@
       "sessionId": "01a28946-bdbc-7b92-b683-68184abad865",
       "sessionTitle": "你对我的 dashboard 有什么看法呢? 我有一个 fundOS, 还有个 broker dashboard, 把这两个放在一起怎么样?",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.2476786174877483,
-      "memoryBytes": 945750016,
+      "cpu": 1.2478223413420122,
+      "memoryBytes": 946946048,
       "confidence": "high"
     },
     {
@@ -35,19 +35,8 @@
       "sessionId": "01a2899d-f282-7382-85f1-577a3d74ad13",
       "sessionTitle": "你查一下 fundOS 美股现在有什么问题么? 也可以跟幕僚长沟通一下. 一切都是 expected 么?",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.2476786174877483,
-      "memoryBytes": 945750016,
-      "confidence": "high"
-    },
-    {
-      "agentId": "2b8b86bc4f170167",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a289c5-04b0-76d3-b3fe-b731c5c5bc7a",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 1.2476786174877483,
-      "memoryBytes": 945750016,
+      "cpu": 1.2478223413420122,
+      "memoryBytes": 946946048,
       "confidence": "high"
     },
     {
@@ -57,30 +46,41 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.008308714918759232,
+      "cpu": 0.007838355687162516,
       "memoryBytes": 154206208,
       "confidence": "low"
     },
     {
-      "agentId": "0953c11b7097d317",
+      "agentId": "ddccea17cbd8e929",
       "processName": "Codex (Aperitif Renderer)",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.03759398496240602,
-      "memoryBytes": 67305472,
+      "cpu": 0.034782608695652174,
+      "memoryBytes": 95125504,
       "confidence": "low"
     },
     {
-      "agentId": "86d47eedd6e1c214",
+      "agentId": "330f8843497a1806",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.8999999999999999,
+      "memoryBytes": 68435968,
+      "confidence": "low"
+    },
+    {
+      "agentId": "1d5ea1f0325979bb",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
       "cpu": 0,
-      "memoryBytes": 4145152,
+      "memoryBytes": 4177920,
       "confidence": "low"
     },
     {
@@ -90,7 +90,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00003223518793114564,
+      "cpu": 0.000031900979360066355,
       "memoryBytes": 8110080,
       "confidence": "low"
     },
@@ -101,7 +101,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0000322362270719835,
+      "cpu": 0.00003190199706501627,
       "memoryBytes": 7962624,
       "confidence": "low"
     }
@@ -109,10 +109,10 @@
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 4201701555,
-      "inputTokens": 46119783,
-      "outputTokens": 10102542,
-      "costUSD": 2431.2516359999986
+      "totalTokens": 4210870213,
+      "inputTokens": 46213262,
+      "outputTokens": 10127317,
+      "costUSD": 2436.6106295999984
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T15:31:14.451Z"
+  "receivedAt": "2026-12-18T15:36:38.464Z"
 }
