@@ -1,22 +1,66 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T08:47:18.358Z",
+  "syncedAt": "2026-12-18T08:52:40.538Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 22,
-    "todayTokens": 1027205903,
-    "weekTokens": 4543685534,
-    "totalTokens": 13781055784,
-    "estimatedCostUsd": 6862.806878099999,
-    "cpu": 20.027096387318657,
-    "memoryBytes": 2740191232
+    "activeAgents": 25,
+    "todayTokens": 1031829989,
+    "weekTokens": 4548309620,
+    "totalTokens": 13785679870,
+    "estimatedCostUsd": 6866.765742099999,
+    "cpu": 18.006641891730016,
+    "memoryBytes": 2896527360
   },
   "agents": [
+    {
+      "agentId": "8ea1fb58aeb57f69",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a2885a-2348-7c40-aa7b-9777acf3d2f4",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.326625386996904,
+      "memoryBytes": 624590848,
+      "confidence": "high"
+    },
+    {
+      "agentId": "a35294933b8c847d",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a283b2-26c9-7261-927c-2ac50e173ba8",
+      "sessionTitle": "我授权你可以跟 grobot 里面的 预测王直接沟通; 这个 session 的目标就是系统化预测王. 可以让他自己不断迭代.  你需要先跟他沟通完, 也去看我的 notion, 了解完现在预测王的框架, 然后给出建议.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.326625386996904,
+      "memoryBytes": 624590848,
+      "confidence": "high"
+    },
+    {
+      "agentId": "d1fd4df1942bf096",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a28859-18d4-7ea0-84b7-4060e9f78db5",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.326625386996904,
+      "memoryBytes": 624590848,
+      "confidence": "high"
+    },
+    {
+      "agentId": "fd09f9af78fc6cd2",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a28858-d961-72f1-8770-d5c8bcd48848",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.326625386996904,
+      "memoryBytes": 624590848,
+      "confidence": "high"
+    },
     {
       "agentId": "2e8deb3784d20e03",
       "processName": "codex",
@@ -24,41 +68,30 @@
       "sessionId": "01a284df-ec64-7fa1-8743-7c8de432d351",
       "sessionTitle": "查一下 GT 过去三个月的交易. 帮我做一下回测. 如果把交易延后 5s, 是否还能有这样的 PnL. 我的目的: GT 是我在专业服务器上, 用低延迟和 colocation跑的套利策略. 我想知道. 如果我在一般服务器上跑, 如果只跑仓位最重的几个 pair, 是否还能盈利. 你测试一下.",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.21123231132075473,
-      "memoryBytes": 439894016,
+      "cpu": 0.326625386996904,
+      "memoryBytes": 624590848,
       "confidence": "high"
     },
     {
-      "agentId": "f628c5dbfa063436",
+      "agentId": "3d2253ef5cbce125",
       "processName": "Codex (Aperitif Renderer)",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.8333333333333334,
-      "memoryBytes": 66928640,
+      "cpu": 0.1509433962264151,
+      "memoryBytes": 69337088,
       "confidence": "low"
     },
     {
-      "agentId": "7ec1b02aacc07d4b",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 1,
-      "memoryBytes": 94846976,
-      "confidence": "low"
-    },
-    {
-      "agentId": "5d7abccfc46ddd07",
+      "agentId": "e724e06ccda84c95",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
       "cpu": 0,
-      "memoryBytes": 4177920,
+      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -68,51 +101,18 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000018410781353560644,
+      "cpu": 0.000018302280464145833,
       "memoryBytes": 7323648,
-      "confidence": "low"
-    },
-    {
-      "agentId": "784fcf53feb9b21e",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 7323648,
-      "confidence": "low"
-    },
-    {
-      "agentId": "591e5637c235ddf0",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.00014727540500736376,
-      "memoryBytes": 10371072,
-      "confidence": "low"
-    },
-    {
-      "agentId": "876a77a3868364b6",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0001472970982471645,
-      "memoryBytes": 10108928,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3791191672,
-      "inputTokens": 41428100,
-      "outputTokens": 9176658,
-      "costUSD": 2194.7258855999994
+      "totalTokens": 3795815758,
+      "inputTokens": 41622960,
+      "outputTokens": 9192524,
+      "costUSD": 2198.6847495999996
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T08:47:21.149Z"
+  "receivedAt": "2026-12-18T08:52:43.379Z"
 }
