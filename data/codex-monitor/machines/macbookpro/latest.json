@@ -1,31 +1,31 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T18:07:59.100Z",
+  "syncedAt": "2026-12-18T18:13:22.336Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 20,
-    "todayTokens": 69908308,
-    "weekTokens": 4396671473,
-    "totalTokens": 14284700441,
-    "estimatedCostUsd": 7153.70955555,
-    "cpu": 10.60558584320532,
-    "memoryBytes": 2882519040
+    "activeAgents": 19,
+    "todayTokens": 70940277,
+    "weekTokens": 4397703442,
+    "totalTokens": 14285732410,
+    "estimatedCostUsd": 7154.24255035,
+    "cpu": 10.548535203393547,
+    "memoryBytes": 3044278272
   },
   "agents": [
     {
-      "agentId": "b318c2abe9a47098",
+      "agentId": "4d577d2651b56faf",
       "processName": "codex",
       "status": "running",
-      "sessionId": "01a28946-bdbc-7b92-b683-68184abad865",
-      "sessionTitle": "你对我的 dashboard 有什么看法呢? 我有一个 fundOS, 还有个 broker dashboard, 把这两个放在一起怎么样?",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.1690788985378164,
-      "memoryBytes": 788578304,
+      "sessionId": "01a28a5b-141b-7d70-9caf-e11a9835d9bb",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 1.1643761657013842,
+      "memoryBytes": 902103040,
       "confidence": "high"
     },
     {
@@ -35,30 +35,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0037114515149470275,
+      "cpu": 0.003630842355426459,
       "memoryBytes": 92733440,
       "confidence": "low"
     },
     {
-      "agentId": "564501cff4ac3631",
+      "agentId": "959d4d48ad0bcf11",
       "processName": "Codex (Aperitif Renderer)",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.027343750000000003,
-      "memoryBytes": 57524224,
-      "confidence": "low"
-    },
-    {
-      "agentId": "ac1a8a125fc0fc9a",
-      "processName": "ssh",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0,
-      "memoryBytes": 4128768,
+      "cpu": 0.018867924528301886,
+      "memoryBytes": 67141632,
       "confidence": "low"
     },
     {
@@ -68,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00002473716759431045,
+      "cpu": 0.000024537468714727386,
       "memoryBytes": 8110080,
       "confidence": "low"
     },
@@ -79,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000024737779536908766,
+      "cpu": 0.00002453807081687238,
       "memoryBytes": 7962624,
       "confidence": "low"
     },
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 3.0198644369681378,
-      "memoryBytes": 98320384,
+      "cpu": 3.0041223958972343,
+      "memoryBytes": 103710720,
       "confidence": "low"
     },
     {
@@ -101,18 +90,29 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08057094795171185,
-      "memoryBytes": 68796416,
+      "cpu": 0.0804848722793414,
+      "memoryBytes": 69042176,
+      "confidence": "low"
+    },
+    {
+      "agentId": "9ac0827ee0f2a76a",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.0034844060559958774,
+      "memoryBytes": 36454400,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 4294630835,
-      "inputTokens": 47299443,
-      "outputTokens": 10309323,
-      "costUSD": 2485.577291599998
+      "totalTokens": 4295662804,
+      "inputTokens": 47305985,
+      "outputTokens": 10311103,
+      "costUSD": 2486.110286399998
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T18:08:02.172Z"
+  "receivedAt": "2026-12-18T18:13:25.386Z"
 }
