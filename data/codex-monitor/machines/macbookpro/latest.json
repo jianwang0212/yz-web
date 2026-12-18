@@ -1,31 +1,42 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T10:18:40.887Z",
+  "syncedAt": "2026-12-18T10:24:03.314Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 21,
-    "todayTokens": 1164590226,
-    "weekTokens": 4681069857,
-    "totalTokens": 13918440107,
-    "estimatedCostUsd": 6942.6180661,
-    "cpu": 16.28301487006208,
-    "memoryBytes": 2909143040
+    "activeAgents": 27,
+    "todayTokens": 1178722709,
+    "weekTokens": 4695202340,
+    "totalTokens": 13932572590,
+    "estimatedCostUsd": 6950.6552649,
+    "cpu": 31.800137951343178,
+    "memoryBytes": 3164758016
   },
   "agents": [
     {
-      "agentId": "4fe948e0d1fa0e8b",
+      "agentId": "8aa778300c715f3b",
       "processName": "codex",
       "status": "running",
-      "sessionId": "01a28793-9f00-7652-ba60-eb9d7dce4609",
-      "sessionTitle": "你查一下现在的 dagster 是什么情况",
+      "sessionId": "01a28866-1c2f-7283-a2d9-9ae7a4fb98a9",
+      "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-1147935f-88bc-48e4-b0d7-464b2eff881b.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-1147935f-88bc-48e4-b0d7-464b2eff881b.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:\n这是什么",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.8767424798239178,
-      "memoryBytes": 756776960,
+      "cpu": 0.9269203272698389,
+      "memoryBytes": 837369856,
+      "confidence": "high"
+    },
+    {
+      "agentId": "c5ca01597aaa0abc",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a288aa-3ff2-7891-9d54-26eb060b0526",
+      "sessionTitle": "你直接跟幕僚长讨论一下这三个 P0, 看看哪些已经在做了, 哪些还没做, 你们怎么分工, 然后给我一个具体的实施方案.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.9269203272698389,
+      "memoryBytes": 837369856,
       "confidence": "high"
     },
     {
@@ -35,8 +46,30 @@
       "sessionId": "01a28870-9566-7dc0-bf19-74a529ee6459",
       "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-33f0be03-4c86-48f9-b5a2-d003785d5de1.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-33f0be03-4c86-48f9-b5a2-d003785d5de1.png\nImage attachment: true\n\n## codex-clipboard-7fa90b53-43b8-4d58-8937-0fd8370062a5.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-7fa90b53-43b8-4d58-8937-0fd8370062a5.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:\n你可以查到我最近跟 grok bot 的聊天记录么?  你可以看到他们的 routine 么?  举个例子 晨间助理的.  因为最近的服务器大迁移, 导致有些 bot 的记忆没更新 “12/17 切换服务器后，我这边电脑上的旧同步目录已经停更，但盘后例程还在读旧路径，所以误报成了「停在 12/17」。” 你可以帮我一个个检查我给你的第一张图的几个 bots, 告诉他们现在最新的情况是什么? 让他们修改数据 input 么? 然后分析他们的 routine, 如果已经被服务器替代了的就关掉?",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.8767424798239178,
-      "memoryBytes": 756776960,
+      "cpu": 0.9269203272698389,
+      "memoryBytes": 837369856,
+      "confidence": "high"
+    },
+    {
+      "agentId": "3cc8a6f71ca9987a",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a288ad-8f99-7ba0-94ec-5a0f41896e23",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.9269203272698389,
+      "memoryBytes": 837369856,
+      "confidence": "high"
+    },
+    {
+      "agentId": "4fe948e0d1fa0e8b",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a28793-9f00-7652-ba60-eb9d7dce4609",
+      "sessionTitle": "你查一下现在的 dagster 是什么情况",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.9269203272698389,
+      "memoryBytes": 837369856,
       "confidence": "high"
     },
     {
@@ -46,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00001672268767036238,
+      "cpu": 0.000016633123201543553,
       "memoryBytes": 7323648,
       "confidence": "low"
     },
@@ -68,51 +101,18 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00008147967082212988,
+      "cpu": 0.00007939658594680428,
       "memoryBytes": 8175616,
-      "confidence": "low"
-    },
-    {
-      "agentId": "876a77a3868364b6",
-      "processName": "browser_crashpad_handler",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.00008148631029986962,
-      "memoryBytes": 8028160,
-      "confidence": "low"
-    },
-    {
-      "agentId": "7c03dfc5ddd57e20",
-      "processName": "Codex (Aperitif)",
-      "status": "running",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 7.954286179921772,
-      "memoryBytes": 122699776,
-      "confidence": "low"
-    },
-    {
-      "agentId": "354dd4f2b2f18f44",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.0836864406779661,
-      "memoryBytes": 77742080,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3928575995,
-      "inputTokens": 43020539,
-      "outputTokens": 9498752,
-      "costUSD": 2274.5370735999995
+      "totalTokens": 3942708478,
+      "inputTokens": 43210370,
+      "outputTokens": 9522527,
+      "costUSD": 2282.5742723999992
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T10:18:43.609Z"
+  "receivedAt": "2026-12-18T10:24:06.380Z"
 }
