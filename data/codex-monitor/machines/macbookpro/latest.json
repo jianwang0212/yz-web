@@ -1,75 +1,42 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T11:44:56.159Z",
+  "syncedAt": "2026-12-18T11:50:17.730Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 23,
-    "todayTokens": 1266507563,
-    "weekTokens": 4782987194,
-    "totalTokens": 14020357444,
-    "estimatedCostUsd": 6998.111152099999,
-    "cpu": 15.49828986613427,
-    "memoryBytes": 3318202368
+    "activeAgents": 21,
+    "todayTokens": 1267188689,
+    "weekTokens": 4783668320,
+    "totalTokens": 14021038570,
+    "estimatedCostUsd": 6998.523739699999,
+    "cpu": 14.815591163109781,
+    "memoryBytes": 3022766080
   },
   "agents": [
     {
-      "agentId": "026712064b78ed0d",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a288f7-da19-7220-85e3-aed09427087b",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 1.10067652792111,
-      "memoryBytes": 886079488,
-      "confidence": "high"
-    },
-    {
-      "agentId": "8c19d6a3709cb200",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a288ee-b9ff-7080-90c6-06e5415a14a0",
-      "sessionTitle": "查一下 metamusk 有没有TRUTH 需要独立的 Sui 地址，暂缓处理。这个 SUI 地址?",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.10067652792111,
-      "memoryBytes": 886079488,
-      "confidence": "high"
-    },
-    {
-      "agentId": "f5fbc1d43d1fcfc1",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a288f7-3552-7a13-be75-d27854fa9a96",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 1.10067652792111,
-      "memoryBytes": 886079488,
-      "confidence": "high"
-    },
-    {
-      "agentId": "f81c647e30e7bc93",
+      "agentId": "44314bfeb3a66b00",
       "processName": "Codex (Aperitif Renderer)",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.18181818181818182,
-      "memoryBytes": 69304320,
+      "cpu": 0.029850746268656716,
+      "memoryBytes": 68681728,
       "confidence": "low"
     },
     {
-      "agentId": "53a952ddc30af943",
-      "processName": "codex",
+      "agentId": "193e39ae266b5978",
+      "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
-      "workspaceLabel": ".codex",
-      "cpu": 0.3823529411764706,
-      "memoryBytes": 94437376,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -79,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000015390771693292702,
+      "cpu": 0.000015314873805439842,
       "memoryBytes": 7323648,
       "confidence": "low"
     },
@@ -101,18 +68,51 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000057313159101329664,
+      "cpu": 0.00005627462014631402,
       "memoryBytes": 8110080,
+      "confidence": "low"
+    },
+    {
+      "agentId": "876a77a3868364b6",
+      "processName": "browser_crashpad_handler",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.000056277787157408974,
+      "memoryBytes": 7962624,
+      "confidence": "low"
+    },
+    {
+      "agentId": "7c03dfc5ddd57e20",
+      "processName": "Codex (Aperitif)",
+      "status": "running",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 5.784850019697226,
+      "memoryBytes": 125747200,
+      "confidence": "low"
+    },
+    {
+      "agentId": "354dd4f2b2f18f44",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.08548595869210422,
+      "memoryBytes": 74579968,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 4030493332,
-      "inputTokens": 43986865,
-      "outputTokens": 9685168,
-      "costUSD": 2330.030159599999
+      "totalTokens": 4031174458,
+      "inputTokens": 43992283,
+      "outputTokens": 9687667,
+      "costUSD": 2330.442747199999
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T11:44:59.045Z"
+  "receivedAt": "2026-12-18T11:50:21.023Z"
 }
