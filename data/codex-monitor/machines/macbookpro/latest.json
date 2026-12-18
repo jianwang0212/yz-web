@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T05:55:08.727Z",
+  "syncedAt": "2026-12-18T06:00:34.282Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 44,
-    "todayTokens": 986588252,
-    "weekTokens": 4503067883,
-    "totalTokens": 13740438133,
-    "estimatedCostUsd": 6838.1346668999995,
-    "cpu": 9.081323732881025,
-    "memoryBytes": 5379932160
+    "activeAgents": 41,
+    "todayTokens": 998985571,
+    "weekTokens": 4515465202,
+    "totalTokens": 13752835452,
+    "estimatedCostUsd": 6845.510253299999,
+    "cpu": 9.592609694634708,
+    "memoryBytes": 5250973696
   },
   "agents": [
+    {
+      "agentId": "f2fe82840b5a448f",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a28793-9f00-7652-ba60-eb9d7dce4609",
+      "sessionTitle": "你查一下现在的 dagster 是什么情况",
+      "workspaceLabel": "Docking2611",
+      "cpu": 1.1572972023365102,
+      "memoryBytes": 879427584,
+      "confidence": "high"
+    },
     {
       "agentId": "8d5a91d23ae4ef18",
       "processName": "codex",
@@ -24,8 +35,8 @@
       "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
       "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1539173553719009,
-      "memoryBytes": 905363456,
+      "cpu": 1.1572972023365102,
+      "memoryBytes": 879427584,
       "confidence": "high"
     },
     {
@@ -35,41 +46,8 @@
       "sessionId": "01a283b2-26c9-7261-927c-2ac50e173ba8",
       "sessionTitle": "我授权你可以跟 grobot 里面的 预测王直接沟通; 这个 session 的目标就是系统化预测王. 可以让他自己不断迭代.  你需要先跟他沟通完, 也去看我的 notion, 了解完现在预测王的框架, 然后给出建议.",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1539173553719009,
-      "memoryBytes": 905363456,
-      "confidence": "high"
-    },
-    {
-      "agentId": "f2fe82840b5a448f",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a28793-9f00-7652-ba60-eb9d7dce4609",
-      "sessionTitle": "你查一下现在的 dagster 是什么情况",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.1539173553719009,
-      "memoryBytes": 905363456,
-      "confidence": "high"
-    },
-    {
-      "agentId": "1edfa77c7d36a41d",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a287b7-050f-7e82-a626-7c05cdb1fb88",
-      "sessionTitle": "",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.1539173553719009,
-      "memoryBytes": 905363456,
-      "confidence": "high"
-    },
-    {
-      "agentId": "6aa5c81470da1e35",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a287b7-2074-7211-adc2-2a29621d0841",
-      "sessionTitle": "",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.1539173553719009,
-      "memoryBytes": 905363456,
+      "cpu": 1.1572972023365102,
+      "memoryBytes": 879427584,
       "confidence": "high"
     },
     {
@@ -79,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.019169329073482427,
-      "memoryBytes": 157057024,
+      "cpu": 0.01907032181168057,
+      "memoryBytes": 159350784,
       "confidence": "low"
     },
     {
@@ -90,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.03462603878116344,
-      "memoryBytes": 173916160,
+      "cpu": 0.039727126805778494,
+      "memoryBytes": 177618944,
       "confidence": "low"
     },
     {
@@ -101,18 +79,40 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "Zi",
-      "cpu": 0.020412270361958428,
-      "memoryBytes": 46399488,
+      "cpu": 0.02042211398786636,
+      "memoryBytes": 46448640,
+      "confidence": "low"
+    },
+    {
+      "agentId": "7e792ba4b4228d9a",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.8056104523495828,
+      "memoryBytes": 122830848,
+      "confidence": "low"
+    },
+    {
+      "agentId": "5e55219f5bb9d145",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.1035243741765481,
+      "memoryBytes": 89391104,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3750574021,
-      "inputTokens": 40880894,
-      "outputTokens": 9068921,
-      "costUSD": 2170.053674399999
+      "totalTokens": 3762971340,
+      "inputTokens": 41004231,
+      "outputTokens": 9106277,
+      "costUSD": 2177.4292607999987
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T05:55:11.613Z"
+  "receivedAt": "2026-12-18T06:00:37.200Z"
 }
