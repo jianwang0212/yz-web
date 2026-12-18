@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T05:17:03.657Z",
+  "syncedAt": "2026-12-18T05:22:29.935Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 42,
-    "todayTokens": 941786229,
-    "weekTokens": 4458265860,
-    "totalTokens": 13695636110,
-    "estimatedCostUsd": 6811.488424499999,
-    "cpu": 9.654736581273209,
-    "memoryBytes": 5464358912
+    "activeAgents": 44,
+    "todayTokens": 951295677,
+    "weekTokens": 4467775308,
+    "totalTokens": 13705145558,
+    "estimatedCostUsd": 6817.5234449,
+    "cpu": 11.383626612718269,
+    "memoryBytes": 5813518336
   },
   "agents": [
+    {
+      "agentId": "8d5a91d23ae4ef18",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
+      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 1.1532813010327623,
+      "memoryBytes": 940474368,
+      "confidence": "high"
+    },
     {
       "agentId": "dae0816a0583911b",
       "processName": "codex",
@@ -24,8 +35,8 @@
       "sessionId": "01a28794-1917-78c3-921a-15788739b765",
       "sessionTitle": "为什么[https://thisisyz.com/projects/broker-dashboard/?account=paper&tab=strategy-detail&sub=xsp](https://thisisyz.com/projects/broker-dashboard/?account=paper\\&tab=strategy-detail\\&sub=xsp) 总是一闪一闪 刷新整个页面?",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1493907263807563,
-      "memoryBytes": 956284928,
+      "cpu": 1.1532813010327623,
+      "memoryBytes": 940474368,
       "confidence": "high"
     },
     {
@@ -35,8 +46,8 @@
       "sessionId": "01a283b2-26c9-7261-927c-2ac50e173ba8",
       "sessionTitle": "我授权你可以跟 grobot 里面的 预测王直接沟通; 这个 session 的目标就是系统化预测王. 可以让他自己不断迭代.  你需要先跟他沟通完, 也去看我的 notion, 了解完现在预测王的框架, 然后给出建议.",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1493907263807563,
-      "memoryBytes": 956284928,
+      "cpu": 1.1532813010327623,
+      "memoryBytes": 940474368,
       "confidence": "high"
     },
     {
@@ -46,73 +57,62 @@
       "sessionId": "01a28793-9f00-7652-ba60-eb9d7dce4609",
       "sessionTitle": "你查一下现在的 dagster 是什么情况",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1493907263807563,
-      "memoryBytes": 956284928,
+      "cpu": 1.1532813010327623,
+      "memoryBytes": 940474368,
       "confidence": "high"
     },
     {
-      "agentId": "8d5a91d23ae4ef18",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
-      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.1493907263807563,
-      "memoryBytes": 956284928,
-      "confidence": "high"
-    },
-    {
-      "agentId": "36483588bcecad81",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a283d0-4dd5-7090-9256-e2af1f57c4dd",
-      "sessionTitle": "这个是我想做的: 回测 (OA = 我们自己系统的回测) = 模拟盘 = 实盘. 这就是为什么要建立系统和回测: 更方便的做研究: https\\://thisisyz.com/projects/learnchuan/#read-569  我们意识到, 真正的问题, 真正最困难的, 同时也是潜力最大的地方 – 是制造一个制造机器的机器。换句话说, 是建造工厂, 把工厂本身看成一个产品.  你首先看看现在的 XSP 的回测, notion 里面有, 我的服务器上也有 code, 然后分析现状是什么, 然后设计出一个框架来.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.1493907263807563,
-      "memoryBytes": 956284928,
-      "confidence": "high"
-    },
-    {
-      "agentId": "da0a7f8e12b11816",
+      "agentId": "c509011d28be4325",
       "processName": "Codex (Aperitif Renderer)",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.10666666666666667,
-      "memoryBytes": 95748096,
+      "cpu": 0.1336206896551724,
+      "memoryBytes": 184483840,
       "confidence": "low"
     },
     {
-      "agentId": "08538d2272fc1436",
+      "agentId": "5cad415265412f5a",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.2028985507246377,
+      "memoryBytes": 186318848,
+      "confidence": "low"
+    },
+    {
+      "agentId": "3f88da2f927e3ff7",
       "processName": "codex",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": ".codex",
-      "cpu": 0.15714285714285714,
-      "memoryBytes": 92225536,
+      "cpu": 0.34285714285714286,
+      "memoryBytes": 90128384,
       "confidence": "low"
     },
     {
-      "agentId": "6c0d5bdb31d07049",
+      "agentId": "482687a4e6b42951",
       "processName": "Codex (Aperitif Renderer)",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.17857142857142858,
-      "memoryBytes": 67108864,
+      "cpu": 0.7777777777777778,
+      "memoryBytes": 68534272,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3705771998,
-      "inputTokens": 40331224,
-      "outputTokens": 8954074,
-      "costUSD": 2143.407431999999
+      "totalTokens": 3715281446,
+      "inputTokens": 40488600,
+      "outputTokens": 8980215,
+      "costUSD": 2149.442452399999
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T05:17:06.569Z"
+  "receivedAt": "2026-12-18T05:22:32.765Z"
 }
