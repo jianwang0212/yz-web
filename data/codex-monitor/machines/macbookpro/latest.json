@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T05:27:58.600Z",
+  "syncedAt": "2026-12-18T05:33:24.382Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 42,
-    "todayTokens": 961015506,
-    "weekTokens": 4477495137,
-    "totalTokens": 13714865387,
-    "estimatedCostUsd": 6823.4248589,
-    "cpu": 9.345993538691989,
-    "memoryBytes": 5449121792
+    "activeAgents": 41,
+    "todayTokens": 968833208,
+    "weekTokens": 4485312839,
+    "totalTokens": 13722683089,
+    "estimatedCostUsd": 6827.911739699999,
+    "cpu": 9.256022268224225,
+    "memoryBytes": 5475270656
   },
   "agents": [
     {
@@ -24,8 +24,8 @@
       "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
       "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1569940977131443,
-      "memoryBytes": 851034112,
+      "cpu": 1.1573127920756658,
+      "memoryBytes": 873791488,
       "confidence": "high"
     },
     {
@@ -35,19 +35,8 @@
       "sessionId": "01a28794-1917-78c3-921a-15788739b765",
       "sessionTitle": "为什么[https://thisisyz.com/projects/broker-dashboard/?account=paper&tab=strategy-detail&sub=xsp](https://thisisyz.com/projects/broker-dashboard/?account=paper\\&tab=strategy-detail\\&sub=xsp) 总是一闪一闪 刷新整个页面?",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.1569940977131443,
-      "memoryBytes": 851034112,
-      "confidence": "high"
-    },
-    {
-      "agentId": "bc63c0acdb00e7db",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a283b2-26c9-7261-927c-2ac50e173ba8",
-      "sessionTitle": "我授权你可以跟 grobot 里面的 预测王直接沟通; 这个 session 的目标就是系统化预测王. 可以让他自己不断迭代.  你需要先跟他沟通完, 也去看我的 notion, 了解完现在预测王的框架, 然后给出建议.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.1569940977131443,
-      "memoryBytes": 851034112,
+      "cpu": 1.1573127920756658,
+      "memoryBytes": 873791488,
       "confidence": "high"
     },
     {
@@ -57,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.055456171735241505,
-      "memoryBytes": 150192128,
+      "cpu": 0.03607666290868095,
+      "memoryBytes": 150126592,
       "confidence": "low"
     },
     {
@@ -68,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.08239700374531835,
-      "memoryBytes": 149192704,
+      "cpu": 0.06264501160092807,
+      "memoryBytes": 149209088,
       "confidence": "low"
     },
     {
@@ -79,19 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.06666666666666667,
-      "memoryBytes": 61571072,
-      "confidence": "low"
-    },
-    {
-      "agentId": "5824c8b7cf4c26b6",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": ".codex",
-      "cpu": 0.06198347107438017,
-      "memoryBytes": 91897856,
+      "cpu": 0.0475482912332838,
+      "memoryBytes": 61587456,
       "confidence": "low"
     },
     {
@@ -101,18 +79,40 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "Zi",
-      "cpu": 0.020361376730717022,
-      "memoryBytes": 46284800,
+      "cpu": 0.020341109352131185,
+      "memoryBytes": 46301184,
+      "confidence": "low"
+    },
+    {
+      "agentId": "7e792ba4b4228d9a",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.8072219116825041,
+      "memoryBytes": 121782272,
+      "confidence": "low"
+    },
+    {
+      "agentId": "5e55219f5bb9d145",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.1025041922861934,
+      "memoryBytes": 90259456,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3725001275,
-      "inputTokens": 40594194,
-      "outputTokens": 9010795,
-      "costUSD": 2155.343866399999
+      "totalTokens": 3732599679,
+      "inputTokens": 40664833,
+      "outputTokens": 9031286,
+      "costUSD": 2159.731527999999
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T05:28:01.691Z"
+  "receivedAt": "2026-12-18T05:33:27.141Z"
 }
