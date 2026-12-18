@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T06:54:44.500Z",
+  "syncedAt": "2026-12-18T07:00:06.008Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 23,
-    "todayTokens": 1012985465,
-    "weekTokens": 4529465096,
-    "totalTokens": 13766835346,
-    "estimatedCostUsd": 6854.618061699999,
-    "cpu": 58.0113191163372,
-    "memoryBytes": 2571649024
+    "activeAgents": 20,
+    "todayTokens": 1017473216,
+    "weekTokens": 4533952847,
+    "totalTokens": 13771323097,
+    "estimatedCostUsd": 6856.970366899999,
+    "cpu": 18.39284360290398,
+    "memoryBytes": 2511437824
   },
   "agents": [
     {
@@ -24,30 +24,8 @@
       "sessionId": "01a284df-ec64-7fa1-8743-7c8de432d351",
       "sessionTitle": "查一下 GT 过去三个月的交易. 帮我做一下回测. 如果把交易延后 5s, 是否还能有这样的 PnL. 我的目的: GT 是我在专业服务器上, 用低延迟和 colocation跑的套利策略. 我想知道. 如果我在一般服务器上跑, 如果只跑仓位最重的几个 pair, 是否还能盈利. 你测试一下.",
       "workspaceLabel": "Docking2611",
-      "cpu": 20.096774193548388,
-      "memoryBytes": 408502272,
-      "confidence": "high"
-    },
-    {
-      "agentId": "bba99a09728a91e6",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a287ee-0981-72c0-912d-8b0a1c5ca1d8",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 20.096774193548388,
-      "memoryBytes": 408502272,
-      "confidence": "high"
-    },
-    {
-      "agentId": "4fe948e0d1fa0e8b",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a28793-9f00-7652-ba60-eb9d7dce4609",
-      "sessionTitle": "你查一下现在的 dagster 是什么情况",
-      "workspaceLabel": "Docking2611",
-      "cpu": 20.096774193548388,
-      "memoryBytes": 408502272,
+      "cpu": 2.2556818181818183,
+      "memoryBytes": 426426368,
       "confidence": "high"
     },
     {
@@ -57,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000021024746126190526,
+      "cpu": 0.000020883802522763345,
       "memoryBytes": 7323648,
       "confidence": "low"
     },
@@ -79,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.02702702702702703,
+      "cpu": 0.002793296089385475,
       "memoryBytes": 10338304,
       "confidence": "low"
     },
@@ -90,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.027777777777777776,
+      "cpu": 0.0028011204481792717,
       "memoryBytes": 10125312,
       "confidence": "low"
     },
@@ -101,18 +79,40 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 7.222222222222221,
-      "memoryBytes": 126025728,
+      "cpu": 9.249299719887954,
+      "memoryBytes": 127975424,
+      "confidence": "low"
+    },
+    {
+      "agentId": "354dd4f2b2f18f44",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.15126050420168066,
+      "memoryBytes": 83181568,
+      "confidence": "low"
+    },
+    {
+      "agentId": "9ac0827ee0f2a76a",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.0196078431372549,
+      "memoryBytes": 52822016,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3776971234,
-      "inputTokens": 41288127,
-      "outputTokens": 9140374,
-      "costUSD": 2186.5370691999997
+      "totalTokens": 3781458985,
+      "inputTokens": 41310646,
+      "outputTokens": 9150123,
+      "costUSD": 2188.8893743999993
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T06:54:47.892Z"
+  "receivedAt": "2026-12-18T07:00:08.823Z"
 }
