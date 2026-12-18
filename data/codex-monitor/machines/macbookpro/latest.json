@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T00:25:55.334Z",
+  "syncedAt": "2026-12-18T00:31:51.263Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,14 +9,25 @@
   },
   "summary": {
     "activeAgents": 35,
-    "todayTokens": 316875615,
-    "weekTokens": 3833355246,
-    "totalTokens": 13070725496,
-    "estimatedCostUsd": 6453.531602499999,
-    "cpu": 7.642334498524957,
-    "memoryBytes": 4371759104
+    "todayTokens": 319697070,
+    "weekTokens": 3836176701,
+    "totalTokens": 13073546951,
+    "estimatedCostUsd": 6454.895754499999,
+    "cpu": 7.633545301666433,
+    "memoryBytes": 4381933568
   },
   "agents": [
+    {
+      "agentId": "6d8fe50a0e8b716f",
+      "processName": "codex",
+      "status": "idle",
+      "sessionId": "01a284df-ec64-7fa1-8743-7c8de432d351",
+      "sessionTitle": "查一下 GT 过去三个月的交易. 帮我做一下回测. 如果把交易延后 5s, 是否还能有这样的 PnL. 我的目的: GT 是我在专业服务器上, 用低延迟和 colocation跑的套利策略. 我想知道. 如果我在一般服务器上跑, 如果只跑仓位最重的几个 pair, 是否还能盈利. 你测试一下.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.9183627698345949,
+      "memoryBytes": 988446720,
+      "confidence": "high"
+    },
     {
       "agentId": "4ea7f6a131776f5b",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,23 +35,23 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.1554642166344294,
-      "memoryBytes": 202620928,
+      "cpu": 0.155493522920574,
+      "memoryBytes": 202883072,
       "confidence": "low"
     },
     {
-      "agentId": "b6fec4ab3d7662e9",
-      "processName": "ssh",
+      "agentId": "fbdee82f00d2251c",
+      "processName": "codex",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.017543859649122806,
-      "memoryBytes": 4145152,
+      "workspaceLabel": "Zi",
+      "cpu": 0.015221492226631106,
+      "memoryBytes": 62128128,
       "confidence": "low"
     },
     {
-      "agentId": "b0b259335f993968",
+      "agentId": "3976471616407ece",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
@@ -51,14 +62,14 @@
       "confidence": "low"
     },
     {
-      "agentId": "fbdee82f00d2251c",
-      "processName": "codex",
+      "agentId": "a014cfc431930961",
+      "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
-      "workspaceLabel": "Zi",
-      "cpu": 0.015318015318015318,
-      "memoryBytes": 62128128,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4145152,
       "confidence": "low"
     },
     {
@@ -68,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.7070830868058491,
-      "memoryBytes": 120602624,
+      "cpu": 0.708468827091276,
+      "memoryBytes": 121405440,
       "confidence": "low"
     },
     {
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09703321781759784,
-      "memoryBytes": 81313792,
+      "cpu": 0.09713500784929356,
+      "memoryBytes": 81199104,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.004437494717268194,
+      "cpu": 0.004443260820811841,
       "memoryBytes": 43974656,
-      "confidence": "low"
-    },
-    {
-      "agentId": "3721d2d838c8faea",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.004916670188636716,
-      "memoryBytes": 65028096,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3080861384,
-      "inputTokens": 33939074,
-      "outputTokens": 7453765,
-      "costUSD": 1785.4506100000006
+      "totalTokens": 3083682839,
+      "inputTokens": 33955095,
+      "outputTokens": 7456639,
+      "costUSD": 1786.8147620000007
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T00:26:05.656Z"
+  "receivedAt": "2026-12-18T00:31:59.787Z"
 }
