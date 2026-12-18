@@ -1,22 +1,33 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T18:40:11.975Z",
+  "syncedAt": "2026-12-18T18:45:33.151Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 22,
-    "todayTokens": 102794368,
-    "weekTokens": 4429557533,
-    "totalTokens": 14317586501,
-    "estimatedCostUsd": 7171.972584749999,
-    "cpu": 10.503289657233683,
-    "memoryBytes": 3081699328
+    "activeAgents": 21,
+    "todayTokens": 104858457,
+    "weekTokens": 4431621622,
+    "totalTokens": 14319650590,
+    "estimatedCostUsd": 7173.91433555,
+    "cpu": 10.390482703886045,
+    "memoryBytes": 3140976640
   },
   "agents": [
+    {
+      "agentId": "3278e8c11a59d574",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a28a78-c97b-7da2-b9a3-09bc10fa1134",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 1.1764802361817288,
+      "memoryBytes": 893419520,
+      "confidence": "high"
+    },
     {
       "agentId": "b318c2abe9a47098",
       "processName": "codex",
@@ -24,30 +35,8 @@
       "sessionId": "01a28946-bdbc-7b92-b683-68184abad865",
       "sessionTitle": "你对我的 dashboard 有什么看法呢? 我有一个 fundOS, 还有个 broker dashboard, 把这两个放在一起怎么样?",
       "workspaceLabel": "Docking2611",
-      "cpu": 1.178974455828887,
-      "memoryBytes": 854261760,
-      "confidence": "high"
-    },
-    {
-      "agentId": "0c8337ed34ca1c0b",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a28a72-9527-7122-a149-003b16ae5bed",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 1.178974455828887,
-      "memoryBytes": 854261760,
-      "confidence": "high"
-    },
-    {
-      "agentId": "f00d2231c8e877b2",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a2899d-f282-7382-85f1-577a3d74ad13",
-      "sessionTitle": "你查一下 fundOS 美股现在有什么问题么? 也可以跟幕僚长沟通一下. 一切都是 expected 么?",
-      "workspaceLabel": "Docking2611",
-      "cpu": 1.178974455828887,
-      "memoryBytes": 854261760,
+      "cpu": 1.1764802361817288,
+      "memoryBytes": 893419520,
       "confidence": "high"
     },
     {
@@ -57,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.003401360544217687,
+      "cpu": 0.0033959833713917676,
       "memoryBytes": 95993856,
       "confidence": "low"
     },
@@ -68,19 +57,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09239130434782608,
+      "cpu": 0.03366336633663366,
       "memoryBytes": 69156864,
       "confidence": "low"
     },
     {
-      "agentId": "53a3d7dd005ed9c5",
+      "agentId": "c914edae8ed27e15",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
       "cpu": 0,
-      "memoryBytes": 4177920,
+      "memoryBytes": 4161536,
       "confidence": "low"
     },
     {
@@ -90,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000023604947597016336,
+      "cpu": 0.000023427433524657373,
       "memoryBytes": 8110080,
       "confidence": "low"
     },
@@ -101,18 +90,29 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000023605504803720226,
+      "cpu": 0.000023427982382157248,
       "memoryBytes": 7962624,
+      "confidence": "low"
+    },
+    {
+      "agentId": "7c03dfc5ddd57e20",
+      "processName": "Codex (Aperitif)",
+      "status": "running",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 2.9163621028956985,
+      "memoryBytes": 108789760,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 4327516895,
-      "inputTokens": 47706657,
-      "outputTokens": 10360176,
-      "costUSD": 2503.8403207999977
+      "totalTokens": 4329580984,
+      "inputTokens": 47778045,
+      "outputTokens": 10374660,
+      "costUSD": 2505.782071599998
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T18:40:14.836Z"
+  "receivedAt": "2026-12-18T18:45:35.959Z"
 }
