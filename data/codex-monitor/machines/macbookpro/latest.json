@@ -1,33 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-18T01:07:29.295Z",
+  "syncedAt": "2026-12-18T01:13:26.076Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 35,
-    "todayTokens": 347276887,
-    "weekTokens": 3863756518,
-    "totalTokens": 13101126768,
-    "estimatedCostUsd": 6470.4687269,
-    "cpu": 7.653164943146269,
-    "memoryBytes": 4399169536
+    "activeAgents": 37,
+    "todayTokens": 354098180,
+    "weekTokens": 3870577811,
+    "totalTokens": 13107948061,
+    "estimatedCostUsd": 6474.899488499999,
+    "cpu": 7.657527942173732,
+    "memoryBytes": 4406673408
   },
   "agents": [
-    {
-      "agentId": "8d5a91d23ae4ef18",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
-      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.9119692906633271,
-      "memoryBytes": 1020952576,
-      "confidence": "high"
-    },
     {
       "agentId": "336540e6613a27b1",
       "processName": "codex",
@@ -35,8 +24,30 @@
       "sessionId": "01a283d1-51b9-75e1-aef9-70c144770712",
       "sessionTitle": "帮我检查一下这个[https://thisisyz.com/projects/broker-dashboard/?tab=overview](https://thisisyz.com/projects/broker-dashboard/?tab=overview) , 主要是 实盘和模拟盘, 你觉得有什么可以改进的? 这个是专门给我自己看的. 然后查一下数据是不是都 1. 正常 2. 实时 3. 稳定?",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.9119692906633271,
-      "memoryBytes": 1020952576,
+      "cpu": 0.9134692219137266,
+      "memoryBytes": 1023213568,
+      "confidence": "high"
+    },
+    {
+      "agentId": "8d5a91d23ae4ef18",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a274a9-d207-7ed2-abd2-d58239d56a6d",
+      "sessionTitle": "因为grokbot 当前没有额度了, 我过两天再让他做. 现在我们先一个个的盘点 notion 里面的文章. 你觉得从哪里开始比较好.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.9134692219137266,
+      "memoryBytes": 1023213568,
+      "confidence": "high"
+    },
+    {
+      "agentId": "bc63c0acdb00e7db",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a283b2-26c9-7261-927c-2ac50e173ba8",
+      "sessionTitle": "我授权你可以跟 grobot 里面的 预测王直接沟通; 这个 session 的目标就是系统化预测王. 可以让他自己不断迭代.  你需要先跟他沟通完, 也去看我的 notion, 了解完现在预测王的框架, 然后给出建议.",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.9134692219137266,
+      "memoryBytes": 1023213568,
       "confidence": "high"
     },
     {
@@ -46,8 +57,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.15592888258957419,
-      "memoryBytes": 202653696,
+      "cpu": 0.15619764628017127,
+      "memoryBytes": 199458816,
       "confidence": "low"
     },
     {
@@ -57,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "Zi",
-      "cpu": 0.014860539551897575,
-      "memoryBytes": 62193664,
+      "cpu": 0.0147190508171032,
+      "memoryBytes": 62177280,
       "confidence": "low"
     },
     {
@@ -68,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.7156410361114515,
+      "cpu": 0.7167215157301697,
       "memoryBytes": 121438208,
       "confidence": "low"
     },
@@ -79,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.09754039228497148,
-      "memoryBytes": 81346560,
+      "cpu": 0.09752298920624602,
+      "memoryBytes": 81362944,
       "confidence": "low"
     },
     {
@@ -90,19 +101,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0044645895436046116,
+      "cpu": 0.004469182952098485,
       "memoryBytes": 43958272,
-      "confidence": "low"
-    },
-    {
-      "agentId": "3721d2d838c8faea",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.004927583578351301,
-      "memoryBytes": 65077248,
       "confidence": "low"
     }
   ],
@@ -116,10 +116,10 @@
     },
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 3111262656,
-      "inputTokens": 34308269,
-      "outputTokens": 7503531,
-      "costUSD": 1802.3877344000007
+      "totalTokens": 3118083949,
+      "inputTokens": 34415069,
+      "outputTokens": 7526020,
+      "costUSD": 1806.8184960000006
     },
     {
       "model": "gpt-6.2-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-18T01:07:39.714Z"
+  "receivedAt": "2026-12-18T01:13:36.253Z"
 }
