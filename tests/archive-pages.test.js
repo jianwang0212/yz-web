@@ -17,6 +17,23 @@ function expectIncludes(source, value, message) {
   assert.ok(source.includes(value), message || `Expected source to include ${value}`);
 }
 
+test('Beautiful Memories opens the lyric film from both indexes and preserves the studio deep link', () => {
+  const song = readFileSync(new URL('../beautiful-memory.html', import.meta.url), 'utf8');
+  const folder = song.match(/data-film-base="([^"]+)"/)?.[1];
+  assert.match(folder, /^\/assets\/beautiful-memory\/song-[a-f0-9]+\/animation\/$/);
+  for (const page of [indexHtml, worksHtml]) {
+    expectIncludes(page, 'href="/works/beautiful-memory"');
+    expectIncludes(page, folder + 'poster.webp');
+  }
+  expectIncludes(worksHtml, 'href="/works/beautiful-memory?lang=en"');
+  expectIncludes(worksHtml, 'href="/works/beautiful-memory#journey"');
+  for (const id of ['lang-zh', 'lang-en', 'watch', 'film', 'lyrics', 'journey', 'story']) {
+    expectIncludes(song, 'id="' + id + '"');
+  }
+  expectIncludes(song, 'src="' + folder + 'film-zh.mp4"');
+  assert.doesNotMatch(song, /file:\/\/|\/Users\/|Assignment12_|Review\.html/);
+});
+
 test('snow white archive page and assets are tracked together', () => {
   expectIncludes(snowWhiteHtml, 'Snow White / 白雪公主');
   expectIncludes(snowWhiteHtml, 'assets/snow-white/snow-white-mastered.mp3');

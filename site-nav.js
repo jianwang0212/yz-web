@@ -14,6 +14,7 @@
         '/essays/why-berklee',
         '/essays/vocal-training-system',
         '/berklee',
+        '/works/beautiful-memory',
         '/interests',
         '/contact',
         '/projects',
@@ -28,6 +29,7 @@
         const withoutExtension = path.endsWith('.html') ? path.slice(0, -5) || '/' : path;
         const physicalAliases = {
             '/index': '/',
+            '/beautiful-memory': '/works/beautiful-memory',
             '/essays/index': '/essays',
             '/papers/apartment-sublet': '/projects/apartment-sublet',
             '/papers/interval-quiz': '/projects/interval-quiz',
