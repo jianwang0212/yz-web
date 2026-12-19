@@ -4,7 +4,8 @@ const data={"text":{"brand":["银子","Zi Yin"],"site":["主导航","Main naviga
 const $=id=>document.getElementById(id);
 const all=query=>Array.from(document.querySelectorAll(query));
 const html=document.documentElement;
-const {audioBase,filmBase}=html.dataset;
+const {audioBase}=html.dataset;
+let {filmBase}=html.dataset;
 const master=$('master'),film=$('film'),take=$('take'),players=[master,film,take];
 const languageName=()=>lang?'en':'zh';
 const tr=key=>data.text[key][lang];
@@ -268,6 +269,62 @@ function start(){
   $('bililink').hidden=false;$('filmLinks').hidden=false;
  }
 }
+// Public site only. The local edition can always read its 720p copy from disk.
+function addBandwidthChoice(){
+ const hd=filmBase,sd=hd+'lite/';
+ const request=new URL(location.href).searchParams.get('quality');
+ let manual=['hd','sd'].includes(request), timer=0;
+ const quality=document.createElement('button');
+ quality.id='quality';quality.type='button';
+ quality.style.cssText='position:absolute;top:clamp(7px,1.35vw,15px);left:clamp(7px,1.4vw,16px);z-index:3;padding:0 12px;min-height:34px;border-radius:20px;background:#0d2d40bb;color:white;font:600 13px/1.1 system-ui';
+ quality.dataset.t='definition';quality.dataset.label='changeDefinition';
+ $('mv').append(quality);
+ function paint(){
+  const lite=filmBase===sd;
+  data.text.definition=lite?['流畅','SD']:['高清','HD'];
+  data.text.changeDefinition=lite?['切换至高清','Switch to HD']:['切换至流畅','Switch to lower data use'];
+  quality.textContent=tr('definition');
+  quality.setAttribute('aria-label',tr('changeDefinition'));
+  quality.hidden=!watching;
+ }
+ function select(lite){
+  clearTimeout(timer);
+  const from=filmBase;
+  filmBase=lite?sd:hd;
+  if(from!==filmBase)setFilmLanguage();
+  paint();
+ }
+ function preferSmall(){
+  const link=navigator.connection;
+  if(link?.saveData||['slow-2g','2g','3g'].includes(link?.effectiveType))return true;
+  const entries=performance.getEntriesByName($('plate').currentSrc||$('plate').src);
+  const asset=entries[entries.length-1];
+  if(asset?.transferSize>120000&&asset.responseEnd>asset.responseStart){
+   const bytesPerSecond=1000*asset.encodedBodySize/(asset.responseEnd-asset.responseStart);
+   return bytesPerSecond<610000;
+  }
+  if($('plate').naturalWidth===0)return true;
+  return link?.downlink>0?link.downlink<5.2:small.matches;
+ }
+ $('watch').addEventListener('click',()=>{if(!manual)select(preferSmall())},true);
+ const sync=new MutationObserver(paint);
+ sync.observe($('cover'),{attributes:true,attributeFilter:['hidden']});
+ quality.onclick=()=>{manual=true;select(filmBase===hd)};
+ // Downgrade only on a real, sustained buffer stall; never override a deliberate choice.
+ film.addEventListener('waiting',()=>{
+  clearTimeout(timer);
+  if(manual||!watching||filmBase===sd)return;
+  timer=setTimeout(()=>{
+   if(!manual&&watching&&!film.paused&&!film.ended&&!film.seeking&&film.readyState<3){
+    select(true);manual=true;
+   }
+  },film.currentTime>.4?1800:5200);
+ });
+ for(const ev of ['playing','pause','ended','emptied'])film.addEventListener(ev,()=>clearTimeout(timer));
+ select(request==='sd');
+}
+
 start();
+addBandwidthChoice();
 
 })();
