@@ -34,6 +34,21 @@
         "knowsAbout": ["Quantitative trading", "Music production", "Jazz composition", "AI tools", "Entrepreneurship"]
     }
     </script>
+    <style>
+        html[lang="en"] .bm-entry-zh, html:not([lang="en"]) .bm-entry-en { display: none; }
+        .home-music-stack .home-beautiful-memory-card {
+            flex-direction: column; align-items: flex-start; gap: 14px;
+            background: linear-gradient(90deg, #f8f5eb 44%, #f8f5ebdc 52%, #f8f5eb00 77%),
+                        #f8f5eb url("/assets/beautiful-memory/song-0c2155943472/animation/poster.webp") right 44% / 56% auto no-repeat;
+        }
+        .home-beautiful-memory-card .home-snow-copy { max-width: 58%; text-wrap: balance; }
+        .home-music-stack .home-beautiful-memory-card .home-snow-kicker { color: #285c68; }
+        .home-beautiful-memory-card .home-snow-actions { width: auto; }
+        .home-music-stack .home-beautiful-memory-card .home-snow-primary { background: #215c70; box-shadow: none; }
+        @media (max-width: 760px) {
+            .home-music-stack .home-beautiful-memory-card { background-size: cover; background-position: 72% center; }
+        }
+    </style>
     <link rel="stylesheet" href="/site-nav.css?v=20260721-project-categories2">
     <script src="/site-nav.js?v=20260721-project-categories2" defer></script>
 </head>
@@ -144,6 +159,17 @@
     <section id="home-snow" class="home-snow-feature" aria-label="精选音乐作品" data-i18n-aria-label="homeMusic.section.aria">
         <div class="container">
             <div class="home-music-stack">
+                <article class="home-snow-card home-beautiful-memory-card">
+                    <div class="home-snow-copy">
+                        <p class="home-snow-kicker"><span class="bm-entry-zh">歌词动画</span><span class="bm-entry-en">Lyric film</span> · 3:48</p>
+                        <h2 id="home-beautiful-memory-title"><span class="bm-entry-zh">美好的回忆</span><span class="bm-entry-en">Beautiful Memories</span></h2>
+                        <p><span class="bm-entry-zh">六年级写的歌，二十年后录完。</span><span class="bm-entry-en">I wrote it in sixth grade and recorded it twenty years later.</span></p>
+                    </div>
+                    <div class="home-snow-actions">
+                        <a href="/works/beautiful-memory" class="home-snow-primary"><span class="bm-entry-zh">看动画</span><span class="bm-entry-en">Watch the film</span></a>
+                    </div>
+                </article>
+
                 <article class="home-snow-card home-one-person-card">
                     <div class="home-snow-copy">
                         <p class="home-snow-kicker" data-i18n="homeMusic.graduation.kicker">Graduation work / 毕业作品</p>
@@ -228,6 +254,7 @@
                     </summary>
                     <div class="entry-links" aria-label="作品精选入口" data-i18n-aria-label="entry.works.aria">
                         <a href="/works"><span data-i18n="entry.works.index">全部作品</span><small data-i18n="entry.works.indexNote">作品索引</small></a>
+                        <a href="/works/beautiful-memory"><span class="bm-entry-zh">美好的回忆</span><span class="bm-entry-en">Beautiful Memories</span><small class="bm-entry-zh">歌词动画</small><small class="bm-entry-en">Lyric film</small></a>
                         <a href="/works/one-person"><span data-i18n="entry.works.onePerson">I can't / 一个人做不好</span><small>Graduation work</small></a>
                         <a href="/works/snow-white"><span>Snow White / 白雪公主</span><small>Music archive</small></a>
                         <a href="/works/mirror"><span>Mirror / 镜子</span><small>Jazz ballad</small></a>
