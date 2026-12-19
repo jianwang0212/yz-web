@@ -1,22 +1,55 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-19T05:13:57.251Z",
+  "syncedAt": "2026-12-19T05:19:18.791Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 19,
-    "todayTokens": 215360280,
-    "weekTokens": 4542123445,
-    "totalTokens": 14430152413,
-    "estimatedCostUsd": 7240.182506749999,
-    "cpu": 2.959987387423324,
-    "memoryBytes": 2839773184
+    "activeAgents": 20,
+    "todayTokens": 218813372,
+    "weekTokens": 4545576537,
+    "totalTokens": 14433605505,
+    "estimatedCostUsd": 7241.809297549999,
+    "cpu": 3.029245212025164,
+    "memoryBytes": 2778595328
   },
   "agents": [
+    {
+      "agentId": "5df7406c7ae4a661",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a28a4f-6334-73d0-92b6-65cd39e0df1e",
+      "sessionTitle": "HTX 的影响有什么? 跟这次 kucoin 类似么? 为什么其他交易所因为欧盟制裁就会判定为高风险?",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.5144607009186798,
+      "memoryBytes": 938360832,
+      "confidence": "high"
+    },
+    {
+      "agentId": "154f6afc09d81893",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.09803921568627451,
+      "memoryBytes": 67321856,
+      "confidence": "low"
+    },
+    {
+      "agentId": "182bcad7f60a6d23",
+      "processName": "ssh",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0,
+      "memoryBytes": 4128768,
+      "confidence": "low"
+    },
     {
       "agentId": "69ac16ff16c19c1f",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0023153890680559,
+      "cpu": 0.0022553362867498996,
       "memoryBytes": 83820544,
       "confidence": "low"
     },
@@ -35,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00003826432999158185,
+      "cpu": 0.00003779860901118838,
       "memoryBytes": 8142848,
       "confidence": "low"
     },
@@ -46,7 +79,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00003826432999158185,
+      "cpu": 0.00003779860901118838,
       "memoryBytes": 7995392,
       "confidence": "low"
     },
@@ -57,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.6248565087625316,
-      "memoryBytes": 134430720,
+      "cpu": 0.622807680677351,
+      "memoryBytes": 130744320,
       "confidence": "low"
     },
     {
@@ -68,51 +101,18 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.07844187648274278,
-      "memoryBytes": 79003648,
-      "confidence": "low"
-    },
-    {
-      "agentId": "3eb1f7805967bc7c",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.003596984655416523,
-      "memoryBytes": 44974080,
-      "confidence": "low"
-    },
-    {
-      "agentId": "eec4e34512b08029",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.22935323383084577,
-      "memoryBytes": 172802048,
-      "confidence": "low"
-    },
-    {
-      "agentId": "587dbb0e614a7c70",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 1.2450822809031763,
-      "memoryBytes": 767868928,
+      "cpu": 0.0784699123072271,
+      "memoryBytes": 78987264,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 4439217005,
-      "inputTokens": 49488475,
-      "outputTokens": 10608504,
-      "costUSD": 2571.8959703999985
+      "totalTokens": 4442670097,
+      "inputTokens": 49500422,
+      "outputTokens": 10612412,
+      "costUSD": 2573.5227611999985
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-19T05:14:00.324Z"
+  "receivedAt": "2026-12-19T05:19:21.809Z"
 }
