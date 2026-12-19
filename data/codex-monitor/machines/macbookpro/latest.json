@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-19T17:45:43.290Z",
+  "syncedAt": "2026-12-19T17:51:05.268Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 29,
-    "todayTokens": 171709443,
-    "weekTokens": 4817420149,
-    "totalTokens": 14705783329,
-    "estimatedCostUsd": 7404.18524835,
-    "cpu": 5.159082164832583,
-    "memoryBytes": 3676274688
+    "activeAgents": 27,
+    "todayTokens": 178817281,
+    "weekTokens": 4824527987,
+    "totalTokens": 14712891167,
+    "estimatedCostUsd": 7407.631520749999,
+    "cpu": 4.896259794653706,
+    "memoryBytes": 3591700480
   },
   "agents": [
     {
@@ -24,19 +24,8 @@
       "sessionId": "01a28946-bdbc-7b92-b683-68184abad865",
       "sessionTitle": "你对我的 dashboard 有什么看法呢? 我有一个 fundOS, 还有个 broker dashboard, 把这两个放在一起怎么样?",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.6322850827872348,
-      "memoryBytes": 806977536,
-      "confidence": "high"
-    },
-    {
-      "agentId": "999530fd3b78937e",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a28406-3e4e-7541-b68c-1dfad5669700",
-      "sessionTitle": "# Files mentioned by the user:\n\n## Assignment11_FinalMix_ZYin.mp3: /Users/Zi/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/q953514896_e93a/temp/drag/Assignment11_FinalMix_ZYin.mp3\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:\n&#x20;美好的回忆这首歌我要完成了; 这个是 berklee 这门课的作业. 我需要你先了解我现在的状况. 你可以登上我的 chrome 去读 [https://bocce.online.berklee.edu/#/24261/12/introduction-12](https://bocce.online.berklee.edu/#/24261/12/introduction-12) , 然后用我的邮箱去看我每次的老师 feedback, 然后这是上一次做的网站[https://thisisyz.com/works/beautiful-memory](https://thisisyz.com/works/beautiful-memory), 这是所有音频 '/Users/Zi/Music/berkleeOnline2026/Writer EngineerProducer in HomeStudio' . 最新的音频我也发给你. 我们的目标是 1. 优化这首歌 2. 完成第 12 课的 2 个作业  3, finish 我们的网站",
-      "workspaceLabel": "Writer EngineerProducer in HomeStudio",
-      "cpu": 0.6322850827872348,
-      "memoryBytes": 806977536,
+      "cpu": 0.63578923182967,
+      "memoryBytes": 798392320,
       "confidence": "high"
     },
     {
@@ -46,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000014037648974549743,
+      "cpu": 0.000013973896760850729,
       "memoryBytes": 8077312,
       "confidence": "low"
     },
@@ -57,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000014037648974549743,
+      "cpu": 0.000013973896760850729,
       "memoryBytes": 7929856,
       "confidence": "low"
     },
@@ -68,30 +57,19 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.031446540880503145,
-      "memoryBytes": 67452928,
+      "cpu": 0.012396694214876033,
+      "memoryBytes": 67354624,
       "confidence": "low"
     },
     {
-      "agentId": "d9771a5b003a8e05",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": ".codex",
-      "cpu": 0.3157894736842105,
-      "memoryBytes": 94715904,
-      "confidence": "low"
-    },
-    {
-      "agentId": "55af4c6be5ed6c93",
+      "agentId": "0f9ee5ab07619b4b",
       "processName": "ssh",
       "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
       "cpu": 0,
-      "memoryBytes": 4128768,
+      "memoryBytes": 4079616,
       "confidence": "low"
     },
     {
@@ -101,18 +79,40 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00003876720294630742,
+      "cpu": 0.000038284839203675343,
       "memoryBytes": 8077312,
+      "confidence": "low"
+    },
+    {
+      "agentId": "dde6c64899105928",
+      "processName": "browser_crashpad_handler",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.000038284839203675343,
+      "memoryBytes": 7929856,
+      "confidence": "low"
+    },
+    {
+      "agentId": "b7f41dab24be3444",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 1.1958727363222175,
+      "memoryBytes": 160907264,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 4714847921,
-      "inputTokens": 53044517,
-      "outputTokens": 11283364,
-      "costUSD": 2735.8987119999993
+      "totalTokens": 4721955759,
+      "inputTokens": 53071032,
+      "outputTokens": 11293506,
+      "costUSD": 2739.3449843999992
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-19T17:45:46.457Z"
+  "receivedAt": "2026-12-19T17:51:08.733Z"
 }
