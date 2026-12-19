@@ -36,6 +36,7 @@ const projectScripts = [
 ];
 
 const workPages = [
+  ['beautiful-memory', 'beautiful-memory.html'],
   ['one-person', 'one-person.html'],
   ['snow-white', 'snow-white.html'],
   ['mirror', 'mirror.html'],
