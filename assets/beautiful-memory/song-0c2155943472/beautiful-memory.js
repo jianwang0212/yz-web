@@ -303,7 +303,8 @@ function addBandwidthChoice(){
    const bytesPerSecond=1000*asset.encodedBodySize/(asset.responseEnd-asset.responseStart);
    return bytesPerSecond<610000;
   }
-  if($('plate').naturalWidth===0)return true;
+  // A first WebP row provides the dimensions before it provides a speed estimate.
+  if(!$('plate').complete||$('plate').naturalWidth===0)return true;
   return link?.downlink>0?link.downlink<5.2:small.matches;
  }
  $('watch').addEventListener('click',()=>{if(!manual)select(preferSmall())},true);
