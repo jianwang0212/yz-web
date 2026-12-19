@@ -1,22 +1,44 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-19T04:52:28.715Z",
+  "syncedAt": "2026-12-19T04:57:51.425Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 19,
-    "todayTokens": 207932686,
-    "weekTokens": 4534695851,
-    "totalTokens": 14422724819,
-    "estimatedCostUsd": 7236.540979949999,
-    "cpu": 2.8142982751696235,
-    "memoryBytes": 2827616256
+    "activeAgents": 21,
+    "todayTokens": 210084067,
+    "weekTokens": 4536847232,
+    "totalTokens": 14424876200,
+    "estimatedCostUsd": 7237.58725915,
+    "cpu": 3.0343344774502143,
+    "memoryBytes": 2998321152
   },
   "agents": [
+    {
+      "agentId": "417de55959546cfd",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a28ca9-6ef8-7e51-9b31-b7c838505a47",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 0.4960654955885859,
+      "memoryBytes": 986595328,
+      "confidence": "high"
+    },
+    {
+      "agentId": "5df7406c7ae4a661",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "01a28a4f-6334-73d0-92b6-65cd39e0df1e",
+      "sessionTitle": "HTX 的影响有什么? 跟这次 kucoin 类似么? 为什么其他交易所因为欧盟制裁就会判定为高风险?",
+      "workspaceLabel": "Docking2611",
+      "cpu": 0.4960654955885859,
+      "memoryBytes": 986595328,
+      "confidence": "high"
+    },
     {
       "agentId": "69ac16ff16c19c1f",
       "processName": "Codex (Aperitif Renderer)",
@@ -24,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002128644146228598,
+      "cpu": 0.0022469890346935107,
       "memoryBytes": 83820544,
       "confidence": "low"
     },
@@ -35,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00004024792723174757,
+      "cpu": 0.000039734573052012556,
       "memoryBytes": 8437760,
       "confidence": "low"
     },
@@ -46,7 +68,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00004024792723174757,
+      "cpu": 0.000039734573052012556,
       "memoryBytes": 7995392,
       "confidence": "low"
     },
@@ -57,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.6266199790710778,
-      "memoryBytes": 134561792,
+      "cpu": 0.6292764334247228,
+      "memoryBytes": 135168000,
       "confidence": "low"
     },
     {
@@ -68,8 +90,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.07824197053851727,
-      "memoryBytes": 80134144,
+      "cpu": 0.07839631263162078,
+      "memoryBytes": 80642048,
       "confidence": "low"
     },
     {
@@ -79,40 +101,18 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0036224592473334673,
-      "memoryBytes": 44941312,
-      "confidence": "low"
-    },
-    {
-      "agentId": "eec4e34512b08029",
-      "processName": "Codex (Aperitif)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.22224458578214315,
-      "memoryBytes": 187809792,
-      "confidence": "low"
-    },
-    {
-      "agentId": "587dbb0e614a7c70",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 1.1575154979470252,
-      "memoryBytes": 801423360,
+      "cpu": 0.003615989827545101,
+      "memoryBytes": 44777472,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 4431789411,
-      "inputTokens": 49451962,
-      "outputTokens": 10598580,
-      "costUSD": 2568.2544435999985
+      "totalTokens": 4433940792,
+      "inputTokens": 49460195,
+      "outputTokens": 10601690,
+      "costUSD": 2569.3007227999983
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-19T04:52:31.765Z"
+  "receivedAt": "2026-12-19T04:57:54.389Z"
 }
