@@ -1,64 +1,31 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-20T12:43:21.323Z",
+  "syncedAt": "2026-12-20T12:48:43.760Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 33,
-    "todayTokens": 428404431,
-    "weekTokens": 5074115137,
-    "totalTokens": 14962478317,
-    "estimatedCostUsd": 7557.152365149999,
-    "cpu": 16.12123045284175,
-    "memoryBytes": 4421722112
+    "activeAgents": 28,
+    "todayTokens": 428632095,
+    "weekTokens": 5074342801,
+    "totalTokens": 14962705981,
+    "estimatedCostUsd": 7557.421979549999,
+    "cpu": 13.341161130234852,
+    "memoryBytes": 4432216064
   },
   "agents": [
     {
-      "agentId": "fce17067af7865e7",
+      "agentId": "1ae4846e17e912f5",
       "processName": "codex",
       "status": "running",
-      "sessionId": "01a28946-bdbc-7b92-b683-68184abad865",
-      "sessionTitle": "你对我的 dashboard 有什么看法呢? 我有一个 fundOS, 还有个 broker dashboard, 把这两个放在一起怎么样?",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.3512887036406941,
-      "memoryBytes": 573210624,
-      "confidence": "high"
-    },
-    {
-      "agentId": "73c059952c1c9bdc",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a29377-b0be-7721-a8b7-75bf42b2bc42",
+      "sessionId": "01a2937e-8ca6-7b00-87d1-f5cf0a81e17d",
       "sessionTitle": null,
       "workspaceLabel": null,
-      "cpu": 0.3512887036406941,
-      "memoryBytes": 573210624,
-      "confidence": "high"
-    },
-    {
-      "agentId": "bf5bf82c2eca7c47",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a29377-35b4-7523-acbb-6673c5b04c2c",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.3512887036406941,
-      "memoryBytes": 573210624,
-      "confidence": "high"
-    },
-    {
-      "agentId": "75f1f4f867f857a3",
-      "processName": "codex",
-      "status": "idle",
-      "sessionId": "01a29378-1e07-7792-b9c5-d7cc8b13895e",
-      "sessionTitle": null,
-      "workspaceLabel": null,
-      "cpu": 0.3512887036406941,
-      "memoryBytes": 573210624,
+      "cpu": 0.35206417157631503,
+      "memoryBytes": 633602048,
       "confidence": "high"
     },
     {
@@ -68,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000007168664334461204,
+      "cpu": 0.000007152052639107424,
       "memoryBytes": 7340032,
       "confidence": "low"
     },
@@ -79,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000007168664334461204,
+      "cpu": 0.000007152052639107424,
       "memoryBytes": 7340032,
       "confidence": "low"
     },
@@ -90,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00001063219001850001,
+      "cpu": 0.000010595689673440845,
       "memoryBytes": 8126464,
       "confidence": "low"
     },
@@ -101,18 +68,51 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00001063219001850001,
+      "cpu": 0.000010595689673440845,
       "memoryBytes": 7929856,
+      "confidence": "low"
+    },
+    {
+      "agentId": "b7f41dab24be3444",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 1.6102864045265266,
+      "memoryBytes": 212434944,
+      "confidence": "low"
+    },
+    {
+      "agentId": "74f1636f0853584e",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.1044216281509266,
+      "memoryBytes": 83869696,
+      "confidence": "low"
+    },
+    {
+      "agentId": "97f5e0cecd2d4629",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.003666147472371447,
+      "memoryBytes": 42598400,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 4971542909,
-      "inputTokens": 56684733,
-      "outputTokens": 11854664,
-      "costUSD": 2888.8658287999992
+      "totalTokens": 4971770573,
+      "inputTokens": 56687108,
+      "outputTokens": 11858717,
+      "costUSD": 2889.135443199999
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-20T12:43:24.084Z"
+  "receivedAt": "2026-12-20T12:48:47.067Z"
 }
