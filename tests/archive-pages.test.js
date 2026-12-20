@@ -17,21 +17,35 @@ function expectIncludes(source, value, message) {
   assert.ok(source.includes(value), message || `Expected source to include ${value}`);
 }
 
-test('Beautiful Memories opens the lyric film from both indexes and preserves the studio deep link', () => {
+test('Beautiful Memories uses the music archive layout and the published Bilibili MV only', () => {
   const song = readFileSync(new URL('../beautiful-memory.html', import.meta.url), 'utf8');
-  const folder = song.match(/data-film-base="([^"]+)"/)?.[1];
-  assert.match(folder, /^\/assets\/beautiful-memory\/song-[a-f0-9]+\/animation\/$/);
+  const folder = song.match(/data-audio-base="([^"]+)"/)?.[1];
+  assert.match(folder, /^\/assets\/beautiful-memory\/song-[a-f0-9]+\/$/);
   for (const page of [indexHtml, worksHtml]) {
     expectIncludes(page, 'href="/works/beautiful-memory"');
-    expectIncludes(page, folder + 'poster.webp');
+    expectIncludes(page, folder + 'animation/poster.webp');
+    expectIncludes(page, 'Beautiful Memories / 美好的回忆');
   }
-  expectIncludes(worksHtml, 'href="/works/beautiful-memory?lang=en"');
-  expectIncludes(worksHtml, 'href="/works/beautiful-memory#journey"');
-  for (const id of ['lang-zh', 'lang-en', 'watch', 'film', 'lyrics', 'journey', 'story']) {
+  expectIncludes(indexHtml, 'href="/works/beautiful-memory" class="home-snow-primary" data-i18n="homeMusic.open">打开作品页 / Open</a>');
+  expectIncludes(worksHtml, 'href="/works/beautiful-memory">打开作品页 / Open archive</a>');
+  for (const id of ['listen', 'journey']) expectIncludes(worksHtml, 'href="/works/beautiful-memory#' + id + '"');
+  for (const id of ['lang-zh', 'lang-en', 'mv', 'listen', 'lyrics', 'journey', 'story', 'credits']) {
     expectIncludes(song, 'id="' + id + '"');
   }
-  expectIncludes(song, 'src="' + folder + 'film-zh.mp4"');
-  assert.doesNotMatch(song, /file:\/\/|\/Users\/|Assignment12_|Review\.html/);
+  for (const cls of ['site-global-nav', 'snow-hero-shell', 'snow-hero-cta', 'snow-meta-grid', 'snow-audio-panel', 'snow-mv-frame', 'snow-mv-actions']) {
+    expectIncludes(song, cls);
+  }
+  assert.match(song, /<h1[^>]*>Beautiful Memories \/ <span>美好的回忆<\/span><\/h1>/);
+  const embeds = [...song.matchAll(/<iframe[^>]+src="([^"]+)"/g)];
+  assert.equal(embeds.length, 1);
+  const mv = new URL(embeds[0][1].replaceAll('&amp;', '&'));
+  assert.equal(mv.origin, 'https://player.bilibili.com');
+  assert.equal(mv.searchParams.get('bvid'), 'BV1wBUHzqEVU');
+  assert.equal(mv.searchParams.get('autoplay'), '0');
+  expectIncludes(song, 'href="https://www.bilibili.com/video/BV1wBUHzqEVU/"');
+  expectIncludes(song, '女生和声：张园');
+  const player = readFileSync(new URL('..' + folder + 'beautiful-memory.js', import.meta.url), 'utf8');
+  assert.doesNotMatch(song + player, /<video\b|\.mp4\b|bili-toggle|filmBase|data-film-base|file:\/\/|\/Users\/|Assignment12_|Review\.html/);
 });
 
 test('snow white archive page and assets are tracked together', () => {

@@ -61,7 +61,8 @@ test('all content pages with a navbar share one five-link IA and no legacy dropd
     ['about', '/resume', 'nav.about'],
   ];
   const pages = walk(root).filter((file) => navBlock(readFileSync(file, 'utf8')));
-  assert.equal(pages.length, 45);
+  assert.equal(pages.length, 46);
+  assert.ok(pages.some(file => relative(root, file) === 'beautiful-memory.html'));
 
   for (const file of pages) {
     const page = relative(root, file);

@@ -38,10 +38,10 @@
         html[lang="en"] .bm-entry-zh, html:not([lang="en"]) .bm-entry-en { display: none; }
         .home-music-stack .home-beautiful-memory-card {
             --memory-art: url("/assets/beautiful-memory/song-0c2155943472/animation/poster.webp");
-            background: linear-gradient(90deg, #f8f5eb 35%, transparent 61%, transparent calc(100% - 11.5rem), #f8f5eb calc(100% - 8.5rem)),
-                        #f8f5eb var(--memory-art) right 8.5rem top 44% / 56% auto no-repeat;
+            background: linear-gradient(95deg, #f8f5eb 34%, #f8f5ebe8 56%, #f8f5eb26 calc(100% - 14rem), #f8f5eb calc(100% - 8.5rem)),
+                        #f8f5eb var(--memory-art) right 8.5rem top 43% / 56% auto no-repeat;
         }
-        .home-beautiful-memory-card .home-snow-copy { max-width: 58%; text-wrap: balance; }
+        .home-beautiful-memory-card h2 { word-break: keep-all; text-wrap: balance; }
         .home-music-stack .home-beautiful-memory-card .home-snow-kicker { color: #285c68; }
         .home-music-stack .home-beautiful-memory-card .home-snow-primary { background: #215c70; box-shadow: none; }
         @media (min-width: 761px) {
@@ -49,7 +49,7 @@
         }
         @media (max-width: 760px) {
             .home-music-stack .home-beautiful-memory-card {
-                background: linear-gradient(90deg, #f8f5eb 44%, #f8f5ebdc 52%, #f8f5eb00 77%),
+                background: linear-gradient(100deg, #f8f5eb 20%, #f8f5ebde 54%, #f8f5eb88),
                             #f8f5eb var(--memory-art) 72% center / cover no-repeat;
             }
         }
@@ -166,12 +166,12 @@
             <div class="home-music-stack">
                 <article class="home-snow-card home-beautiful-memory-card">
                     <div class="home-snow-copy">
-                        <p class="home-snow-kicker"><span class="bm-entry-zh">歌词动画</span><span class="bm-entry-en">Lyric film</span> · 3:48</p>
-                        <h2 id="home-beautiful-memory-title"><span class="bm-entry-zh">美好的回忆</span><span class="bm-entry-en">Beautiful Memories</span></h2>
-                        <p><span class="bm-entry-zh">六年级写的歌，二十年后录完。</span><span class="bm-entry-en">I wrote it in sixth grade and recorded it twenty years later.</span></p>
+                        <p class="home-snow-kicker" data-i18n="homeMusic.new.kicker">New music / 新作品</p>
+                        <h2 id="home-beautiful-memory-title">Beautiful Memories / 美好的回忆</h2>
+                        <p><span class="bm-entry-zh">在长沙读六年级时写的歌。二十年后，我把它录完，也把两张童年照画进了 MV。</span><span class="bm-entry-en">I wrote this song in sixth grade in Changsha and recorded it twenty years later. Two childhood photos came to life in the animated MV.</span></p>
                     </div>
-                    <div class="home-snow-actions">
-                        <a href="/works/beautiful-memory" class="home-snow-primary"><span class="bm-entry-zh">看动画</span><span class="bm-entry-en">Watch the film</span></a>
+                    <div class="home-snow-actions" role="group" aria-labelledby="home-beautiful-memory-title">
+                        <a href="/works/beautiful-memory" class="home-snow-primary" data-i18n="homeMusic.open">打开作品页 / Open</a>
                     </div>
                 </article>
 
@@ -259,7 +259,7 @@
                     </summary>
                     <div class="entry-links" aria-label="作品精选入口" data-i18n-aria-label="entry.works.aria">
                         <a href="/works"><span data-i18n="entry.works.index">全部作品</span><small data-i18n="entry.works.indexNote">作品索引</small></a>
-                        <a href="/works/beautiful-memory"><span class="bm-entry-zh">美好的回忆</span><span class="bm-entry-en">Beautiful Memories</span><small class="bm-entry-zh">歌词动画</small><small class="bm-entry-en">Lyric film</small></a>
+                        <a href="/works/beautiful-memory"><span>Beautiful Memories / 美好的回忆</span><small>Animated MV</small></a>
                         <a href="/works/one-person"><span data-i18n="entry.works.onePerson">I can't / 一个人做不好</span><small>Graduation work</small></a>
                         <a href="/works/snow-white"><span>Snow White / 白雪公主</span><small>Music archive</small></a>
                         <a href="/works/mirror"><span>Mirror / 镜子</span><small>Jazz ballad</small></a>
