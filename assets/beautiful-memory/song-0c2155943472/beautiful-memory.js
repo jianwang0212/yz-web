@@ -9,7 +9,7 @@ data.text.backing=['女生和声：张园','Female backing vocals: Zhang Yuan'];
 Object.assign(data.text,{
  listen:['播放母带','Play master'],returnMV:['回到 B 站 MV','Back to the Bilibili MV'],
  mvTitle:['长到忘了会，长大。','So long that we forgot we’d grow up.'],
- mvNote:['一张照片里，我靠在沙发上打拍子。另一张里，我们背靠背，摆好功夫架势。动画里，我们没忍住，先笑了。','In one photo I’m keeping time on the sofa. In the other, we’re standing back to back in a kung fu pose. In the animation we break into laughter.'],
+ mvNote:['妈妈发来的老照片里，我坐在钢琴前，回头看着镜头。动画里，我还靠在沙发上打拍子，手一落下，就弹起了琴。','In an old photo Mum sent me, I’m at the piano, looking back at the camera. In the film, I’m keeping time on the sofa. My hand comes down and lands on the keys.'],
  edition:['03:48 · 歌词动画 · 2026-12-20','03:48 · Animated MV · Chinese lyrics · 2026-12-20'],
  creditsTitle:['一起完成这首歌的人','The people behind the song']
 });
