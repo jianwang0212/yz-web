@@ -37,16 +37,21 @@
     <style>
         html[lang="en"] .bm-entry-zh, html:not([lang="en"]) .bm-entry-en { display: none; }
         .home-music-stack .home-beautiful-memory-card {
-            flex-direction: column; align-items: flex-start; gap: 14px;
-            background: linear-gradient(90deg, #f8f5eb 44%, #f8f5ebdc 52%, #f8f5eb00 77%),
-                        #f8f5eb url("/assets/beautiful-memory/song-0c2155943472/animation/poster.webp") right 44% / 56% auto no-repeat;
+            --memory-art: url("/assets/beautiful-memory/song-0c2155943472/animation/poster.webp");
+            background: linear-gradient(90deg, #f8f5eb 35%, transparent 61%, transparent calc(100% - 11.5rem), #f8f5eb calc(100% - 8.5rem)),
+                        #f8f5eb var(--memory-art) right 8.5rem top 44% / 56% auto no-repeat;
         }
         .home-beautiful-memory-card .home-snow-copy { max-width: 58%; text-wrap: balance; }
         .home-music-stack .home-beautiful-memory-card .home-snow-kicker { color: #285c68; }
-        .home-beautiful-memory-card .home-snow-actions { width: auto; }
         .home-music-stack .home-beautiful-memory-card .home-snow-primary { background: #215c70; box-shadow: none; }
+        @media (min-width: 761px) {
+            .home-music-stack .home-snow-primary { min-width: 9.3rem; }
+        }
         @media (max-width: 760px) {
-            .home-music-stack .home-beautiful-memory-card { background-size: cover; background-position: 72% center; }
+            .home-music-stack .home-beautiful-memory-card {
+                background: linear-gradient(90deg, #f8f5eb 44%, #f8f5ebdc 52%, #f8f5eb00 77%),
+                            #f8f5eb var(--memory-art) 72% center / cover no-repeat;
+            }
         }
     </style>
     <link rel="stylesheet" href="/site-nav.css?v=20260721-project-categories2">
