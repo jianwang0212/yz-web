@@ -36,23 +36,28 @@
     </script>
     <style>
         html[lang="en"] .bm-entry-zh, html:not([lang="en"]) .bm-entry-en { display: none; }
-        .home-music-stack .home-beautiful-memory-card {
-            --memory-art: url("/assets/beautiful-memory/song-0c2155943472/animation/poster.webp");
-            background: linear-gradient(95deg, #f8f5eb 34%, #f8f5ebe8 56%, #f8f5eb26 calc(100% - 14rem), #f8f5eb calc(100% - 8.5rem)),
-                        #f8f5eb var(--memory-art) right 8.5rem top 43% / 56% auto no-repeat;
+        #home-snow { padding: clamp(28px,4vw,56px) 0; background:linear-gradient(#090e18,#24252a 42%,#f5f1e9); }
+        #home-snow .record-shelf { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,1.6vw,22px); }
+        .record-shelf .sleeve {
+            display:flex; flex-direction:column; justify-content:flex-end; position:relative; isolation:isolate;
+            overflow:hidden; aspect-ratio:1.86; min-height:186px; background:#212121; border-radius:8px;
+            text-decoration:none; color:#fffdf8; padding:5.2%; container-type:inline-size;
         }
-        .home-beautiful-memory-card h2 { word-break: keep-all; text-wrap: balance; }
-        .home-music-stack .home-beautiful-memory-card .home-snow-kicker { color: #285c68; }
-        .home-music-stack .home-beautiful-memory-card .home-snow-primary { background: #215c70; box-shadow: none; }
-        @media (min-width: 761px) {
-            .home-music-stack .home-snow-primary { min-width: 9.3rem; }
+        .record-shelf .sleeve img, .record-shelf .sleeve::before { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2; transition:transform .65s ease; }
+        .record-shelf .sleeve::before { content:""; z-index:-1; background:linear-gradient(0deg,#0a0b0fe0,#0c0d1485 24%,transparent 65%),linear-gradient(45deg,#0c101737,transparent 55%); }
+        .record-shelf .sleeve h2 { margin:0 0 7px; color:inherit; font:normal clamp(23px,8.6cqw,54px)/1.06 Georgia,"Times New Roman",serif; letter-spacing:-.04em; }
+        .record-shelf .sleeve div { font-weight:500; font-size:clamp(14px,3.9cqw,19px); line-height:1.5; letter-spacing:.05em; }
+        .record-shelf .sleeve small { border-left:1px solid #ffffff90; margin-left:11px; padding-left:11px; font-size:clamp(12px,3.1cqw,15px); letter-spacing:0; font-weight:400; }
+        .record-shelf .sleeve svg { position:absolute; right:5%; bottom:10%; width:clamp(21px,6cqw,30px); transition:transform .25s; }
+        .record-shelf .sleeve:focus-visible { outline:3px solid #479df9; outline-offset:4px; }
+        html[lang="en"] .record-shelf [lang="zh-CN"],html:not([lang="en"]) .record-shelf [lang="en"] { display:none }
+        @media (hover:hover) {
+            .record-shelf .sleeve:hover img { transform:scale(1.045); }
+            .record-shelf .sleeve:hover svg { transform:translate(2px,-2px); }
         }
-        @media (max-width: 760px) {
-            .home-music-stack .home-beautiful-memory-card {
-                background: linear-gradient(100deg, #f8f5eb 20%, #f8f5ebde 54%, #f8f5eb88),
-                            #f8f5eb var(--memory-art) 72% center / cover no-repeat;
-            }
-        }
+        @media (prefers-reduced-motion:reduce) { .record-shelf .sleeve :is(img,svg) { transition:none; } }
+        @media (max-width:700px) { #home-snow .record-shelf { grid-template-columns:minmax(0,1fr); } }
+
     </style>
     <link rel="stylesheet" href="/site-nav.css?v=20260721-project-categories2">
     <script src="/site-nav.js?v=20260721-project-categories2" defer></script>
@@ -163,50 +168,23 @@
     <!-- Featured Music Demo -->
     <section id="home-snow" class="home-snow-feature" aria-label="精选音乐作品" data-i18n-aria-label="homeMusic.section.aria">
         <div class="container">
-            <div class="home-music-stack">
-                <article class="home-snow-card home-beautiful-memory-card">
-                    <div class="home-snow-copy">
-                        <p class="home-snow-kicker" data-i18n="homeMusic.new.kicker">New music / 新作品</p>
-                        <h2 id="home-beautiful-memory-title">Beautiful Memories / 美好的回忆</h2>
-                        <p><span class="bm-entry-zh">在长沙读六年级时写的歌。二十年后，我把它录完，也把童年照画进了 MV。</span><span class="bm-entry-en">I wrote this song in sixth grade in Changsha and recorded it twenty years later. My childhood photos came to life in the animated MV.</span></p>
-                    </div>
-                    <div class="home-snow-actions" role="group" aria-labelledby="home-beautiful-memory-title">
-                        <a href="/works/beautiful-memory" class="home-snow-primary" data-i18n="homeMusic.open">打开作品页 / Open</a>
-                    </div>
-                </article>
-
-                <article class="home-snow-card home-one-person-card">
-                    <div class="home-snow-copy">
-                        <p class="home-snow-kicker" data-i18n="homeMusic.graduation.kicker">Graduation work / 毕业作品</p>
-                        <h2 id="home-one-person-title" data-i18n="homeMusic.onePerson.title">I can't / 一个人做不好</h2>
-                        <p data-i18n="homeMusic.onePerson.desc">写给 Berklee 同学和老师的毕业作品。一封有 6/8 groove、铜管与真实录音现场的欢快告别信。</p>
-                    </div>
-                    <div class="home-snow-actions" role="group" aria-label="I can't / 一个人做不好作品链接" data-i18n-aria-label="homeMusic.onePerson.aria">
-                        <a href="/works/one-person" class="home-snow-primary" data-i18n="homeMusic.open">打开作品页 / Open</a>
-                    </div>
-                </article>
-
-                <article class="home-snow-card">
-                    <div class="home-snow-copy">
-                        <p class="home-snow-kicker" data-i18n="homeMusic.new.kicker">New music / 新作品</p>
-                        <h2 id="home-snow-title">Snow White / 白雪公主</h2>
-                        <p data-i18n="homeMusic.snowWhite.desc">银子演唱、作曲并制作的中文电影感流行 Demo：试听、歌词、曲谱、制作名单和写歌故事。</p>
-                    </div>
-                    <div class="home-snow-actions" role="group" aria-label="Snow White / 白雪公主作品链接" data-i18n-aria-label="homeMusic.snowWhite.aria">
-                        <a href="/works/snow-white" class="home-snow-primary" data-i18n="homeMusic.open">打开作品页 / Open</a>
-                    </div>
-                </article>
-
-                <article class="home-snow-card home-mirror-card">
-                    <div class="home-snow-copy">
-                        <p class="home-snow-kicker" data-i18n="homeMusic.new.kicker">New music / 新作品</p>
-                        <h2 id="home-mirror-title">Mirror / 镜子</h2>
-                        <p data-i18n="homeMusic.mirror.desc">银子演唱、作曲的中文 Jazz ballad：试听、歌词、创作动机、录音现场动画、乐手展示和制作名单。</p>
-                    </div>
-                    <div class="home-snow-actions" role="group" aria-label="Mirror / 镜子作品链接" data-i18n-aria-label="homeMusic.mirror.aria">
-                        <a href="/works/mirror" class="home-snow-primary" data-i18n="homeMusic.open">打开作品页 / Open</a>
-                    </div>
-                </article>
+            <div class="record-shelf">
+                <a class="sleeve" href="/works/beautiful-memory" aria-label="Beautiful Memories / 美好的回忆">
+                    <img loading="lazy" decoding="async" src="/assets/beautiful-memory/song-0c2155943472/animation/poster.webp" width="960" height="540" alt="">
+                    <h2>Beautiful Memories</h2><div>美好的回忆<small><span lang="zh-CN">动画 MV</span><span lang="en">Animated MV</span> · 3:48</small></div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                </a>
+                <a class="sleeve" href="/works/one-person" aria-label="I can't / 一个人做不好">
+                    <img loading="lazy" decoding="async" src="/assets/one-person/posters/session.webp" width="960" height="540" alt="">
+                    <h2>I can't</h2><div>一个人做不好<small><span lang="zh-CN">录音室版</span><span lang="en">Studio MV</span> · 5:16</small></div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                </a>
+                <a class="sleeve" href="/works/snow-white" aria-label="Snow White / 白雪公主">
+                    <img loading="lazy" decoding="async" src="/assets/snow-white/covers/optimized/visual-03-snow-castle-1200.webp" width="960" height="540" alt="">
+                    <h2>Snow White</h2><div>白雪公主<small><span lang="zh-CN">音乐短片</span><span lang="en">Music video</span> · 4:39</small></div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                </a>
+                <a class="sleeve" href="/works/mirror" aria-label="Mirror / 镜子">
+                    <img loading="lazy" decoding="async" src="/assets/mirror/visuals/jazz-bar-mirrors-singer.webp" width="960" height="540" alt="">
+                    <h2>Mirror</h2><div>镜子<small><span lang="zh-CN">录音室版</span><span lang="en">Studio MV</span> · 3:11</small></div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                </a>
             </div>
         </div>
     </section>

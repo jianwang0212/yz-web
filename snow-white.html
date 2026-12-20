@@ -3,23 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Snow White / 白雪公主：银子 Zi Yin 演唱、作曲并制作的中文流行作品，收录试听、视觉封面、歌词、曲谱、制作名单、制作笔记和 B站制作合集。">
+    <meta name="description" content="Snow White / 白雪公主：银子 Zi Yin 演唱、作曲并制作的中文流行作品，收录 Berklee 录音棚实录 MV、试听、视觉封面、歌词、曲谱、制作名单、制作笔记和 B站制作合集。">
     <meta property="og:title" content="Snow White / 白雪公主 - Zi Yin">
-    <meta property="og:description" content="中文流行作品：试听、歌词、曲谱、制作名单和创作故事。">
+    <meta property="og:description" content="中文流行作品：录音棚实录 MV、试听、歌词、曲谱、制作名单和创作故事。">
     <meta property="og:type" content="music.song">
     <meta property="og:url" content="https://thisisyz.com/works/snow-white">
     <meta property="og:image" content="https://thisisyz.com/assets/snow-white/covers/visual-07-dream-closeup.jpg">
     <meta property="og:audio" content="https://thisisyz.com/assets/snow-white/snow-white-mastered.mp3">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Snow White / 白雪公主 - Zi Yin">
-    <meta name="twitter:description" content="中文流行作品：试听、歌词、曲谱、制作名单和创作故事。">
+    <meta name="twitter:description" content="中文流行作品：录音棚实录 MV、试听、歌词、曲谱、制作名单和创作故事。">
     <meta name="twitter:image" content="https://thisisyz.com/assets/snow-white/covers/visual-07-dream-closeup.jpg">
     <meta name="theme-color" content="#fffaf8">
     <link rel="canonical" href="https://thisisyz.com/works/snow-white">
     <title>Snow White / 白雪公主 - 银子 Zi Yin</title>
-    <link rel="preload" as="image" href="/assets/snow-white/covers/optimized/visual-07-dream-closeup-900.webp" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image" href="/assets/snow-white/covers/optimized/visual-03-snow-castle-1200.webp" type="image/webp" fetchpriority="high">
     <link rel="stylesheet" href="/styles.css?v=20260507-consistent-nav">
-    <link rel="stylesheet" href="/snow-white.css?v=20260520-mobile-speed">
+    <link rel="stylesheet" href="/snow-white.css?v=20261220-sleeves1">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -38,11 +38,21 @@
         "url": "https://thisisyz.com/works/snow-white",
         "image": "https://thisisyz.com/assets/snow-white/covers/visual-07-dream-closeup.jpg",
         "audio": "https://thisisyz.com/assets/snow-white/snow-white-mastered.mp3",
+            "video": {
+                "@type": "VideoObject",
+                "name": "Snow White 白雪公主 — Official studio MV",
+                "description": "Recorded live at Berklee Studio 1 with a full band.",
+                "thumbnailUrl": "https://thisisyz.com/assets/snow-white/covers/optimized/mv-cover-1100.webp",
+                "uploadDate": "2026-10-06",
+                "duration": "PT4M39S",
+                "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wdpc6PExW",
+                "url": "https://www.bilibili.com/video/BV1wdpc6PExW/"
+            },
         "description": "A Chinese pop song performed, composed, and produced by Zi Yin."
     }
     </script>
     <link rel="stylesheet" href="/site-nav.css?v=20260721-project-categories2">
-    <script src="/site-nav.js?v=20260721-project-categories2" defer></script>
+    <script src="/site-nav.js?v=20260721-project-categories2&amp;music=20261220" defer></script>
 </head>
 <body class="snow-white-page">
     <nav class="navbar site-global-nav" aria-label="主导航">
@@ -77,65 +87,98 @@
         </div>
     </nav>
 
-    <main>
-        <section class="snow-hero" aria-labelledby="snow-title">
-            <div class="snow-hero-shell">
-                <div class="snow-hero-copy">
-                    <p class="snow-kicker">原创音乐作品 / Original music work</p>
-                    <h1 id="snow-title">Snow White <span>白雪公主</span></h1>
-                    <p class="snow-subtitle">
-                        <span lang="zh-CN">一首由银子演唱、作曲并制作的中文流行作品。看见我的意中人穿着白色裙子的那一刻，童话世界在我眼前闪了一下——我想，这就是我现实生活里的白雪公主吧。</span>
-                        <span lang="en">A Chinese pop song performed, composed, and produced by Zi Yin. Snow, mirror, balloon, room, and city lights drift together like fragments from a dream.</span>
-                    </p>
-
-                    <div class="snow-hero-cta" aria-label="Primary Snow White actions">
-                        <a href="#snow-audio">试听 / Listen</a>
-                        <a href="#visuals">视觉世界 / Visuals</a>
-                        <a href="#resources">资料包 / Files</a>
-                    </div>
-
-                    <div class="snow-meta-grid" aria-label="Project metadata / 项目信息">
-                        <div>
-                            <span>Artist / 演唱</span>
-                            <strong>银子 Zi Yin</strong>
-                        </div>
-                        <div>
-                            <span>Composer / 作曲</span>
-                            <strong>银子 Zi Yin</strong>
-                        </div>
-                        <div>
-                            <span>Lyrics / 作词</span>
-                            <strong>Dai &amp; 银子 Zi Yin</strong>
-                        </div>
-                    </div>
-
-                    <div class="snow-audio-panel" id="snow-audio" aria-label="Snow White audio player / 白雪公主播放器">
+    <main data-record="snow-white">
+        <section id="mv" class="edition-hero" aria-labelledby="snow-title">
+      <div class="edition-screen">
+        <button class="edition-poster" type="button">
+          <img fetchpriority="high" src="/assets/snow-white/covers/optimized/visual-03-snow-castle-1200.webp" alt="" width="960" height="540">
+          <svg aria-hidden="true" viewBox="0 0 52 52"><circle cx="26" cy="26" r="26" fill="#fffdf3" fill-opacity=".94"/><path d="M21 16 37 26 21 36Z" fill="#1f2024"/></svg>
+          <span><span lang="zh-CN">播放</span><span lang="en">Play</span> <span lang="zh-CN">音乐短片</span><span lang="en">Music video</span> · 4:39</span>
+        </button>
+        <div class="snow-mv-frame" hidden>
+                <iframe loading="lazy" src="https://player.bilibili.com/player.html?isOutside=true&amp;aid=117393854568562&amp;bvid=BV1wdpc6PExW&amp;cid=42513858981&amp;p=1&amp;autoplay=0&amp;high_quality=1&amp;danmaku=0" title="Snow White 白雪公主 — Official studio MV (Bilibili)" allowfullscreen="true" scrolling="no" frameborder="no" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-presentation" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen; autoplay; encrypted-media; picture-in-picture"></iframe>
+            </div>
+      </div>
+      <div class="edition-copy">
+        <h1 id="snow-title"><span class="edition-en">Snow White</span> <span class="edition-zh">白雪公主</span></h1>
+        <p><span lang="zh-CN">看见她穿白裙子的那一刻，童话在我眼前闪了一下。</span><span lang="en">The moment I saw her in that white dress, a fairy tale flickered into view.</span></p>
+        <div class="edition-modes">
+          <button type="button" data-film aria-pressed="true"><span lang="zh-CN">观看 MV</span><span lang="en">Watch MV</span> · 4:39</button>
+          <button type="button" id="only-audio" aria-pressed="false" aria-controls="snow-audio"><span lang="zh-CN">只听母带</span><span lang="en">Audio only</span></button>
+        </div>
+        <div class="edition-files">
+          <a id="bililink" href="https://www.bilibili.com/video/BV1wdpc6PExW/" target="_blank" rel="noopener noreferrer"><span lang="zh-CN">在 B 站观看</span><span lang="en">Watch on Bilibili</span> ↗</a>
+        </div>
+        <div class="snow-audio-panel" id="snow-audio" data-snow-label="Snow White audio player" aria-label="白雪公主播放器">
                         <div class="snow-audio-header">
                             <div>
-                                <span>Mastered / 母带</span>
+                                <span data-snow-en="Mastered">母带</span>
                                 <strong>4:35</strong>
                             </div>
                             <div class="snow-audio-actions">
                                 <a href="/assets/snow-white/snow-white-mastered.mp3" download>MP3</a>
                                 <a href="/assets/snow-white/snow-white-mastered.wav" download>WAV</a>
-                                <a href="https://space.bilibili.com/320595677/lists/8064931?type=season" target="_blank" rel="noopener noreferrer">B站合集 / Bilibili</a>
                             </div>
                         </div>
                         <canvas id="snow-visualizer" width="960" height="180" aria-hidden="true"></canvas>
                         <audio id="snow-audio-player" controls preload="none" src="/assets/snow-white/snow-white-mastered.mp3"></audio>
                     </div>
-                </div>
+      </div>
+    </section>
+    <nav class="edition-tabs" aria-label="歌曲章节">
+      <a href="#highlights"><span lang="zh-CN">精选</span><span lang="en">Highlights</span></a>
+      <a href="#lyrics"><span lang="zh-CN">歌词</span><span lang="en">Lyrics</span></a>
+      <a href="#visuals" data-notes><span lang="zh-CN">幕后</span><span lang="en">Studio</span></a>
+      <a href="#credits"><span lang="zh-CN">署名</span><span lang="en">Credits</span></a>
+    </nav>
+    <nav class="edition-index" aria-label="幕后章节"><a href="#visuals"><span lang="zh-CN">画面</span><span lang="en">Scenes</span></a><a href="#covers"><span lang="zh-CN">封面</span><span lang="en">Covers</span></a><a href="#story"><span lang="zh-CN">创作故事</span><span lang="en">Story</span></a><a href="#notes"><span lang="zh-CN">编配笔记</span><span lang="en">Arrangement</span></a><a href="#videos"><span lang="zh-CN">制作视频</span><span lang="en">Making of</span></a><a href="#resources"><span lang="zh-CN">曲谱与资料</span><span lang="en">Scores & files</span></a><a href="#release"><span lang="zh-CN">作品小记</span><span lang="en">Liner notes</span></a></nav>
+    <section id="highlights" aria-live="polite">
+        <article class="edition-slide">
+          <img src="/assets/snow-white/covers/optimized/visual-02-empty-room-1100.webp" alt="" loading="lazy">
+          <div><small><span lang="zh-CN">视觉故事</span><span lang="en">Visual story</span>　01 / 03</small>
+            <h2><span lang="zh-CN">她离开后的房间</span><span lang="en">The room she left behind</span></h2><p><span lang="zh-CN">窗外下着雪。椅子还朝着钢琴，像是她刚刚起身。</span><span lang="en">Snow falls beyond the window. The chair still faces the piano, as if she just stood up.</span></p>
+            <a href="#visuals"><span lang="zh-CN">画面</span><span lang="en">Scenes</span> →</a>
+          </div>
+        </article>
+        <article class="edition-slide" hidden>
+          <img src="/assets/snow-white/covers/optimized/visual-04-boston-rooftop-1100.webp" alt="" loading="lazy">
+          <div><small><span lang="zh-CN">视觉故事</span><span lang="en">Visual story</span>　02 / 03</small>
+            <h2><span lang="zh-CN">波士顿的屋顶</span><span lang="en">Above Boston</span></h2><p><span lang="zh-CN">风雪里的城堡变成了波士顿的灯火。气球还在，她也还在。</span><span lang="en">The castle gives way to the lights of Boston. The balloon is still there. So is she.</span></p>
+            <a href="#story"><span lang="zh-CN">创作故事</span><span lang="en">Story</span> →</a>
+          </div>
+        </article>
+        <article class="edition-slide" hidden>
+          <img src="/assets/snow-white/covers/optimized/visual-06-spring-room-1200.webp" alt="" loading="lazy">
+          <div><small><span lang="zh-CN">视觉故事</span><span lang="en">Visual story</span>　03 / 03</small>
+            <h2><span lang="zh-CN">等到花开</span><span lang="en">When spring arrives</span></h2><p><span lang="zh-CN">雪化了，光又照进琴房。那条白裙子，和初见时一样。</span><span lang="en">Light returns to the piano room. The white dress is just as I remember it.</span></p>
+            <a href="#covers"><span lang="zh-CN">封面</span><span lang="en">Covers</span> →</a>
+          </div>
+        </article>
+        <div class="edition-turn">
+          <button type="button" data-step="-1" aria-label="上一幅">←</button><button type="button" data-step="1" aria-label="下一幅">→</button>
+        </div>
+    </section>
+    <section id="release" class="snow-section edition-release">
+        <div class="snow-section-header">
+                <h2 id="mv-title" data-snow-en="From one piano to a full band">从一个人的钢琴到整支乐队</h2>
+                <p class="section-lede">
+                    <span lang="zh-CN">Berklee Studio 1 录音实录：钢琴、鼓、贝斯、电吉他、长笛与铜管，每一位乐手把这首歌一起推向副歌。中英双语字幕。</span>
+                    <span lang="en">Recorded live at Berklee Studio 1: piano, drums, bass, guitar, flute and brass carry the song into its chorus. Bilingual subtitles.</span>
+                </p>
+            </div><span class="snow-mv-meta">04:39 · 4K · 2026-10-06</span><p class="snow-subtitle">
+                        <span lang="zh-CN">一首由银子演唱、作曲并制作的中文流行作品。看见我的意中人穿着白色裙子的那一刻，童话世界在我眼前闪了一下——我想，这就是我现实生活里的白雪公主吧。</span>
+                        <span lang="en">A Chinese pop song performed, composed, and produced by Zi Yin. Snow, mirror, balloon, room, and city lights drift together like fragments from a dream.</span>
+                    </p><div class="edition-stills" data-snow-label="Snow White visual cover system" aria-label="白雪公主封面">
+                    <figure class="edition-photo">
+                        <img src="/assets/snow-white/covers/optimized/visual-07-dream-closeup-900.webp" width="900" height="900" data-snow-alt="Snow White cover portrait with pink balloon and city light" alt="粉色气球与城市灯光下的白雪公主" loading="lazy" decoding="async">
+                    </figure>
+                    <figure class="edition-photo">
+                        <img src="/assets/snow-white/covers/optimized/cover-02-snow-castle-720.webp" width="1122" height="1402" data-snow-alt="Snow White snow castle cover option" alt="雪地城堡" loading="lazy" decoding="async">
+                    </figure>
+                    </div>
+    </section>
 
-                <div class="snow-hero-art" aria-label="Snow White visual cover system / 白雪公主视觉封面系统">
-                    <figure class="hero-cover-card hero-cover-main hero-cover-square">
-                        <img src="/assets/snow-white/covers/optimized/visual-07-dream-closeup-900.webp" width="900" height="900" alt="Snow White cover portrait with pink balloon and city light" fetchpriority="high" decoding="async">
-                    </figure>
-                    <figure class="hero-cover-card hero-cover-side hero-cover-side-b">
-                        <img src="/assets/snow-white/covers/optimized/cover-02-snow-castle-720.webp" width="1122" height="1402" alt="Snow White snow castle cover option" loading="lazy" decoding="async">
-                    </figure>
-                </div>
-            </div>
-        </section>
+
 
         <section id="visuals" class="snow-section snow-visuals" aria-labelledby="visuals-title">
             <div class="snow-section-header">
@@ -150,46 +193,43 @@
             </div>
 
             <div class="poster-showcase">
-                <img src="/assets/snow-white/covers/optimized/poster-wide-lyrics-1200.webp" width="2048" height="2048" alt="Snow White wide lyric poster with girl and castle" loading="lazy" decoding="async">
+                <img src="/assets/snow-white/covers/optimized/poster-wide-lyrics-1200.webp" width="2048" height="2048" data-snow-alt="Snow White wide lyric poster with girl and castle" alt="女孩和城堡的歌词海报" loading="lazy" decoding="async">
                 <div>
-                    <span>Lyric poster / 歌词海报</span>
-                    <strong>白雪公主还沉睡在梦里面。</strong>
-                    <p>风雪之间，谁还记得诺言。</p>
+                    <span data-snow-en="Lyric poster">歌词海报</span>
+                    <strong data-snow-en="Snow White is still asleep in her dream.">白雪公主还沉睡在梦里面。</strong>
+                    <p data-snow-en="In the falling snow, who remembers the promise?">风雪之间，谁还记得诺言。</p>
                 </div>
             </div>
 
-            <div class="visual-feature-grid" aria-label="Snow White visual story scenes">
+            <div class="visual-feature-grid" data-snow-label="Snow White visual story scenes" aria-label="视觉故事">
                 <figure class="visual-feature-card visual-feature-large">
-                    <img src="/assets/snow-white/covers/optimized/visual-05-mirror-1100.webp" width="1536" height="1024" alt="Snow White mirror scene" loading="lazy" decoding="async">
+                    <img src="/assets/snow-white/covers/optimized/visual-05-mirror-1100.webp" width="1536" height="1024" data-snow-alt="Snow White mirror scene" alt="魔镜中的倒影" loading="lazy" decoding="async">
                     <figcaption>
-                        <span>01 / Magic mirror</span>
-                        <strong>魔镜不是答案，是记忆的界面。</strong>
-                        <p>The mirror becomes an interface for memory, not a literal fantasy prop.</p>
+                        <span data-snow-en="01 / Magic mirror">01 / 魔镜</span>
+                        <strong data-snow-en="The mirror becomes an interface for memory, not a literal fantasy prop.">魔镜不是答案，是记忆的界面。</strong>
                     </figcaption>
                 </figure>
                 <figure class="visual-feature-card">
-                    <img src="/assets/snow-white/covers/optimized/visual-02-empty-room-1100.webp" width="1536" height="1024" alt="Empty blue room with piano and white dress" loading="lazy" decoding="async">
+                    <img src="/assets/snow-white/covers/optimized/visual-02-empty-room-1100.webp" width="1536" height="1024" data-snow-alt="Empty blue room with piano and white dress" alt="蓝色房间里的钢琴与白裙" loading="lazy" decoding="async">
                     <figcaption>
-                        <span>02 / Empty room</span>
-                        <strong>空房间保留她曾经在这里的证据。</strong>
-                        <p>A quiet room carries the trace of someone who has already left.</p>
+                        <span data-snow-en="02 / Empty room">02 / 空房间</span>
+                        <strong data-snow-en="A quiet room carries the trace of someone who has already left.">空房间保留她曾经在这里的证据。</strong>
                     </figcaption>
                 </figure>
                 <figure class="visual-feature-card">
-                    <img src="/assets/snow-white/covers/optimized/visual-04-boston-rooftop-1100.webp" width="1536" height="1024" alt="Boston rooftop night scene in snow" loading="lazy" decoding="async">
+                    <img src="/assets/snow-white/covers/optimized/visual-04-boston-rooftop-1100.webp" width="1536" height="1024" data-snow-alt="Boston rooftop night scene in snow" alt="雪夜里的波士顿屋顶" loading="lazy" decoding="async">
                     <figcaption>
-                        <span>03 / Boston night</span>
-                        <strong>城市灯光把童话拉回现实。</strong>
-                        <p>The city lights pull the fairy tale back into real time.</p>
+                        <span data-snow-en="03 / Boston night">03 / 波士顿之夜</span>
+                        <strong data-snow-en="The city lights pull the fairy tale back into real time.">城市灯光把童话拉回现实。</strong>
                     </figcaption>
                 </figure>
             </div>
         </section>
 
-        <section class="snow-section snow-lyrics" aria-labelledby="lyrics-title">
+        <section id="lyrics" class="snow-section snow-lyrics" aria-labelledby="lyrics-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">歌词 / Lyrics</p>
-                <h2 id="lyrics-title">中文歌词 / English translation</h2>
+                <p class="snow-kicker" data-snow-en="Lyrics">歌词</p>
+                <h2 id="lyrics-title" data-snow-en="English translation">中文歌词</h2>
             </div>
             <div class="lyrics-grid">
                 <article lang="zh-Hant">
@@ -209,61 +249,61 @@
                     <p>Snow White now<br>The world has changed so much<br>All these thoughts<br>Lost in wind and snow and dust<br>If this dream<br>Could bring you back in time<br>I would wait<br>Until you reappear</p>
                 </article>
                 <figure class="lyrics-visual">
-                    <img src="/assets/snow-white/covers/optimized/visual-07-dream-closeup-900.webp" width="900" height="900" alt="Snow White dream close-up visual" loading="lazy" decoding="async">
+                    <img src="/assets/snow-white/covers/optimized/visual-07-dream-closeup-900.webp" width="900" height="900" data-snow-alt="Snow White dream close-up visual" alt="白雪公主梦境特写" loading="lazy" decoding="async">
                     <figcaption>
-                        <span>白雪公主</span>
-                        <strong>我在原点，等你醒来那天。</strong>
+                        <span data-snow-en="Snow White">白雪公主</span>
+                        <strong data-snow-en="I’ll be right here, waiting for the day you wake.">我在原点，等你醒来那天。</strong>
                     </figcaption>
                 </figure>
             </div>
         </section>
 
-        <section class="snow-section snow-visuals snow-cover-studies" aria-label="Snow White cover studies">
+        <section id="covers" class="snow-section snow-visuals snow-cover-studies" data-snow-label="Snow White cover studies" aria-label="封面故事">
             <div class="cover-runway-heading">
-                <span>Cover studies / 封面故事</span>
-                <h3>从夜晚窗边，到春天房间。</h3>
-                <p>每一个版本都像梦境的一帧：雪地城堡、空房间、魔镜、城市夜景，最后汇成同一首歌。</p>
+                <span data-snow-en="Cover studies">封面故事</span>
+                <h3 data-snow-en="From the window at night to a room in spring.">从夜晚窗边，到春天房间。</h3>
+                <p data-snow-en="Each cover holds one frame of the dream: a castle in the snow, an empty room, a mirror, city lights. Together they became one song.">每一个版本都像梦境的一帧：雪地城堡、空房间、魔镜、城市夜景，最后汇成同一首歌。</p>
             </div>
-            <div class="cover-runway" aria-label="Snow White cover options">
+            <div class="cover-runway" data-snow-label="Snow White cover options" aria-label="备选封面">
                 <figure class="cover-card">
-                    <img src="/assets/snow-white/covers/optimized/cover-01-night-window-640.webp" width="1122" height="1402" alt="Cover option 01 night window" loading="lazy" decoding="async">
-                    <figcaption><span>01</span><strong>Night window</strong><small>夜晚窗边</small></figcaption>
+                    <img src="/assets/snow-white/covers/optimized/cover-01-night-window-640.webp" width="1122" height="1402" data-snow-alt="Cover option 01 night window" alt="封面 01 · 夜晚窗边" loading="lazy" decoding="async">
+                    <figcaption><span>01</span><strong data-snow-en="Night window">夜晚窗边</strong></figcaption>
                 </figure>
                 <figure class="cover-card">
-                    <img src="/assets/snow-white/covers/optimized/cover-02-snow-castle-640.webp" width="1122" height="1402" alt="Cover option 02 snow castle" loading="lazy" decoding="async">
-                    <figcaption><span>02</span><strong>Snow castle</strong><small>雪地城堡</small></figcaption>
+                    <img src="/assets/snow-white/covers/optimized/cover-02-snow-castle-640.webp" width="1122" height="1402" data-snow-alt="Cover option 02 snow castle" alt="封面 02 · 雪地城堡" loading="lazy" decoding="async">
+                    <figcaption><span>02</span><strong data-snow-en="Snow castle">雪地城堡</strong></figcaption>
                 </figure>
                 <figure class="cover-card">
-                    <img src="/assets/snow-white/covers/optimized/cover-04-she-was-here-640.webp" width="1003" height="1568" alt="Cover option 04 she was here" loading="lazy" decoding="async">
-                    <figcaption><span>04</span><strong>She was here</strong><small>她曾经在这里</small></figcaption>
+                    <img src="/assets/snow-white/covers/optimized/cover-04-she-was-here-640.webp" width="1003" height="1568" data-snow-alt="Cover option 04 she was here" alt="封面 04 · 她曾经在这里" loading="lazy" decoding="async">
+                    <figcaption><span>04</span><strong data-snow-en="She was here">她曾经在这里</strong></figcaption>
                 </figure>
                 <figure class="cover-card">
-                    <img src="/assets/snow-white/covers/optimized/cover-06-boston-night-640.webp" width="1003" height="1568" alt="Cover option 06 Boston night" loading="lazy" decoding="async">
-                    <figcaption><span>06</span><strong>Boston night</strong><small>城市夜景</small></figcaption>
+                    <img src="/assets/snow-white/covers/optimized/cover-06-boston-night-640.webp" width="1003" height="1568" data-snow-alt="Cover option 06 Boston night" alt="封面 06 · 城市夜景" loading="lazy" decoding="async">
+                    <figcaption><span>06</span><strong data-snow-en="Boston night">城市夜景</strong></figcaption>
                 </figure>
                 <figure class="cover-card">
-                    <img src="/assets/snow-white/covers/optimized/cover-07-scattered-photos-640.webp" width="1003" height="1568" alt="Cover option 07 scattered photos" loading="lazy" decoding="async">
-                    <figcaption><span>07</span><strong>Scattered photos</strong><small>风吹散照片</small></figcaption>
+                    <img src="/assets/snow-white/covers/optimized/cover-07-scattered-photos-640.webp" width="1003" height="1568" data-snow-alt="Cover option 07 scattered photos" alt="封面 07 · 风吹散照片" loading="lazy" decoding="async">
+                    <figcaption><span>07</span><strong data-snow-en="Scattered photos">风吹散照片</strong></figcaption>
                 </figure>
                 <figure class="cover-card">
-                    <img src="/assets/snow-white/covers/optimized/cover-08-sleeping-640.webp" width="1003" height="1568" alt="Cover option 08 sleeping" loading="lazy" decoding="async">
-                    <figcaption><span>08</span><strong>Sleeping</strong><small>沉睡</small></figcaption>
+                    <img src="/assets/snow-white/covers/optimized/cover-08-sleeping-640.webp" width="1003" height="1568" data-snow-alt="Cover option 08 sleeping" alt="封面 08 · 沉睡" loading="lazy" decoding="async">
+                    <figcaption><span>08</span><strong data-snow-en="Sleeping">沉睡</strong></figcaption>
                 </figure>
                 <figure class="cover-card">
-                    <img src="/assets/snow-white/covers/optimized/cover-09-spring-640.webp" width="1003" height="1568" alt="Cover option 09 spring" loading="lazy" decoding="async">
-                    <figcaption><span>09</span><strong>Spring version</strong><small>春天版本</small></figcaption>
+                    <img src="/assets/snow-white/covers/optimized/cover-09-spring-640.webp" width="1003" height="1568" data-snow-alt="Cover option 09 spring" alt="封面 09 · 春天" loading="lazy" decoding="async">
+                    <figcaption><span>09</span><strong data-snow-en="Spring version">春天版本</strong></figcaption>
                 </figure>
                 <figure class="cover-card cover-card-final">
-                    <img src="/assets/snow-white/covers/optimized/cover-10-final-640.webp" width="1003" height="1568" alt="Cover option 10 final" loading="lazy" decoding="async">
-                    <figcaption><span>10</span><strong>Final cover</strong><small>最终封面</small></figcaption>
+                    <img src="/assets/snow-white/covers/optimized/cover-10-final-640.webp" width="1003" height="1568" data-snow-alt="Cover option 10 final" alt="封面 10 · 最终封面" loading="lazy" decoding="async">
+                    <figcaption><span>10</span><strong data-snow-en="Final cover">最终封面</strong></figcaption>
                 </figure>
             </div>
         </section>
 
         <section id="story" class="snow-section snow-story" aria-labelledby="story-title">
             <div class="story-copy">
-                <p class="snow-kicker">创作故事 / Song story</p>
-                <h2 id="story-title">我耳朵里的白色长什么样子？ / What does white look like to my ears?</h2>
+                <p class="snow-kicker" data-snow-en="Song story">创作故事</p>
+                <h2 id="story-title" data-snow-en="What does white look like to my ears?">我耳朵里的白色长什么样子？</h2>
                 <p>
                     <span lang="zh-CN">最初的制作笔记里，这首歌从对白色的理解开始：看到白色长裙照片时的感受、两个人在一起的回忆，以及想把私人记忆放进童话叙事里的冲动。于是“白雪公主”不是字面角色，而是等待、回忆、距离和承诺的象征。</span>
                     <span lang="en">In the earliest production notes, the song begins with an understanding of white: the feeling of seeing a white-dress photo, memories of time together, and the impulse to place a private memory inside a fairy-tale frame. Snow White becomes less a literal character than a symbol of waiting, memory, distance, and promise.</span>
@@ -273,81 +313,91 @@
                     <span lang="en">The musical references sit in Chinese pop ballad language while opening into a larger cinematic arrangement: piano and strings begin the story, then live band, guitar, drums, bass, woodwinds, and brass push the emotion toward a wider chorus.</span>
                 </p>
             </div>
-            <div class="story-stats" aria-label="Production statistics / 制作统计">
-                <div><strong>13</strong><span>份曲谱与分谱 / score files and parts</span></div>
-                <div><strong>$30,000</strong><span>项目预算 / project budget</span></div>
-                <div><strong>Studio 1</strong><span>录音与母带 / recording and mastering</span></div>
+            <div class="story-stats" data-snow-label="Production statistics" aria-label="制作统计">
+                <div><strong>13</strong><span data-snow-en="score files and parts">份曲谱与分谱</span></div>
+                <div><strong>$30,000</strong><span data-snow-en="project budget">项目预算</span></div>
+                <div><strong>Studio 1</strong><span data-snow-en="recording and mastering">录音与母带</span></div>
             </div>
         </section>
 
-        <section class="snow-section snow-notes" aria-labelledby="notes-title">
+        <section id="notes" class="snow-section snow-notes" aria-labelledby="notes-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">制作笔记 / Production notes</p>
-                <h2 id="notes-title">从钢琴编配开始。 / Starting from piano arranging.</h2>
+                <p class="snow-kicker" data-snow-en="Production notes">制作笔记</p>
+                <h2 id="notes-title" data-snow-en="Starting from piano arranging.">从钢琴编配开始。</h2>
             </div>
             <div class="notes-grid">
                 <article>
-                    <h3>钢琴编配 / Piano arranging</h3>
-                    <p>钢琴草稿强调固定动机、弱拍强化、左手切拍、经过低音、副旋律线，以及 16 分音符和三连音带来的情绪推动。<br>The piano sketch focuses on fixed motifs, offbeat emphasis, left-hand syncopation, passing bass motion, countermelody, and 16th-note or triplet motion for emotional lift.</p>
+                    <h3 data-snow-en="Piano arranging">钢琴编配</h3>
+                    <p data-snow-en="The piano sketch focuses on fixed motifs, offbeat emphasis, left-hand syncopation, passing bass motion, countermelody, and 16th-note or triplet motion for emotional lift.">钢琴草稿强调固定动机、弱拍强化、左手切拍、经过低音、副旋律线，以及 16 分音符和三连音带来的情绪推动。</p>
                 </article>
                 <article>
-                    <h3>混音复盘 / Mixing review</h3>
-                    <p>后期笔记提醒先把 vocal、drums、piano 的基本平衡做好，再处理 reverb、compression、panning 和 guitar focal points。<br>The later mixing notes return to the core balance of vocal, drums, and piano before refining reverb, compression, panning, and guitar focal points.</p>
+                    <h3 data-snow-en="Mixing review">混音复盘</h3>
+                    <p data-snow-en="The later mixing notes return to the core balance of vocal, drums, and piano before refining reverb, compression, panning, and guitar focal points.">先平衡人声、鼓和钢琴，再调混响、压缩和声像，决定哪些地方让吉他站到前面。</p>
                 </article>
             </div>
         </section>
 
         <section id="videos" class="snow-section snow-videos" aria-labelledby="videos-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">视频合集 / Video season</p>
-                <h2 id="videos-title">原创-白雪公主的制作 / Making Snow White</h2>
-                <p class="section-lede">B站合集目前有 3 个视频，更新到 2026-05-01，按创作顺序排列。<br>The Bilibili season has 3 videos through 2026-05-01, arranged in production order.</p>
+                <p class="snow-kicker" data-snow-en="Video season">视频合集</p>
+                <h2 id="videos-title" data-snow-en="Making Snow White">原创-白雪公主的制作</h2>
+                <p class="section-lede" data-snow-en="Three making-of episodes and the full studio video, updated October 6, 2026.">三集制作手记与完整录音棚 MV，更新于 2026-10-06。</p>
             </div>
             <div class="season-layout">
                 <a class="season-feature" href="https://space.bilibili.com/320595677/lists/8064931?type=season" target="_blank" rel="noopener noreferrer">
                     <div class="season-feature-media">
-                            <img src="/assets/snow-white/covers/optimized/contact-sheet-1100.webp" width="1672" height="941" alt="Snow White cover contact sheet video season preview" loading="lazy" decoding="async">
+                            <img src="/assets/snow-white/covers/optimized/contact-sheet-1100.webp" width="1672" height="941" data-snow-alt="Snow White cover contact sheet video season preview" alt="制作合集封面一览" loading="lazy" decoding="async">
                         <span class="play-mark" aria-hidden="true"></span>
                     </div>
                     <div class="season-feature-copy">
-                        <span>Bilibili · 3 videos</span>
-                        <strong>从一首原创歌的灵感，到 Demo、Leadsheet、编曲层次和动态。</strong>
-                        <small>Songwriting, demo building, lead sheet, arrangement layers, and dynamics.</small>
+                        <span data-snow-en="Bilibili · 4 videos">B 站 · 4 集</span>
+                        <strong data-snow-en="From the first idea to the demo, lead sheet, arrangement and studio video.">从一首原创歌的灵感，到 Demo、Leadsheet、编曲，再到录音棚实录 MV。</strong>
                     </div>
                 </a>
 
                 <div class="episode-grid">
                     <a class="episode-card" href="https://www.bilibili.com/video/BV1jcdyBdE5o/" target="_blank" rel="noopener noreferrer">
                         <figure>
-                            <img src="/assets/snow-white/covers/optimized/cover-01-night-window-640.webp" width="1122" height="1402" alt="E1 songwriting night window cover preview" loading="lazy" decoding="async">
+                            <img src="/assets/snow-white/covers/optimized/cover-01-night-window-640.webp" width="1122" height="1402" data-snow-alt="E1 songwriting night window cover preview" alt="第一集 · 夜晚窗边" loading="lazy" decoding="async">
                             <span class="play-mark" aria-hidden="true"></span>
                             <time>01:48</time>
                         </figure>
-                        <div class="episode-meta"><span>E1</span><span>04-20</span><span>110 plays</span></div>
-                        <h3>一首原创歌是怎么诞生的？《白雪公主》E1｜Songwriting：旋律、灵感和作词作曲的起点</h3>
-                        <p>内容：从“白色”和童话意象出发，讲旋律、灵感、作词作曲最初如何成形。<br>Basic content: the songwriting origin, including melody, inspiration, and the first lyric/composition decisions.</p>
+                        <div class="episode-meta"><span>E1</span><span>04-20</span><span data-snow-en="110 plays">110 次播放</span></div>
+                        <h3 data-snow-en="Where a song begins: finding the melody and words for Snow White">一首原创歌是怎么诞生的？《白雪公主》E1｜Songwriting：旋律、灵感和作词作曲的起点</h3>
+                        <p data-snow-en="How the color white and a fairy tale inspired the melody and lyrics.">从“白色”和童话意象出发，讲旋律、灵感、作词作曲最初如何成形。</p>
                     </a>
 
                     <a class="episode-card" href="https://www.bilibili.com/video/BV18Bd1BJE72/" target="_blank" rel="noopener noreferrer">
                         <figure>
-                            <img src="/assets/snow-white/covers/optimized/cover-03-empty-room-640.webp" width="1003" height="1568" alt="E2 demo empty room cover preview" loading="lazy" decoding="async">
+                            <img src="/assets/snow-white/covers/optimized/cover-03-empty-room-640.webp" width="1003" height="1568" data-snow-alt="E2 demo empty room cover preview" alt="第二集 · 空房间" loading="lazy" decoding="async">
                             <span class="play-mark" aria-hidden="true"></span>
                             <time>02:00</time>
                         </figure>
-                        <div class="episode-meta"><span>E2</span><span>04-20</span><span>57 plays</span></div>
-                        <h3>《白雪公主》一首原创是怎么被搭成 Demo 的？E2｜Logic、Leadsheet 和编曲方向落地</h3>
-                        <p>内容：把原创想法落进 Logic 工程、Lead Sheet 和初步编曲方向，展示 Demo 是怎么搭起来的。<br>Basic content: turning the song idea into a Logic demo, lead sheet, and concrete arrangement direction.</p>
+                        <div class="episode-meta"><span>E2</span><span>04-20</span><span data-snow-en="57 plays">57 次播放</span></div>
+                        <h3 data-snow-en="Building the demo in Logic: the lead sheet and first arrangement">《白雪公主》一首原创是怎么被搭成 Demo 的？E2｜Logic、Leadsheet 和编曲方向落地</h3>
+                        <p data-snow-en="Turning the idea into a Logic demo, a lead sheet and a first arrangement.">把原创想法落进 Logic 工程、Lead Sheet 和初步编曲方向，展示 Demo 是怎么搭起来的。</p>
                     </a>
 
                     <a class="episode-card" href="https://www.bilibili.com/video/BV1HFRgBvEm4/" target="_blank" rel="noopener noreferrer">
                         <figure>
-                            <img src="/assets/snow-white/covers/optimized/cover-10-final-640.webp" width="1003" height="1568" alt="E3 arrangement final cover preview" loading="lazy" decoding="async">
+                            <img src="/assets/snow-white/covers/optimized/cover-10-final-640.webp" width="1003" height="1568" data-snow-alt="E3 arrangement final cover preview" alt="第三集 · 最终封面" loading="lazy" decoding="async">
                             <span class="play-mark" aria-hidden="true"></span>
                             <time>01:40</time>
                         </figure>
-                        <div class="episode-meta"><span>E3</span><span>05-01</span><span>150 plays</span></div>
-                        <h3>《白雪公主》E3：编曲不是叠乐器，而是让层次和动态成立</h3>
-                        <p>内容：讲编曲的层次、动态和乐器功能，重点不是堆叠音色，而是让歌曲推进成立。<br>Basic content: arrangement layers and dynamics, focusing on musical function rather than simply adding instruments.</p>
+                        <div class="episode-meta"><span>E3</span><span>05-01</span><span data-snow-en="150 plays">150 次播放</span></div>
+                        <h3 data-snow-en="Arranging Snow White: layers and dynamics">《白雪公主》E3：编曲不是叠乐器，而是让层次和动态成立</h3>
+                        <p data-snow-en="How each instrument moves the song forward through layers and dynamics.">讲编曲的层次、动态和乐器功能，重点不是堆叠音色，而是让歌曲推进成立。</p>
+                    </a>
+
+                    <a class="episode-card episode-card-mv" href="https://www.bilibili.com/video/BV1wdpc6PExW/" target="_blank" rel="noopener noreferrer">
+                        <figure>
+                            <img src="/assets/snow-white/covers/optimized/mv-cover-640.webp" width="640" height="360" data-snow-alt="E4 official studio MV cover: Berklee Studio 1 session" alt="第四集 · 伯克利一号录音棚实录" loading="lazy" decoding="async">
+                            <span class="play-mark" aria-hidden="true"></span>
+                            <time>04:39</time>
+                        </figure>
+                        <div class="episode-meta"><span>E4 · MV</span><span>10-06</span><span data-snow-en="Official MV">官方 MV</span></div>
+                        <h3 data-snow-en="Snow White at Berklee Studio 1: from solo piano to full band">【原创】白雪公主｜从一个人的钢琴到整支乐队，Berklee 录音棚实录 MV</h3>
+                        <p data-snow-en="The full MV: the musicians who brought the song to life at Berklee Studio 1.">完整版 MV。Berklee Studio 1 录音那一天，每一位乐手的样子。</p>
                     </a>
                 </div>
             </div>
@@ -355,12 +405,12 @@
 
         <section id="credits" class="snow-section snow-credits" aria-labelledby="credits-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">制作名单 / Credits</p>
-                <h2 id="credits-title">制作与录音信息 / Production and recording information</h2>
+                <p class="snow-kicker" data-snow-en="Credits">制作名单</p>
+                <h2 id="credits-title" data-snow-en="Production and recording information">制作与录音信息</h2>
             </div>
             <div class="credits-layout">
                 <div class="credits-card">
-                    <h3>核心信息 / Core</h3>
+                    <h3 data-snow-en="Core">核心信息</h3>
                     <dl>
                         <div><dt>Song title / 歌名</dt><dd>Snow White / 白雪公主</dd></div>
                         <div><dt>Artist / 演唱</dt><dd>银子 Zi Yin</dd></div>
@@ -371,17 +421,17 @@
                     </dl>
                 </div>
                 <div class="credits-card">
-                    <h3>时间线 / Timeline</h3>
+                    <h3 data-snow-en="Timeline">时间线</h3>
                     <dl>
-                        <div><dt>Tracking / 录音</dt><dd>Mar 26, 2026</dd></div>
-                        <div><dt>Overdubs / 加录</dt><dd>Apr 5, 2026</dd></div>
-                        <div><dt>Mixing / 混音</dt><dd>Apr 5, 2026</dd></div>
-                        <div><dt>Mastering / 母带</dt><dd>May 5, 2026</dd></div>
+                        <div><dt>Tracking / 录音</dt><dd data-snow-en="Mar 26, 2026">2026 年 3 月 26 日</dd></div>
+                        <div><dt>Overdubs / 加录</dt><dd data-snow-en="Apr 5, 2026">2026 年 4 月 5 日</dd></div>
+                        <div><dt>Mixing / 混音</dt><dd data-snow-en="Apr 5, 2026">2026 年 4 月 5 日</dd></div>
+                        <div><dt>Mastering / 母带</dt><dd data-snow-en="May 5, 2026">2026 年 5 月 5 日</dd></div>
                         <div><dt>Studio / 录音棚</dt><dd>Berklee Studio 1</dd></div>
                     </dl>
                 </div>
                 <div class="credits-card">
-                    <h3>技术团队 / Technical</h3>
+                    <h3 data-snow-en="Technical">技术团队</h3>
                     <dl>
                         <div><dt>Recording engineer / 录音师</dt><dd>Jianyang Li</dd></div>
                         <div><dt>Overdub engineer / 加录录音师</dt><dd>Jianyang Li</dd></div>
@@ -391,7 +441,7 @@
                     </dl>
                 </div>
                 <div class="credits-card credits-card-wide">
-                    <h3>乐手与鸣谢 / Musicians and thanks</h3>
+                    <h3 data-snow-en="Musicians and thanks">乐手与鸣谢</h3>
                     <ul class="musician-list">
                         <li><span>Lead vocal / 主唱</span><strong>银子 Zi Yin</strong></li>
                         <li><span>BGV / 和声</span><strong>银子 Zi Yin</strong></li>
@@ -412,27 +462,28 @@
 
         <section id="resources" class="snow-section snow-resources" aria-labelledby="resources-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">资料 / Resources</p>
-                <h2 id="resources-title">曲谱、文档与制作文件 / Score, documents, and production files</h2>
+                <p class="snow-kicker" data-snow-en="Resources">资料</p>
+                <h2 id="resources-title" data-snow-en="Score, documents, and production files">曲谱、文档与制作文件</h2>
             </div>
             <div class="resource-layout">
                 <article class="resource-feature resource-preview">
-                        <img src="/assets/snow-white/thumbs/snow-white-full-score.pdf.png" width="1200" height="776" alt="Full score preview / 全谱预览" loading="lazy" decoding="async">
+                        <img src="/assets/snow-white/thumbs/snow-white-full-score.pdf.png" width="1200" height="776" data-snow-alt="Full score preview" alt="全谱预览" loading="lazy" decoding="async">
                     <div>
-                        <span>第一页预览 / First-page preview</span>
-                        <strong>全谱 / Full Score</strong>
-                        <button class="resource-download-button" type="button" data-protected-file="full-score" data-download-label="Full Score / 全谱">下载完整总谱 / Download full score</button>
+                        <span data-snow-en="First-page preview">第一页预览</span>
+                        <strong data-snow-en="Full Score">全谱</strong>
+                        <button class="resource-download-button" type="button" data-protected-file="full-score" data-download-label="Full Score / 全谱" data-snow-en="Download full score">下载完整总谱</button>
                     </div>
                 </article>
                 <div class="resource-list">
-                    <button type="button" data-protected-file="lead-sheet" data-download-label="Lead Sheet / 主旋律谱"><span>Locked PDF</span> Lead Sheet / 主旋律谱</button>
-                    <button type="button" data-protected-file="vocal-score" data-download-label="Vocal Score / 人声谱"><span>Locked PDF</span> Vocal Score / 人声谱</button>
+                    <button type="button" data-protected-file="lead-sheet" data-download-label="Lead Sheet / 主旋律谱"><span data-snow-en="Locked PDF">加密 PDF</span> Lead Sheet / 主旋律谱</button>
+                    <button type="button" data-protected-file="vocal-score" data-download-label="Vocal Score / 人声谱"><span data-snow-en="Locked PDF">加密 PDF</span> Vocal Score / 人声谱</button>
                     <a href="/assets/snow-white/snow-white-lyrics.pdf" target="_blank" rel="noopener noreferrer"><span>PDF</span> Lyrics / 歌词</a>
                     <a href="/assets/snow-white/snow-white-credits.pdf" target="_blank" rel="noopener noreferrer"><span>PDF</span> Credit List / 制作名单</a>
-                    <button type="button" data-protected-file="charts" data-download-label="Charts / 分谱图"><span>Locked PDF</span> Charts / 分谱图</button>
+                    <button type="button" data-protected-file="charts" data-download-label="Charts / 分谱图"><span data-snow-en="Locked PDF">加密 PDF</span> Charts / 分谱图</button>
                     <a href="/assets/snow-white/snow-white-production-notes.pdf" target="_blank" rel="noopener noreferrer"><span>PDF</span> Production Notes / 制作笔记</a>
-                    <button type="button" data-protected-file="piano-arrangement" data-download-label="Piano Arrangement / 钢琴编配"><span>Locked PDF</span> Piano Arrangement / 钢琴编配</button>
+                    <button type="button" data-protected-file="piano-arrangement" data-download-label="Piano Arrangement / 钢琴编配"><span data-snow-en="Locked PDF">加密 PDF</span> Piano Arrangement / 钢琴编配</button>
                     <a href="/assets/snow-white/snow-white-budget.xlsx"><span>XLSX</span> Budget / 预算</a>
+                    <a href="https://www.bilibili.com/video/BV1wdpc6PExW/" target="_blank" rel="noopener noreferrer"><span>Bilibili</span> 官方 MV / Official MV</a>
                     <a href="https://space.bilibili.com/320595677/lists/8064931?type=season" target="_blank" rel="noopener noreferrer"><span>Bilibili</span> B站合集 / Season</a>
                 </div>
             </div>
@@ -442,13 +493,13 @@
     <div class="snow-download-modal" id="snow-download-modal" hidden>
         <div class="snow-download-backdrop" data-snow-download-close></div>
         <form class="snow-download-dialog" id="snow-download-form" aria-labelledby="snow-download-title">
-            <button class="snow-download-close" type="button" data-snow-download-close aria-label="Close password dialog">×</button>
-            <p class="snow-kicker">密码下载 / Protected download</p>
-            <h2 id="snow-download-title">输入访问密码 / Enter access code</h2>
-            <p class="snow-download-target" id="snow-download-target">Full Score / 全谱</p>
-            <label for="snow-download-password">访问密码 / Access code</label>
+            <button class="snow-download-close" type="button" data-snow-download-close data-snow-label="Close password dialog" aria-label="关闭密码对话框">×</button>
+            <p class="snow-kicker" data-snow-en="Protected download">密码下载</p>
+            <h2 id="snow-download-title" data-snow-en="Enter access code">输入访问密码</h2>
+            <p class="snow-download-target" id="snow-download-target"></p>
+            <label for="snow-download-password" data-snow-en="Access code">访问密码</label>
             <input id="snow-download-password" name="password" type="password" autocomplete="current-password" required>
-            <button class="snow-download-submit" type="submit">下载 / Download</button>
+            <button class="snow-download-submit" type="submit" data-snow-en="Download">下载</button>
             <p class="snow-download-status" id="snow-download-status" role="alert"></p>
         </form>
     </div>
@@ -457,13 +508,13 @@
         <div class="container">
             <p>&copy; Zi Yin / 银子</p>
             <div class="footer-links">
-                <a href="/">首页 / Homepage</a>
-                <a href="https://thisisyz.com/works/snow-white">thisisyz.com/snow-white</a>
+                <a href="/" data-snow-en="Homepage">首页</a>
+                <a href="https://thisisyz.com/works/snow-white">thisisyz.com/works/snow-white</a>
                 <a href="mailto:silver.ziyin@gmail.com">silver.ziyin@gmail.com</a>
             </div>
         </div>
     </footer>
 <script src="/script.js?v=20260720-language-availability1" defer></script>
-    <script src="/snow-white.js?v=20260722-public-copy1" defer></script>
+    <script src="/snow-white.js?v=20261220-sleeves" defer></script>
 </body>
 </html>

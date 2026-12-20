@@ -19,11 +19,11 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicRecording","name":"美好的回忆","alternateName":"Beautiful Memories","byArtist":{"@type":"Person","name":"银子","alternateName":"Zi Yin"},"url":"https://thisisyz.com/works/beautiful-memory","duration":"PT3M48S","inLanguage":"zh-CN","video":{"@type":"VideoObject","name":"Beautiful Memories / 美好的回忆","thumbnailUrl":"https://thisisyz.com/assets/beautiful-memory/song-0c2155943472/animation/share.jpg","uploadDate":"2026-12-20T22:38:51+08:00","duration":"PT3M48S","embedUrl":"https://player.bilibili.com/player.html?bvid=BV1PfUszSE5n","url":"https://www.bilibili.com/video/BV1PfUszSE5n/"}}</script>
   <link rel="preload" as="image" href="/assets/beautiful-memory/song-0c2155943472/animation/poster.webp" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" href="/styles.css?v=20260715-one-person">
-  <link rel="stylesheet" href="/snow-white.css?v=20261028-mv">
+  <link rel="stylesheet" href="/snow-white.css?v=20261220-sleeves1">
   <link rel="stylesheet" href="/mirror.css?v=20260715-one-person">
   <link rel="stylesheet" href="/assets/beautiful-memory/song-0c2155943472/beautiful-memory.css?v=4ca99ec9abc3">
     <link rel="stylesheet" href="/site-nav.css?v=20260721-project-categories2">
-    <script src="/site-nav.js?v=20260721-project-categories2" defer></script>
+    <script src="/site-nav.js?v=20260721-project-categories2&amp;music=20261220" defer></script>
 </head>
 <body class="snow-white-page mirror-page memory-page" id="top">
     <nav class="navbar site-global-nav" aria-label="主导航">
@@ -61,34 +61,35 @@
   <symbol id="triangle" viewBox="0 0 24 24"><path d="M6 3.85a1 1 0 0 1 1.53-.85l13 8.15a1 1 0 0 1 0 1.7l-13 8.16A1 1 0 0 1 6 20.16Z" fill="currentColor"/></symbol>
   <symbol id="stop" viewBox="0 0 24 24"><path d="M6 4h4v16H6zm8 0h4v16h-4z" fill="currentColor"/></symbol>
 </svg>
-<main>
-  <section class="snow-hero mirror-hero memory-hero" aria-labelledby="song">
-    <div class="snow-hero-shell mirror-hero-shell">
-      <div class="snow-hero-copy">
-        <p class="snow-kicker">Berklee home recording / 伯克利录音课作品</p>
-        <h1 id="song">Beautiful Memories / <span>美好的回忆</span></h1>
-        <p class="snow-subtitle">
-          <span lang="zh-CN">六年级那年，我在长沙写下这首歌。二十年后，终于录完了。</span>
-          <span lang="en">I wrote this song in sixth grade in Changsha. Twenty years later, I sat down at the piano again and finished the recording.</span>
-        </p>
-        <div class="snow-hero-cta" aria-label="Song">
-          <a class="snow-cta-primary" href="#mv">观看 MV / Watch MV</a>
-          <a href="#listen">试听 / Listen</a>
-          <a href="#journey">制作手记 / Studio</a>
-          <a href="#lyrics">完整歌词 / Lyrics</a>
+<main data-record="beautiful-memory">
+  <section id="mv" class="edition-hero" aria-labelledby="song">
+      <div class="edition-screen">
+        <button class="edition-poster" type="button">
+          <img fetchpriority="high" src="/assets/beautiful-memory/song-0c2155943472/animation/poster.webp" alt="" width="960" height="540">
+          <svg aria-hidden="true" viewBox="0 0 52 52"><circle cx="26" cy="26" r="26" fill="#fffdf3" fill-opacity=".94"/><path d="M21 16 37 26 21 36Z" fill="#1f2024"/></svg>
+          <span><span lang="zh-CN">播放</span><span lang="en">Play</span> <span lang="zh-CN">动画 MV</span><span lang="en">Animated MV</span> · 3:48</span>
+        </button>
+        <div id="bilibili" class="snow-mv-frame" hidden>
+      <iframe src="https://player.bilibili.com/player.html?isOutside=true&amp;bvid=BV1PfUszSE5n&amp;p=1&amp;autoplay=0&amp;high_quality=1&amp;danmaku=0" title="Beautiful Memories / 美好的回忆 — Bilibili" allowfullscreen="true" scrolling="no" frameborder="no" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-presentation" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen; autoplay; encrypted-media; picture-in-picture" loading="lazy"></iframe>
+      <button type="button" id="return-mv" hidden><span data-t="returnMV">回到 B 站 MV</span></button>
+    </div>
+      </div>
+      <div class="edition-copy">
+        <h1 id="song"><span class="edition-en">Beautiful Memories</span> <span class="edition-zh">美好的回忆</span></h1>
+        <p><span lang="zh-CN">六年级那年，我在长沙写下这首歌。二十年后，终于录完了。</span><span lang="en">I wrote this song in sixth grade in Changsha. Twenty years later, I finally finished recording it.</span></p>
+        <div class="edition-modes">
+          <button type="button" data-film aria-pressed="true"><span lang="zh-CN">观看 MV</span><span lang="en">Watch MV</span> · 3:48</button>
+          <button type="button" id="only-audio" aria-pressed="false" aria-controls="listen"><span lang="zh-CN">只听母带</span><span lang="en">Audio only</span></button>
         </div>
-        <div class="snow-meta-grid mirror-meta-grid">
-          <div><span>Artist / 演唱</span><strong>银子 Zi Yin</strong></div>
-          <div><span>Music &amp; lyrics / 词曲</span><strong>银子 Zi Yin</strong></div>
-          <div><span>Hometown / 家乡</span><strong>长沙 Changsha</strong></div>
+        <div class="edition-files">
+          <a id="bililink" href="https://www.bilibili.com/video/BV1PfUszSE5n/" target="_blank" rel="noopener noreferrer"><span lang="zh-CN">在 B 站观看</span><span lang="en">Watch on Bilibili</span> ↗</a>
         </div>
         <div class="snow-audio-panel" id="listen" aria-label="Beautiful Memories / 美好的回忆">
           <div class="snow-audio-header">
-            <div><span>Final master / 最终母带</span><strong>3:48</strong></div>
+            <div><span><span lang="zh-CN">最终母带</span><span lang="en">Final master</span></span><strong>3:48</strong></div>
             <div class="snow-audio-actions">
               <button class="play" id="play" aria-controls="master" type="button"><svg aria-hidden="true"><use href="#triangle"/></svg><span>播放母带</span></button>
               <a download="Beautiful-Memories-Zi-Yin.mp3" id="get" href="/assets/beautiful-memory/song-0c2155943472/beautiful-memory-master-256.mp3" data-label="getAudio">MP3</a>
-              <a href="#mv">MV</a>
             </div>
           </div>
           <audio controls id="master" preload="none" src="/assets/beautiful-memory/song-0c2155943472/beautiful-memory-master-256.mp3"></audio>
@@ -99,33 +100,48 @@
           </div>
         </div>
       </div>
-      <div class="snow-hero-art mirror-hero-art" aria-hidden="true">
-        <figure class="hero-cover-card hero-cover-main"><img src="/assets/beautiful-memory/song-0c2155943472/animation/poster.webp" width="1920" height="1080" fetchpriority="high" alt=""></figure>
-        <figure class="hero-cover-card hero-cover-side hero-cover-side-b"><img src="/assets/beautiful-memory/song-0c2155943472/animation/theatre.jpg" width="1920" height="1080" alt=""></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="mv" class="snow-section snow-mv" aria-labelledby="mv-title">
-    <div class="snow-section-header">
-      <p class="snow-kicker">官方 MV / Official MV</p>
+    </section>
+    <nav class="edition-tabs" aria-label="歌曲章节">
+      <a href="#highlights"><span lang="zh-CN">精选</span><span lang="en">Highlights</span></a>
+      <a href="#lyrics"><span lang="zh-CN">歌词</span><span lang="en">Lyrics</span></a>
+      <a href="#story" data-notes><span lang="zh-CN">幕后</span><span lang="en">Studio</span></a>
+      <a href="#credits"><span lang="zh-CN">署名</span><span lang="en">Credits</span></a>
+    </nav>
+    <nav class="edition-index" aria-label="幕后章节"><a href="#story"><span lang="zh-CN">创作故事</span><span lang="en">Story</span></a><a href="#journey"><span lang="zh-CN">十二周录音</span><span lang="en">Twelve takes</span></a><a href="#release"><span lang="zh-CN">作品小记</span><span lang="en">Liner notes</span></a></nav>
+    <section id="highlights" aria-live="polite">
+        <article class="edition-slide">
+          <img src="/assets/beautiful-memory/song-0c2155943472/animation/theatre.jpg" alt="" loading="lazy">
+          <div><small><span lang="zh-CN">童年往事</span><span lang="en">Childhood</span>　01 / 02</small>
+            <h2><span lang="zh-CN">那溜走的童年呢？</span><span lang="en">Where did childhood go?</span></h2><p><span lang="zh-CN">溜溜球甩出去，还会回到手里。这次回来的是这首歌。</span><span lang="en">A yo-yo comes back to your hand. This time, what came back was a song.</span></p>
+            <a href="#story"><span lang="zh-CN">创作故事</span><span lang="en">Story</span> →</a>
+          </div>
+        </article>
+        <article class="edition-slide" hidden>
+          <img src="/assets/beautiful-memory/song-0c2155943472/animation/poster.webp" alt="" loading="lazy">
+          <div><small><span lang="zh-CN">童年往事</span><span lang="en">Childhood</span>　02 / 02</small>
+            <h2><span lang="zh-CN">从手机录音到母带</span><span lang="en">From a phone to the final master</span></h2><p><span lang="zh-CN">十二周，十二个版本。换一版，听听同一句旋律怎么变了。</span><span lang="en">Twelve weeks, twelve versions. Switch between takes and hear how the same line changed.</span></p>
+            <a href="#journey"><span lang="zh-CN">十二周录音</span><span lang="en">Twelve takes</span> →</a>
+          </div>
+        </article>
+        <div class="edition-turn">
+          <button type="button" data-step="-1" aria-label="上一幅">←</button><button type="button" data-step="1" aria-label="下一幅">→</button>
+        </div>
+    </section>
+    <section id="release" class="snow-section edition-release">
+        <div class="snow-section-header">
       <h2 id="mv-title" data-t="mvTitle">长到忘了会，长大。</h2>
       <p class="section-lede" data-t="mvNote">妈妈发来的老照片里，我坐在钢琴前，回头看着镜头。动画里，我还靠在沙发上打拍子，手一落下，就弹起了琴。</p>
-    </div>
-    <div id="bilibili" class="snow-mv-frame">
-      <iframe src="https://player.bilibili.com/player.html?isOutside=true&amp;bvid=BV1PfUszSE5n&amp;p=1&amp;autoplay=0&amp;high_quality=1&amp;danmaku=0" title="Beautiful Memories / 美好的回忆 — Bilibili" allowfullscreen="true" scrolling="no" frameborder="no" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-presentation" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen; autoplay; encrypted-media; picture-in-picture" loading="lazy"></iframe>
-      <button type="button" id="return-mv" hidden><span data-t="returnMV">回到 B 站 MV</span></button>
-    </div>
-    <div class="snow-mv-actions" id="filmLinks">
-      <span class="snow-mv-meta" data-t="edition">03:48 · 歌词动画 · 2026-12-20</span>
-      <a id="bililink" href="https://www.bilibili.com/video/BV1PfUszSE5n/" target="_blank" rel="noopener noreferrer">在 B 站观看 / Watch on Bilibili</a>
-      <a id="only-audio" href="#listen">只听母带 / Audio only</a>
-    </div>
-  </section>
+    </div><span class="snow-mv-meta" data-t="edition">03:48 · 歌词动画 · 2026-12-20</span><p class="snow-subtitle">
+          <span lang="zh-CN">六年级那年，我在长沙写下这首歌。二十年后，终于录完了。</span>
+          <span lang="en">I wrote this song in sixth grade in Changsha. Twenty years later, I sat down at the piano again and finished the recording.</span>
+        </p><p><span lang="zh-CN">女生和声：张园</span><span lang="en">Female backing vocals: Zhang Yuan</span></p>
+    </section>
+
+
 
   <section id="story" class="snow-section snow-story mirror-story" aria-labelledby="story-title">
     <div class="story-copy">
-      <p class="snow-kicker">写歌的那年 / The story</p>
+      <p class="snow-kicker"><span lang="zh-CN">写歌的那年</span><span lang="en">The story</span></p>
       <h2 id="story-title" data-t="storyTitle">那溜走的童年呢？</h2>
       <p data-t="storyP1">在长沙读六年级时，我写下了这首歌的词和旋律。那时候还没毕业，却第一次明白了什么叫作「过去」。</p>
       <p data-t="storyP2">很多年后，在伯克利的一门家庭录音课上，我又坐到钢琴前。先拿手机录了一遍弹唱，再用十二周把它做完。</p>
@@ -136,7 +152,7 @@
 
   <section id="journey" class="snow-section snow-visuals mirror-visuals" aria-labelledby="studio-title">
     <div class="snow-section-header">
-      <p class="snow-kicker">制作手记 / Studio notes</p>
+      <p class="snow-kicker"><span lang="zh-CN">制作手记</span><span lang="en">Studio notes</span></p>
       <h2 id="studio-title" data-t="journeyTitle">从手机录音到母带</h2>
       <p class="section-lede" data-t="journeyHint">第 6 至 12 版已对齐音量，切换时可以接着听同一句。</p>
     </div>
@@ -159,7 +175,7 @@
 
   <section id="lyrics" class="snow-section snow-lyrics mirror-lyrics" aria-labelledby="lyrics-title">
     <div class="snow-section-header">
-      <p class="snow-kicker">歌词 / Lyrics</p>
+      <p class="snow-kicker"><span lang="zh-CN">歌词</span><span lang="en">Lyrics</span></p>
       <h2 id="lyrics-title">Beautiful Memories / 美好的回忆</h2>
     </div>
     <div class="verse-grid" id="verses" aria-label="歌词，点击可试听" data-label="verses"><article class="stanza"><h3 data-t="part1">第一段</h3><button class="line" data-ids="0,1" data-row="0,0"><span>小学六年的日子，像缥缈在云里</span></button>
@@ -191,25 +207,25 @@
 
   <section id="credits" class="snow-section snow-credits mirror-credits" aria-labelledby="credits-title">
     <div class="snow-section-header">
-      <p class="snow-kicker">制作名单 / Credits</p>
+      <p class="snow-kicker"><span lang="zh-CN">制作名单</span><span lang="en">Credits</span></p>
       <h2 id="credits-title" data-t="creditsTitle">一起完成这首歌的人</h2>
     </div>
     <div class="credits-layout">
       <div class="credits-card">
-        <h3>创作 / Songwriting</h3>
-        <dl><div><dt>Music / 作曲</dt><dd>银子 Zi Yin</dd></div>
-            <div><dt>Lyrics / 作词</dt><dd>银子 Zi Yin</dd></div></dl>
+        <h3><span lang="zh-CN">创作</span><span lang="en">Songwriting</span></h3>
+        <dl><div><dt><span lang="zh-CN">作曲</span><span lang="en">Music</span></dt><dd>银子 Zi Yin</dd></div>
+            <div><dt><span lang="zh-CN">作词</span><span lang="en">Lyrics</span></dt><dd>银子 Zi Yin</dd></div></dl>
       </div>
       <div class="credits-card">
-        <h3>演奏与演唱 / Performance</h3>
-        <dl><div><dt>Vocal / 演唱</dt><dd>银子 Zi Yin</dd></div>
-            <div><dt>Piano / 钢琴</dt><dd>银子 Zi Yin</dd></div></dl>
+        <h3><span lang="zh-CN">演奏与演唱</span><span lang="en">Performance</span></h3>
+        <dl><div><dt><span lang="zh-CN">演唱</span><span lang="en">Vocal</span></dt><dd>银子 Zi Yin</dd></div>
+            <div><dt><span lang="zh-CN">钢琴</span><span lang="en">Piano</span></dt><dd>银子 Zi Yin</dd></div></dl>
         <small data-t="backing">女生和声：张园</small>
       </div>
       <div class="credits-card">
-        <h3>制作 / Production</h3>
-        <dl><div><dt>Producer / 制作人</dt><dd>银子 Zi Yin</dd></div>
-            <div><dt>Duration / 时长</dt><dd>3:48</dd></div></dl>
+        <h3><span lang="zh-CN">制作</span><span lang="en">Production</span></h3>
+        <dl><div><dt><span lang="zh-CN">制作人</span><span lang="en">Producer</span></dt><dd>银子 Zi Yin</dd></div>
+            <div><dt><span lang="zh-CN">时长</span><span lang="en">Duration</span></dt><dd>3:48</dd></div></dl>
       </div>
     </div>
   </section>
@@ -218,9 +234,9 @@
 <footer class="footer snow-footer mirror-footer">
   <div class="container">
     <p>&copy; Zi Yin / 银子</p>
-    <div class="footer-links"><a href="/">首页 / Homepage</a><a href="/works">作品 / Works</a></div>
+    <div class="footer-links"><a href="/"><span lang="zh-CN">首页</span><span lang="en">Homepage</span></a><a href="/works"><span lang="zh-CN">作品</span><span lang="en">Works</span></a></div>
   </div>
 </footer>
-<script src="/assets/beautiful-memory/song-0c2155943472/beautiful-memory.js?v=085fb68514e8" defer></script>
+<script src="/assets/beautiful-memory/song-0c2155943472/beautiful-memory.js?v=20261220-record" defer></script>
 </body>
 </html>

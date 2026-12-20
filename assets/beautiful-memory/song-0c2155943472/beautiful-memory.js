@@ -37,6 +37,7 @@ function setTitle(btn,key,active){
 // Only one soundtrack. Removing the cross-origin frame stops it even in browsers
 // that block script access. A language change must never reload a playing MV.
 function syncFrame(){
+ if(document.querySelector('main[data-record]'))return; // Record navigation owns the embedded MV.
  const audioOnly=players.some(p=>!p.paused);
  if(audioOnly)frame.remove();
  else if(!frame.isConnected)$('bilibili').prepend(frame);
@@ -145,7 +146,7 @@ function hookPlayers(){
  $('return-mv').onclick=()=>{returnToMV();frame.focus({preventScroll:true})};
  $('only-audio').onclick=()=>play(master);
  for(const a of all('a[href="#mv"]'))a.onclick=returnToMV;
- $('bililink').onclick=()=>{returnToMV();frame.src=frame.src};
+ if(!document.querySelector('main[data-record]'))$('bililink').onclick=()=>{returnToMV();frame.src=frame.src};
  $('play').onclick=()=>toggle(master);$('playTake').onclick=()=>toggle(take);
  $('seek').oninput=e=>seekTo(master,e.target.value);
  $('seekTake').oninput=e=>seekTo(take,e.target.value);

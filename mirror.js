@@ -1,91 +1,41 @@
-const mirrorNavCopy = {
-    zh: {
-        'nav.home': '首页',
-        'nav.yearReview': '年度总结',
-        'nav.works': '作品',
-        'nav.contact': '联系',
-        'nav.more': '更多',
-        'nav.projects': '项目',
-        'nav.engineering': '工程 / GitHub',
-        'nav.timeline': '时间线',
-        'nav.resume': '简历',
-        'nav.finance': '财务仪表盘',
-        'nav.interests': '兴趣爱好',
-        'nav.highlights': '主要亮点'
-    },
-    en: {
-        'nav.home': 'Home',
-        'nav.yearReview': 'Year Review',
-        'nav.works': 'Works',
-        'nav.contact': 'Contact',
-        'nav.more': 'More',
-        'nav.projects': 'Projects',
-        'nav.engineering': 'Engineering / GitHub',
-        'nav.timeline': 'Timeline',
-        'nav.resume': 'Resume',
-        'nav.finance': 'Finance Dashboard',
-        'nav.interests': 'Interests',
-        'nav.highlights': 'Highlights'
-    }
-};
-
-function getMirrorLanguage() {
-    if (window.ziPageSupportsEnglish === false) return 'zh';
-    return localStorage.getItem('language') === 'en' ? 'en' : 'zh';
-}
-
-function applyMirrorLanguage() {
-    const lang = getMirrorLanguage();
-    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-
-    document.querySelectorAll('[data-i18n]').forEach((element) => {
-        const key = element.getAttribute('data-i18n');
-        const value = mirrorNavCopy[lang][key];
-        if (value) {
-            element.textContent = value;
-        }
-    });
-
-    document.querySelectorAll('.lang-btn, .lang-btn-mobile').forEach((button) => {
-        const isActive = button.id.includes(lang);
-        button.classList.toggle('active', isActive);
-        button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-    });
-}
-
+// Translate leaves in place. Keep audio, video, and the Bilibili frame mounted.
 function initMirrorLanguage() {
-    applyMirrorLanguage();
-    window.addEventListener('site-language-change', applyMirrorLanguage);
+    const copy = [...document.querySelectorAll('[data-mirror-en]')].map(node =>
+        ({ node, zh: node.textContent, en: node.dataset.mirrorEn })
+    );
 
-    document.addEventListener('click', (event) => {
-        const button = event.target.closest('#lang-zh, #lang-en, #lang-zh-mobile, #lang-en-mobile, .lang-btn, .lang-btn-mobile');
-        if (!button) return;
-
-        const text = button.textContent.trim().toLowerCase();
-        const lang = button.id.includes('en') || text === 'english' ? 'en' : 'zh';
-        event.preventDefault();
-        event.stopPropagation();
-        localStorage.setItem('language', lang);
-        applyMirrorLanguage();
-        window.dispatchEvent(new CustomEvent('site-language-change', { detail: { language: lang } }));
+    // Credit roles in the original release use a consistent “English / 中文” format.
+    document.querySelectorAll('.participant-card > span, .mirror-credits dt, .mirror-credits .musician-list span').forEach(node => {
+        const [en, zh] = node.textContent.split(' / ');
+        if (zh) copy.push({ node, zh, en });
     });
-}
 
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initMirrorLanguage);
-} else {
-    initMirrorLanguage();
-}
+    const labels = [...document.querySelectorAll('[data-mirror-zh-label]')].map(node => {
+        const attr = node.hasAttribute('alt') ? 'alt' : 'aria-label';
+        return { node, attr, zh: node.dataset.mirrorZhLabel, en: node.getAttribute(attr) };
+    });
 
-window.addEventListener('load', () => {
-    if (!window.location.hash) return;
-    window.setTimeout(() => {
-        const target = document.querySelector(window.location.hash);
-        if (target) {
-            target.scrollIntoView({ block: 'start' });
+    function translate(preference) {
+        const lang = window.ziPageSupportsEnglish === false || preference !== 'en' ? 'zh' : 'en';
+        const locale = lang === 'zh' ? 'zh-CN' : 'en';
+        if (document.documentElement.lang !== locale) document.documentElement.lang = locale;
+        for (const item of copy) {
+            if (item.node.textContent !== item[lang]) item.node.textContent = item[lang];
         }
-    }, 120);
-});
+        for (const item of labels) {
+            if (item.node.getAttribute(item.attr) !== item[lang]) item.node.setAttribute(item.attr, item[lang]);
+        }
+    }
+
+    translate(localStorage.getItem('language'));
+    // The global nav also supports changing the root language directly.
+    new MutationObserver(() => translate(document.documentElement.lang)).observe(document.documentElement, {
+        attributes: true, attributeFilter: ['lang']
+    });
+    window.addEventListener('recordlanguage', event => translate(event.detail));
+    window.addEventListener('site-language-change', event => translate(event.detail?.language || localStorage.getItem('language')));
+}
+initMirrorLanguage();
 
 const mirrorAudio = document.getElementById('mirror-audio-player');
 const mirrorCanvas = document.getElementById('mirror-visualizer');

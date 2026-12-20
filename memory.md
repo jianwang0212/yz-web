@@ -167,3 +167,8 @@
 
 ## 2026-11-18 — Monitoring subject uses alert reason
 - User replaced numeric red/yellow summary in subject with direct alarm text, e.g.服务器 日监控 · Futu 内存过高. Apply dynamically, not a hard-coded Futu message. Update both source preview renderer and mail-relay renderer; body/receipt/date-level once-only policy remain unchanged.
+
+## 2026-12-20 — Four record editions
+- The public Snow White and One Person pages already had studio films missing from the repository. Reconciled their published IDs and master players before the redesign. Preserved Beautiful Memories BV1PfUszSE5n and backing-vocal credit.
+- The One Person page sets a root base URL. Chapter history must resolve against location.href, not document.baseURI. Use native link cards on the homepage; keep separate links on /works.
+- A hidden cross-origin iframe can keep playing. Detach it for audio playback and keep its node mounted across language changes while watching. Check both modal score protection and language changes while audio advances.

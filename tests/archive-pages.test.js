@@ -26,16 +26,16 @@ test('Beautiful Memories uses the music archive layout and the published Bilibil
     expectIncludes(page, folder + 'animation/poster.webp');
     expectIncludes(page, 'Beautiful Memories / 美好的回忆');
   }
-  expectIncludes(indexHtml, 'href="/works/beautiful-memory" class="home-snow-primary" data-i18n="homeMusic.open">打开作品页 / Open</a>');
+  expectIncludes(indexHtml, 'class="sleeve" href="/works/beautiful-memory"');
   expectIncludes(worksHtml, 'href="/works/beautiful-memory">打开作品页 / Open archive</a>');
   for (const id of ['listen', 'journey']) expectIncludes(worksHtml, 'href="/works/beautiful-memory#' + id + '"');
   for (const id of ['lang-zh', 'lang-en', 'mv', 'listen', 'lyrics', 'journey', 'story', 'credits']) {
     expectIncludes(song, 'id="' + id + '"');
   }
-  for (const cls of ['site-global-nav', 'snow-hero-shell', 'snow-hero-cta', 'snow-meta-grid', 'snow-audio-panel', 'snow-mv-frame', 'snow-mv-actions']) {
+  for (const cls of ['site-global-nav', 'edition-hero', 'edition-tabs', 'edition-index', 'snow-audio-panel', 'snow-mv-frame', 'edition-files']) {
     expectIncludes(song, cls);
   }
-  assert.match(song, /<h1[^>]*>Beautiful Memories \/ <span>美好的回忆<\/span><\/h1>/);
+  expectIncludes(song, '<span class="edition-en">Beautiful Memories</span> <span class="edition-zh">美好的回忆</span>');
   const embeds = [...song.matchAll(/<iframe[^>]+src="([^"]+)"/g)];
   assert.equal(embeds.length, 1);
   const mv = new URL(embeds[0][1].replaceAll('&amp;', '&'));
@@ -259,4 +259,27 @@ test('2025 public review keeps the feedback form and excludes private finance da
   expectIncludes(yearReviewHtml, "fetch('/api/submit-feedback'");
   assert.doesNotMatch(yearReviewHtml, /id="financial-content"|financial-authenticated|incomePieChart|expensePieChart/);
   assert.doesNotMatch(localized, /yearReview\.financial\.(?:salaryNote|assetScale|incomeDetails|expenseDetails|income2025|total2025)/);
+});
+
+test('all four record editions expose their original films, audio and deep-link chapters', () => {
+  const nav = readFileSync(new URL('../site-nav.js', import.meta.url), 'utf8');
+  for (const [slug, film, audio] of [
+    ['beautiful-memory', 'BV1PfUszSE5n', 'listen'],
+    ['one-person', 'BV1Jas967E8c', 'one-person-audio'],
+    ['snow-white', 'BV1wdpc6PExW', 'snow-audio'],
+    ['mirror', 'BV1Rtso62EA3', 'mirror-audio'],
+  ]) {
+    const html = readFileSync(new URL('../' + slug + '.html', import.meta.url), 'utf8');
+    expectIncludes(nav, "'/works/" + slug + "'");
+    expectIncludes(html, '<main data-record="' + slug + '">');
+    expectIncludes(html, 'aria-controls="' + audio + '"');
+    expectIncludes(html, 'bvid=' + film);
+    expectIncludes(html, 'https://www.bilibili.com/video/' + film + '/');
+    assert.equal((html.match(/<iframe\b/g) || []).length, 1);
+    const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
+    assert.equal(ids.length, new Set(ids).size, slug);
+    const links = [...html.matchAll(/<a href="(?:\/works\/[a-z-]+)?#([^"]+)"/g)].map(m => m[1]);
+    for (const name of ['highlights', 'lyrics', 'story', 'credits', 'release']) assert.ok(links.includes(name));
+    for (const name of links) assert.ok(ids.includes(name), slug + ' #' + name);
+  }
 });

@@ -23,10 +23,10 @@
     <link rel="image_src" href="https://thisisyz.com/assets/mirror/visuals/mirror-share-card.jpg">
     <link rel="canonical" href="https://thisisyz.com/works/mirror">
     <title>Mirror / 镜子 - 银子 Zi Yin</title>
-    <link rel="preload" as="image" href="/assets/mirror/visuals/mirror-ai-cover.webp" type="image/webp" fetchpriority="high">
-    <link rel="preload" as="image" href="/assets/mirror/visuals/jazz-bar-mirrors-singer.webp" type="image/webp">
+    <link rel="preload" as="image" href="/assets/mirror/visuals/jazz-bar-mirrors-singer.webp" type="image/webp" fetchpriority="high">
+
     <link rel="stylesheet" href="/styles.css?v=20260507-consistent-nav">
-    <link rel="stylesheet" href="/snow-white.css?v=20261007-mv">
+    <link rel="stylesheet" href="/snow-white.css?v=20261220-sleeves1">
     <link rel="stylesheet" href="/mirror.css?v=20260520-musician-swipe">
     <script type="application/ld+json">
     {
@@ -68,7 +68,7 @@
     }
     </script>
     <link rel="stylesheet" href="/site-nav.css?v=20260721-project-categories2">
-    <script src="/site-nav.js?v=20260721-project-categories2" defer></script>
+    <script src="/site-nav.js?v=20260721-project-categories2&amp;music=20261220" defer></script>
 </head>
 <body class="snow-white-page mirror-page">
     <nav class="navbar site-global-nav" aria-label="主导航">
@@ -103,45 +103,32 @@
         </div>
     </nav>
 
-    <main>
-        <section class="snow-hero mirror-hero" aria-labelledby="mirror-title">
-            <div class="snow-hero-shell mirror-hero-shell">
-                <div class="snow-hero-copy">
-                    <p class="snow-kicker">原创音乐作品 / Original music work</p>
-                    <h1 id="mirror-title">Mirror <span>镜子</span></h1>
-                    <p class="snow-subtitle">
-                        <span lang="zh-CN">《镜子》是一首 Jazz ballad 中文原创，编曲以钢琴和人声为中心，bass 与鼓把呼吸推进成缓慢律动，sax 在尾奏留下回忆的余光。</span>
-                        <span lang="zh-CN">不是在想你，是在想你眼里的我。每个人都是一面镜子，而这首歌写的是：透过一个人，突然看见真正属于自己的自己。</span>
-                        <span lang="en">Mirror is a Chinese jazz ballad centered on vocal and piano, with bass and drums turning breath into a slow pulse and sax leaving the afterglow.</span>
-                        <span lang="en">Not missing you, but missing the version of myself reflected in your eyes. This song begins where memory becomes a mirror.</span>
-                    </p>
-
-                    <div class="snow-hero-cta" aria-label="Primary Mirror actions">
-                        <a class="snow-cta-primary" href="#mv">观看 MV / Watch MV</a>
-                        <a href="#mirror-audio">试听 / Listen</a>
-                        <a href="#visuals">动画视觉 / Motion world</a>
-                        <a href="#story">创作动机 / Story</a>
-                    </div>
-
-                    <div class="snow-meta-grid mirror-meta-grid" aria-label="Project metadata / 项目信息">
-                        <div>
-                            <span>Artist / 演唱</span>
-                            <strong>银子 Zi Yin</strong>
-                        </div>
-                        <div>
-                            <span>Composer / 作曲</span>
-                            <strong>银子 Zi Yin</strong>
-                        </div>
-                        <div>
-                            <span>Lyrics / 作词</span>
-                            <strong>银子 Zi Yin</strong>
-                        </div>
-                    </div>
-
-                    <div class="snow-audio-panel" id="mirror-audio" aria-label="Mirror audio player / 镜子播放器">
+    <main data-record="mirror">
+        <section id="mv" class="edition-hero" aria-labelledby="mirror-title">
+      <div class="edition-screen">
+        <button class="edition-poster" type="button">
+          <img fetchpriority="high" src="/assets/mirror/visuals/jazz-bar-mirrors-singer.webp" alt="" width="960" height="540">
+          <svg aria-hidden="true" viewBox="0 0 52 52"><circle cx="26" cy="26" r="26" fill="#fffdf3" fill-opacity=".94"/><path d="M21 16 37 26 21 36Z" fill="#1f2024"/></svg>
+          <span><span lang="zh-CN">播放</span><span lang="en">Play</span> <span lang="zh-CN">录音室版</span><span lang="en">Studio MV</span> · 3:11</span>
+        </button>
+        <div class="snow-mv-frame" hidden>
+                <iframe src="https://player.bilibili.com/player.html?isOutside=true&amp;aid=117521210414366&amp;bvid=BV1Rtso62EA3&amp;cid=43137565976&amp;p=1&amp;autoplay=0&amp;high_quality=1&amp;danmaku=0" title="Mirror 镜子 — Official studio MV (Bilibili)" allowfullscreen="true" scrolling="no" frameborder="no" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-presentation" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen; autoplay; encrypted-media; picture-in-picture" loading="lazy"></iframe>
+            </div>
+      </div>
+      <div class="edition-copy">
+        <h1 id="mirror-title"><span class="edition-en">Mirror</span> <span class="edition-zh">镜子</span></h1>
+        <p><span lang="zh-CN">不是在想你，是在想你眼里的我。</span><span lang="en">It’s not you I miss. It’s who I was in your eyes.</span></p>
+        <div class="edition-modes">
+          <button type="button" data-film aria-pressed="true"><span lang="zh-CN">观看 MV</span><span lang="en">Watch MV</span> · 3:11</button>
+          <button type="button" id="only-audio" aria-pressed="false" aria-controls="mirror-audio"><span lang="zh-CN">只听母带</span><span lang="en">Audio only</span></button>
+        </div>
+        <div class="edition-files">
+          <a id="bililink" href="https://www.bilibili.com/video/BV1Rtso62EA3/" target="_blank" rel="noopener noreferrer"><span lang="zh-CN">在 B 站观看</span><span lang="en">Watch on Bilibili</span> ↗</a>
+        </div>
+        <div class="snow-audio-panel" id="mirror-audio" aria-label="Mirror audio player / 镜子播放器">
                         <div class="snow-audio-header">
                             <div>
-                                <span>Master / 母带</span>
+                                <span><span lang="zh-CN">母带</span><span lang="en">Master</span></span>
                                 <strong>3:10</strong>
                             </div>
                             <div class="snow-audio-actions">
@@ -152,42 +139,62 @@
                         <canvas id="mirror-visualizer" width="960" height="180" aria-hidden="true"></canvas>
                         <audio id="mirror-audio-player" controls preload="metadata" src="/assets/mirror/mirror-ziyin.mp3"></audio>
                     </div>
-                </div>
-
-                <div class="snow-hero-art mirror-hero-art" aria-label="Mirror visual cover system / 镜子视觉系统">
-                    <figure class="hero-cover-card hero-cover-main hero-cover-square mirror-animated-still">
-                        <img src="/assets/mirror/visuals/mirror-ai-cover.webp" width="1800" height="1013" alt="Mirror cover visual with a cracked mirror and blue room" fetchpriority="high" decoding="async">
-                    </figure>
-                    <figure class="hero-cover-card hero-cover-side hero-cover-side-b mirror-video-card">
-                        <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror recording room loop" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
-                            <source data-src="/assets/mirror/video/vocal-piano-loop.mp4" type="video/mp4">
-                        </video>
-                    </figure>
-                </div>
-            </div>
-        </section>
-
-        <section id="mv" class="snow-section snow-mv mirror-mv" aria-labelledby="mv-title">
-            <div class="snow-section-header">
-                <p class="snow-kicker">官方 MV / Official studio MV</p>
+      </div>
+    </section>
+    <nav class="edition-tabs" aria-label="歌曲章节">
+      <a href="#highlights"><span lang="zh-CN">精选</span><span lang="en">Highlights</span></a>
+      <a href="#lyrics"><span lang="zh-CN">歌词</span><span lang="en">Lyrics</span></a>
+      <a href="#story" data-notes><span lang="zh-CN">幕后</span><span lang="en">Studio</span></a>
+      <a href="#credits"><span lang="zh-CN">署名</span><span lang="en">Credits</span></a>
+    </nav>
+    <nav class="edition-index" aria-label="幕后章节"><a href="#story"><span lang="zh-CN">创作故事</span><span lang="en">Story</span></a><a href="#visuals"><span lang="zh-CN">画面</span><span lang="en">Scenes</span></a><a href="#lyric-imagery"><span lang="zh-CN">歌词意象</span><span lang="en">Imagery</span></a><a href="#videos"><span lang="zh-CN">制作视频</span><span lang="en">Making of</span></a><a href="#participants"><span lang="zh-CN">乐手</span><span lang="en">Musicians</span></a><a href="#release"><span lang="zh-CN">作品小记</span><span lang="en">Liner notes</span></a></nav>
+    <section id="highlights" aria-live="polite">
+        <article class="edition-slide">
+          <img src="/assets/mirror/lyric-imagery/a1-reflection-jazz.webp" alt="" loading="lazy">
+          <div><small><span lang="zh-CN">创作动机</span><span lang="en">Behind the song</span>　01 / 02</small>
+            <h2><span lang="zh-CN">我在你眼里，看见我自己</span><span lang="en">I see myself in your eyes</span></h2><p><span lang="zh-CN">有时候，想念一个人，是想再见一面当时的自己。</span><span lang="en">Sometimes missing someone means wanting to see who you used to be.</span></p>
+            <a href="#story"><span lang="zh-CN">创作故事</span><span lang="en">Story</span> →</a>
+          </div>
+        </article>
+        <article class="edition-slide" hidden>
+          <img src="/assets/mirror/people/kevin-yuen-producer.webp" alt="" loading="lazy">
+          <div><small><span lang="zh-CN">创作动机</span><span lang="en">Behind the song</span>　02 / 02</small>
+            <h2><span lang="zh-CN">录音室里的呼吸</span><span lang="en">Inside the studio</span></h2><p><span lang="zh-CN">钢琴和人声在前，贝斯与鼓轻轻往前推。最后一句，留给萨克斯。</span><span lang="en">Piano and voice up front, bass and drums underneath. The saxophone has the last word.</span></p>
+            <a href="#participants"><span lang="zh-CN">乐手</span><span lang="en">Musicians</span> →</a>
+          </div>
+        </article>
+        <div class="edition-turn">
+          <button type="button" data-step="-1" aria-label="上一幅">←</button><button type="button" data-step="1" aria-label="下一幅">→</button>
+        </div>
+    </section>
+    <section id="release" class="snow-section edition-release">
+        <div class="snow-section-header">
                 <h2 id="mv-title">
                     <span lang="zh-CN">我在你眼里，看见我自己。</span>
                     <span lang="en">In your eyes, I see myself.</span>
                 </h2>
                 <p class="section-lede">
-                    <span lang="zh-CN">Berklee Studio A 录音实录：人声和钢琴先把亲密的记忆拉回身体，bass 与鼓把呼吸推成缓慢律动，sax 在尾奏留下余光。</span>
-                    <span lang="en">Recorded live at Berklee Studio A: voice and piano bring a private memory back into the body, bass and drums turn breath into a slow pulse, and sax leaves the afterglow.</span>
+                    <span lang="zh-CN">在 Berklee Studio A 录音。人声和钢琴唤回记忆，贝斯和鼓跟着呼吸慢慢推进，最后一段留给萨克斯。</span>
+                    <span lang="en">Recorded live at Berklee Studio A. Voice and piano bring back a memory. Bass and drums follow the pace of a breath, and the sax has the last word.</span>
                 </p>
-            </div>
-            <div class="snow-mv-frame">
-                <iframe src="https://player.bilibili.com/player.html?isOutside=true&amp;aid=117521210414366&amp;bvid=BV1Rtso62EA3&amp;cid=43137565976&amp;p=1&amp;autoplay=0&amp;high_quality=1&amp;danmaku=0" title="Mirror 镜子 — Official studio MV (Bilibili)" allowfullscreen="true" scrolling="no" frameborder="no" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-presentation" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen; autoplay; encrypted-media; picture-in-picture" loading="lazy"></iframe>
-            </div>
-            <div class="snow-mv-actions" aria-label="MV links">
-                <span class="snow-mv-meta">03:11 · 4K · 2026-10-29 · 剪辑 / Edited by 李卓航</span>
-                <a href="https://www.bilibili.com/video/BV1Rtso62EA3/" target="_blank" rel="noopener noreferrer">在 B 站观看 / Watch on Bilibili</a>
-                <a href="#mirror-audio">只听母带 / Audio only</a>
-            </div>
-        </section>
+            </div><span class="snow-mv-meta" data-mirror-en="03:11 · 4K · 2026-10-29 · Edited by 李卓航">03:11 · 4K · 2026-10-29 · 剪辑：李卓航</span><div class="edition-stills" aria-label="Mirror visual cover system / 镜子视觉系统">
+                    <figure class="edition-photo hero-cover-square mirror-animated-still">
+                        <img src="/assets/mirror/visuals/mirror-ai-cover.webp" width="1800" height="1013" alt="Mirror cover visual with a cracked mirror and blue room" fetchpriority="high" decoding="async">
+                    </figure>
+                    <figure class="edition-photo mirror-video-card">
+                        <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror recording room loop" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                            <source data-src="/assets/mirror/video/vocal-piano-loop.mp4" type="video/mp4">
+                        </video>
+                    </figure>
+                </div><p class="snow-subtitle">
+                        <span lang="zh-CN">《镜子》是一首 Jazz ballad 中文原创，编曲以钢琴和人声为中心，bass 与鼓把呼吸推进成缓慢律动，sax 在尾奏留下回忆的余光。</span>
+                        <span lang="zh-CN">不是在想你，是在想你眼里的我。每个人都是一面镜子，而这首歌写的是：透过一个人，突然看见真正属于自己的自己。</span>
+                        <span lang="en">Mirror is a Chinese jazz ballad centered on vocal and piano, with bass and drums turning breath into a slow pulse and sax leaving the afterglow.</span>
+                        <span lang="en">Not missing you, but missing the version of myself reflected in your eyes. This song begins where memory becomes a mirror.</span>
+                    </p>
+    </section>
+
+
 
         <section id="visuals" class="snow-section snow-visuals mirror-visuals" aria-labelledby="visuals-title">
             <div class="snow-section-header">
@@ -202,43 +209,40 @@
             </div>
 
             <div class="poster-showcase mirror-poster-showcase mirror-animated-still">
-                <img src="/assets/mirror/visuals/jazz-bar-mirrors-singer.webp" width="1600" height="900" alt="AI-generated anime jazz bar singer surrounded by multiple antique mirrors" loading="lazy" decoding="async">
+                <img src="/assets/mirror/visuals/jazz-bar-mirrors-singer.webp" width="1600" height="900" alt="AI-generated anime jazz bar singer surrounded by multiple antique mirrors" data-mirror-zh-label="爵士酒吧的歌手被几面古董镜环绕，AI 绘制" loading="lazy" decoding="async">
                 <div>
-                    <span>Lyric nucleus / 歌词核心</span>
-                    <strong>你是我的镜子，只属于我的镜子。</strong>
-                    <p>梦不是被保存在远处，而是在日常里反复自动播放。</p>
+                    <span data-mirror-en="From the lyrics">歌词选段</span>
+                    <strong data-mirror-en="You are my mirror, the mirror that belongs only to me.">你是我的镜子，只属于我的镜子。</strong>
+                    <p data-mirror-en="A dream keeps replaying in the middle of an ordinary day.">梦不是被保存在远处，而是在日常里反复自动播放。</p>
                 </div>
             </div>
 
-            <div class="visual-feature-grid mirror-motion-grid" aria-label="Mirror animated visual scenes">
+            <div class="visual-feature-grid mirror-motion-grid" aria-label="Mirror animated visual scenes" data-mirror-zh-label="《镜子》动画场景">
                 <figure class="visual-feature-card visual-feature-large mirror-video-card">
-                    <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror studio room animated scene" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                    <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror studio room animated scene" data-mirror-zh-label="录音室动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                         <source data-src="/assets/mirror/video/studio-room-loop.mp4" type="video/mp4">
                     </video>
                     <figcaption>
-                        <span>01 / Recording room</span>
-                        <strong>现实现场，保留梦变成日常的证据。</strong>
-                        <p>The recording room keeps the moment from turning abstract.</p>
+                        <span data-mirror-en="01 / Recording room">01 / 录音房</span>
+                        <strong data-mirror-en="The recording room is where that dream became part of everyday life.">在这间录音房里，梦变成了日常。</strong>
                     </figcaption>
                 </figure>
                 <figure class="visual-feature-card mirror-video-card">
-                    <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror piano hands animated scene" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                    <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror piano hands animated scene" data-mirror-zh-label="钢琴演奏动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                         <source data-src="/assets/mirror/video/piano-hands-loop.mp4" type="video/mp4">
                     </video>
                     <figcaption>
-                        <span>02 / Piano motion</span>
-                        <strong>钢琴像呼吸，把想起变成持续的动作。</strong>
-                        <p>The piano turns involuntary memory into pulse and touch.</p>
+                        <span data-mirror-en="02 / Piano">02 / 钢琴</span>
+                        <strong data-mirror-en="Like a breath, the piano brings the memory back, again and again.">钢琴像呼吸，一遍遍唤起记忆。</strong>
                     </figcaption>
                 </figure>
                 <figure class="visual-feature-card mirror-video-card">
-                    <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror sax animated scene" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                    <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror sax animated scene" data-mirror-zh-label="萨克斯演奏动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                         <source data-src="/assets/mirror/video/sax-loop.mp4" type="video/mp4">
                     </video>
                     <figcaption>
-                        <span>03 / Outro light</span>
-                        <strong>尾奏不解释，只让余光继续存在。</strong>
-                        <p>The outro stays as afterimage instead of explanation.</p>
+                        <span data-mirror-en="03 / Outro">03 / 尾奏</span>
+                        <strong data-mirror-en="The outro leaves an afterimage instead of an explanation.">尾奏不作解释，只留下一点余光。</strong>
                     </figcaption>
                 </figure>
             </div>
@@ -246,50 +250,50 @@
 
         <section id="lyric-imagery" class="snow-section mirror-lyric-imagery" aria-labelledby="lyric-imagery-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">歌词结构 / Lyric structure</p>
-                <h2 id="lyric-imagery-title">歌词结构拆分</h2>
-                <p class="section-lede">A1 看见自己，A2 梦变日常，B 突然闪现，A3 进入呼吸。</p>
+                <p class="snow-kicker" data-mirror-en="Lyric structure">歌词结构</p>
+                <h2 id="lyric-imagery-title" data-mirror-en="Four scenes in the lyrics">歌词结构拆分</h2>
+                <p class="section-lede" data-mirror-en="A1: reflection. A2: a dream becomes routine. B: a sudden flash. A3: a breath.">A1 看见自己，A2 梦变日常，B 突然闪现，A3 进入呼吸。</p>
             </div>
-            <div class="lyric-imagery-grid" aria-label="Mirror lyric imagery set">
+            <div class="lyric-imagery-grid" aria-label="Mirror lyric imagery set" data-mirror-zh-label="《镜子》歌词意象">
                 <figure class="lyric-image-card mirror-animated-still">
-                    <img src="/assets/mirror/lyric-imagery/a1-reflection-jazz.webp" width="1024" height="1024" alt="AI-generated anime jazz bar mirror scene for seeing oneself in another person's eyes" loading="lazy" decoding="async">
+                    <img src="/assets/mirror/lyric-imagery/a1-reflection-jazz.webp" width="1024" height="1024" alt="AI-generated anime jazz bar mirror scene for seeing oneself in another person's eyes" data-mirror-zh-label="歌手透过镜子看见自己，AI 绘制" loading="lazy" decoding="async">
                     <figcaption>
-                        <span>A1 / Reflection</span>
-                        <strong>我在你眼里，看见我自己。</strong>
-                        <p>人物被放进镜面和倒影里，重点不是“对方”，而是被照亮后的自我。</p>
+                        <span data-mirror-en="A1 / Reflection">A1 / 倒影</span>
+                        <strong data-mirror-en="In your eyes, I see myself.">我在你眼里，看见我自己。</strong>
+                        <p data-mirror-en="The mirrors bring the singer’s own face into focus rather than the other person’s.">人物被放进镜面和倒影里，重点不是“对方”，而是被照亮后的自我。</p>
                     </figcaption>
                 </figure>
                 <figure class="lyric-image-card mirror-animated-still">
-                    <img src="/assets/mirror/lyric-imagery/a2-daily-dream-jazz.webp" width="1024" height="1024" alt="AI-generated anime jazz bar scene for dream becoming daily life with piano and bass" loading="lazy" decoding="async">
+                    <img src="/assets/mirror/lyric-imagery/a2-daily-dream-jazz.webp" width="1024" height="1024" alt="AI-generated anime jazz bar scene for dream becoming daily life with piano and bass" data-mirror-zh-label="爵士酒吧里的钢琴和贝斯，AI 绘制" loading="lazy" decoding="async">
                     <figcaption>
-                        <span>A2 / Daily</span>
-                        <strong>那一刻起，梦变成日常。</strong>
-                        <p>钢琴和 bass 被放进现场记忆里，像梦慢慢落到可以反复排练的日常。</p>
+                        <span data-mirror-en="A2 / Everyday life">A2 / 日常</span>
+                        <strong data-mirror-en="From that moment on, a dream became daily life.">那一刻起，梦变成日常。</strong>
+                        <p data-mirror-en="At the piano, with the bass beside it, a dream becomes something we can rehearse every day.">钢琴和贝斯被放进现场记忆里，像梦慢慢落到可以反复排练的日常。</p>
                     </figcaption>
                 </figure>
                 <figure class="lyric-image-card mirror-animated-still">
-                    <img src="/assets/mirror/lyric-imagery/b-unprepared-flash-jazz.webp" width="1024" height="1024" alt="AI-generated anime mirror shard scene for memory appearing without warning" loading="lazy" decoding="async">
+                    <img src="/assets/mirror/lyric-imagery/b-unprepared-flash-jazz.webp" width="1024" height="1024" alt="AI-generated anime mirror shard scene for memory appearing without warning" data-mirror-zh-label="记忆突然闪现的碎镜，AI 绘制" loading="lazy" decoding="async">
                     <figcaption>
-                        <span>B / Flash</span>
-                        <strong>在我没准备的瞬间，没有预告。</strong>
-                        <p>想念像是从暗处自己跳出来一样。</p>
+                        <span data-mirror-en="B / Flash">B / 闪现</span>
+                        <strong data-mirror-en="When I am least prepared, without warning.">在我没准备的瞬间，没有预告。</strong>
+                        <p data-mirror-en="Longing leaps out of the dark.">想念像是从暗处自己跳出来一样。</p>
                     </figcaption>
                 </figure>
                 <figure class="lyric-image-card mirror-animated-still">
-                    <img src="/assets/mirror/lyric-imagery/a3-breath-memory-jazz.webp" width="1024" height="1024" alt="AI-generated anime old soul jazz vocal scene for memory staying inside breath" loading="lazy" decoding="async">
+                    <img src="/assets/mirror/lyric-imagery/a3-breath-memory-jazz.webp" width="1024" height="1024" alt="AI-generated anime old soul jazz vocal scene for memory staying inside breath" data-mirror-zh-label="歌声和呼吸重叠的酒吧，AI 绘制" loading="lazy" decoding="async">
                     <figcaption>
-                        <span>A3 / Breath</span>
-                        <strong>不知不觉，你就在我呼吸里。</strong>
-                        <p>人声和 sax 像两层呼吸叠在一起，回忆不再是事件，而是身体里的持续动作。</p>
+                        <span data-mirror-en="A3 / Breath">A3 / 呼吸</span>
+                        <strong data-mirror-en="Without my noticing, you became part of every breath.">不知不觉，你就在我呼吸里。</strong>
+                        <p data-mirror-en="Voice and sax overlap like two breaths. A memory becomes something the body keeps doing.">人声和萨克斯像两层呼吸叠在一起，回忆不再是事件，而是身体里的持续动作。</p>
                     </figcaption>
                 </figure>
             </div>
         </section>
 
-        <section class="snow-section snow-lyrics mirror-lyrics" aria-labelledby="lyrics-title">
+        <section id="lyrics" class="snow-section snow-lyrics mirror-lyrics" aria-labelledby="lyrics-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">歌词 / Lyrics</p>
-                <h2 id="lyrics-title">中文歌词 / English translation</h2>
+                <p class="snow-kicker" data-mirror-en="Lyrics">歌词</p>
+                <h2 id="lyrics-title" data-mirror-en="English translation">完整歌词</h2>
             </div>
             <div class="lyrics-grid">
                 <article lang="zh-CN">
@@ -317,11 +321,11 @@
 
         <section id="story" class="snow-section snow-story mirror-story" aria-labelledby="story-title">
             <div class="story-copy">
-                <p class="snow-kicker">创作故事 / Song story</p>
-                <h2 id="story-title">从一段聊天开始：我不是在想你，是在想你眼里的我。</h2>
+                <p class="snow-kicker" data-mirror-en="Song story">创作故事</p>
+                <h2 id="story-title" data-mirror-en="It began in conversation: it’s not you I miss. It’s who I was in your eyes.">从一段聊天开始：我不是在想你，是在想你眼里的我。</h2>
                 <p>
                     <span lang="zh-CN">这首歌的起点不是一个宏大的概念，而是一次很私人、很准确的描述：我很少回忆，也很少思念一个人，但最近在半醒、疲惫、发呆的时候，关于意中人的画面会自动播放。</span>
-                    <span lang="en">The song did not begin from a big concept. It began from a precise private sentence: I rarely remember or miss someone, yet recently your images autoplay when I am half-awake, tired, or drifting.</span>
+                    <span lang="en">It started with something I said in a private conversation. I rarely look back or miss anyone. But lately, when I’m half awake, exhausted or lost in thought, I keep seeing the person I love.</span>
                 </p>
                 <p>
                     <span lang="zh-CN">“每个人都是一面镜子”这句话，最后变成整首歌的核心。镜子不是用来证明对方有多完美，而是因为在这面镜子里，我能看见真实的我、属于自己的我、接近天性的我。</span>
@@ -332,102 +336,102 @@
 
         <section id="videos" class="snow-section snow-videos mirror-videos" aria-labelledby="videos-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">视频素材 / Animated footage</p>
-                <h2 id="videos-title">镜子的录音现场 / Making Mirror</h2>
-                <p class="section-lede">地点 / Location: Berklee Studio A<br>日期 / Date: 5.5</p>
+                <p class="snow-kicker" data-mirror-en="Studio animations">录音室动画</p>
+                <h2 id="videos-title" data-mirror-en="Making Mirror">《镜子》的录音现场</h2>
+                <p class="section-lede" data-mirror-en="Berklee Studio A · May 5">Berklee Studio A · 5 月 5 日</p>
             </div>
             <div class="season-layout">
                 <article class="season-feature mirror-video-card">
                     <div class="season-feature-media">
-                        <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror recording room feature loop" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                        <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror recording room feature loop" data-mirror-zh-label="录音室全景动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                             <source data-src="/assets/mirror/video/studio-room-loop.mp4" type="video/mp4">
                         </video>
                         <span class="play-mark" aria-hidden="true"></span>
                     </div>
                     <div class="season-feature-copy">
-                        <span>Studio · animated loop</span>
-                        <strong>从录音房开始，把“梦变成日常”的现场留下来。</strong>
-                        <small>Recording room, piano, voice, cast takes, and the ordinary evidence behind the song.</small>
+                        <span data-mirror-en="Studio · animated loop">录音房 · 循环动画</span>
+                        <strong data-mirror-en="The room where the dream became everyday life.">从录音房开始，把“梦变成日常”的现场留下来。</strong>
+                        <small data-mirror-en="The room, the piano, a voice and the people who made this recording.">录音房、钢琴、人声，还有一起录音的人。</small>
                     </div>
                 </article>
 
                 <div class="episode-grid mirror-episode-grid">
                     <article class="episode-card mirror-video-card">
                         <figure>
-                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror vocal piano coaching loop" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror vocal piano coaching loop" data-mirror-zh-label="人声与钢琴排练动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                                 <source data-src="/assets/mirror/video/vocal-piano-loop.mp4" type="video/mp4">
                             </video>
                             <span class="play-mark" aria-hidden="true"></span>
                             <time>00:08</time>
                         </figure>
-                        <div class="episode-meta"><span>01</span><span>Vocal</span><span>Motion</span></div>
-                        <h3>Vocal / piano coaching</h3>
-                        <p>人声和钢琴先把亲密记忆拉回身体。<br>Voice and piano bring private memory back into the body.</p>
+                        <div class="episode-meta"><span>01</span><span data-mirror-en="Vocal">人声</span><span data-mirror-en="Motion">动画</span></div>
+                        <h3 data-mirror-en="Voice and piano rehearsal">人声与钢琴排练</h3>
+                        <p data-mirror-en="Voice and piano bring back a private memory.">听见人声和钢琴，那段亲密的记忆又回来了。</p>
                     </article>
 
                     <article class="episode-card mirror-video-card">
                         <figure>
-                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror piano hands loop" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror piano hands loop" data-mirror-zh-label="钢琴触键动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                                 <source data-src="/assets/mirror/video/piano-hands-loop.mp4" type="video/mp4">
                             </video>
                             <span class="play-mark" aria-hidden="true"></span>
                             <time>00:08</time>
                         </figure>
-                        <div class="episode-meta"><span>02</span><span>Piano</span><span>Motion</span></div>
-                        <h3>Piano touch</h3>
-                        <p>重复动机像呼吸一样，把“不知不觉”做成推进。<br>Repeated motion turns “without noticing” into forward pulse.</p>
+                        <div class="episode-meta"><span>02</span><span data-mirror-en="Piano">钢琴</span><span data-mirror-en="Motion">动画</span></div>
+                        <h3 data-mirror-en="Piano touch">钢琴触键</h3>
+                        <p data-mirror-en="A recurring piano figure gives the words “without noticing” a pulse.">反复的琴声像呼吸，带着“不知不觉”往前走。</p>
                     </article>
 
                     <article class="episode-card mirror-video-card">
                         <figure>
-                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror sax outro loop" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Mirror sax outro loop" data-mirror-zh-label="萨克斯尾奏动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                                 <source data-src="/assets/mirror/video/sax-loop.mp4" type="video/mp4">
                             </video>
                             <span class="play-mark" aria-hidden="true"></span>
                             <time>00:08</time>
                         </figure>
-                        <div class="episode-meta"><span>03</span><span>Sax</span><span>Motion</span></div>
-                        <h3>Outro solo</h3>
-                        <p>尾奏像镜面上的余光，不回答，只继续闪。<br>The outro behaves like light left on the mirror surface.</p>
+                        <div class="episode-meta"><span>03</span><span data-mirror-en="Sax">萨克斯</span><span data-mirror-en="Motion">动画</span></div>
+                        <h3 data-mirror-en="Outro solo">尾奏独奏</h3>
+                        <p data-mirror-en="The outro behaves like light left on the mirror surface.">尾奏像镜面上的余光，不回答，只继续闪。</p>
                     </article>
 
                     <article class="episode-card mirror-video-card">
                         <figure>
-                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Kevin Yuen producer cast loop" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Kevin Yuen producer cast loop" data-mirror-zh-label="制作人 Kevin Yuen 动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                                 <source data-src="/assets/mirror/video/cast-producer-loop.mp4" type="video/mp4">
                             </video>
                             <span class="play-mark" aria-hidden="true"></span>
                             <time>00:06</time>
                         </figure>
-                        <div class="episode-meta"><span>04</span><span>Producer</span><span>Cast</span></div>
+                        <div class="episode-meta"><span>04</span><span data-mirror-en="Producer">制作人</span><span data-mirror-en="Portrait">人物</span></div>
                         <h3>Kevin Yuen</h3>
-                        <p>制作人的 cast keyframe，和录音棚里的现场语境放在一起。<br>A producer cast fragment placed inside the recording context.</p>
+                        <p data-mirror-en="An animated portrait of the producer in the studio.">把制作人的动画肖像放回录音棚。</p>
                     </article>
 
                     <article class="episode-card mirror-video-card">
                         <figure>
-                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Tong Hu bass cast loop" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Tong Hu bass cast loop" data-mirror-zh-label="贝斯手 Tong Hu 动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                                 <source data-src="/assets/mirror/video/cast-bass-loop.mp4" type="video/mp4">
                             </video>
                             <span class="play-mark" aria-hidden="true"></span>
                             <time>00:06</time>
                         </figure>
-                        <div class="episode-meta"><span>05</span><span>Bass</span><span>Cast</span></div>
+                        <div class="episode-meta"><span>05</span><span data-mirror-en="Bass">贝斯</span><span data-mirror-en="Portrait">人物</span></div>
                         <h3>Tong Hu</h3>
-                        <p>贝斯不是背景信息，它给这首歌的身体重心。<br>Bass gives the song its physical center.</p>
+                        <p data-mirror-en="Bass gives the song its physical center.">贝斯给这首歌一个稳稳的重心。</p>
                     </article>
 
                     <article class="episode-card mirror-video-card">
                         <figure>
-                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Sean Zhou engineer cast loop" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
+                            <video data-mirror-motion muted loop playsinline preload="none" aria-label="Sean Zhou engineer cast loop" data-mirror-zh-label="录音师 Sean Zhou 动画" poster="/assets/mirror/visuals/mirror-ai-cover.webp">
                                 <source data-src="/assets/mirror/video/cast-engineer-loop.mp4" type="video/mp4">
                             </video>
                             <span class="play-mark" aria-hidden="true"></span>
                             <time>00:06</time>
                         </figure>
-                        <div class="episode-meta"><span>06</span><span>Engineer</span><span>Cast</span></div>
+                        <div class="episode-meta"><span>06</span><span data-mirror-en="Engineer">录音师</span><span data-mirror-en="Portrait">人物</span></div>
                         <h3>Sean Zhou</h3>
-                        <p>录音工程把私人动机留成可以反复播放的声音。<br>Engineering turns a private impulse into replayable sound.</p>
+                        <p data-mirror-en="The engineer captured a fleeting feeling in sound.">录音师把一瞬间的心情留在了声音里。</p>
                     </article>
                 </div>
             </div>
@@ -435,92 +439,92 @@
 
         <section id="participants" class="snow-section mirror-participants" aria-labelledby="participants-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">乐手展示 / Musician showcase</p>
-                <h2 id="participants-title">《镜子》的现场乐手与声音角色。</h2>
-                <p class="section-lede">主唱、制作人、钢琴、贝斯、萨克斯、鼓与录音师。每个人都是这首 Jazz ballad 现场声音的一部分。<br>Vocal, producer, piano, bass, sax, drum, and engineer: the people behind the live sound of Mirror.</p>
+                <p class="snow-kicker" data-mirror-en="Session lineup">录音阵容</p>
+                <h2 id="participants-title" data-mirror-en="The people behind Mirror">《镜子》的现场乐手与声音角色。</h2>
+                <p class="section-lede" data-mirror-en="Singer, producer, pianist, bassist, saxophonist, drummer and engineer: the people behind the live sound of Mirror.">主唱、制作人、钢琴、贝斯、萨克斯、鼓与录音师。每个人都是这首爵士抒情曲现场声音的一部分。</p>
             </div>
-            <div class="participant-grid" aria-label="Mirror musician showcase">
+            <div class="participant-grid" aria-label="Mirror musician showcase" data-mirror-zh-label="录音阵容">
                 <article class="participant-card">
                     <div class="participant-media">
-                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/zi-yin-vocal.webp" aria-label="Zi Yin animated vocal portrait">
+                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/zi-yin-vocal.webp" aria-label="Zi Yin animated vocal portrait" data-mirror-zh-label="主唱银子动画肖像">
                             <source data-src="/assets/mirror/people-motion/zi-yin-vocal.mp4" type="video/mp4">
                         </video>
                     </div>
                     <span>Lead vocal / 主唱</span>
                     <strong>银子 Zi Yin</strong>
-                    <p>歌曲的叙述者，也是“镜子”这条线的声音主体。</p>
+                    <p data-mirror-en="The voice telling the story of the mirror.">歌曲的叙述者，也是“镜子”这条线的声音主体。</p>
                 </article>
                 <article class="participant-card">
                     <div class="participant-media">
-                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/kevin-yuen-producer.webp" aria-label="Kevin Yuen animated producer portrait">
+                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/kevin-yuen-producer.webp" aria-label="Kevin Yuen animated producer portrait" data-mirror-zh-label="制作人 Kevin Yuen 动画肖像">
                             <source data-src="/assets/mirror/people-motion/kevin-yuen-producer.mp4" type="video/mp4">
                         </video>
                     </div>
                     <span>Producer / 制作人</span>
                     <strong>Kevin Yuen</strong>
-                    <p>把写作动机落到可交付制作形态里。</p>
+                    <p data-mirror-en="Shaped the original idea into a finished recording.">把最初的写歌念头，做成一首完整的录音。</p>
                 </article>
                 <article class="participant-card">
                     <div class="participant-media">
-                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/yuheng-zhu-piano.webp" aria-label="Yuheng Zhu animated piano portrait">
+                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/yuheng-zhu-piano.webp" aria-label="Yuheng Zhu animated piano portrait" data-mirror-zh-label="钢琴手 Yuheng Zhu 动画肖像">
                             <source data-src="/assets/mirror/people-motion/yuheng-zhu-piano.mp4" type="video/mp4">
                         </video>
                     </div>
                     <span>Piano / 钢琴</span>
                     <strong>Yuheng Zhu</strong>
-                    <p>钢琴承担呼吸、和声和记忆自动播放的底层动作。</p>
+                    <p data-mirror-en="The piano carries the harmony and the pulse of a memory that keeps returning.">钢琴承担呼吸、和声和记忆自动播放的底层动作。</p>
                 </article>
                 <article class="participant-card">
                     <div class="participant-media">
-                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/tong-hu-bass.webp" aria-label="Tong Hu animated bass portrait">
+                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/tong-hu-bass.webp" aria-label="Tong Hu animated bass portrait" data-mirror-zh-label="贝斯手 Tong Hu 动画肖像">
                             <source data-src="/assets/mirror/people-motion/tong-hu-bass.mp4" type="video/mp4">
                         </video>
                     </div>
                     <span>Bass / 贝斯</span>
                     <strong>Tong Hu</strong>
-                    <p>低频让“梦变成日常”有了可以站住的重量。</p>
+                    <p data-mirror-en="The bass gives the dream a place to land.">低频让“梦变成日常”有了可以站住的重量。</p>
                 </article>
                 <article class="participant-card">
                     <div class="participant-media">
-                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/keye-xin-sax.webp" aria-label="Keye Xin animated sax portrait">
+                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/keye-xin-sax.webp" aria-label="Keye Xin animated sax portrait" data-mirror-zh-label="萨克斯手 Keye Xin 动画肖像">
                             <source data-src="/assets/mirror/people-motion/keye-xin-sax.mp4" type="video/mp4">
                         </video>
                     </div>
                     <span>Sax / 萨克斯</span>
                     <strong>Keye Xin</strong>
-                    <p>尾奏里的余光，给回忆一个不急着结束的出口。</p>
+                    <p data-mirror-en="The sax lets a memory linger long after the last lyric.">尾奏里的余光，给回忆一个不急着结束的出口。</p>
                 </article>
                 <article class="participant-card">
                     <div class="participant-media">
-                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/zhitang-zeng-drum.webp" aria-label="Zhitang Zeng animated drum portrait">
+                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/zhitang-zeng-drum.webp" aria-label="Zhitang Zeng animated drum portrait" data-mirror-zh-label="鼓手 Zhitang Zeng 动画肖像">
                             <source data-src="/assets/mirror/people-motion/zhitang-zeng-drum.mp4" type="video/mp4">
                         </video>
                     </div>
                     <span>Drum / 鼓</span>
                     <strong>Zhitang Zeng</strong>
-                    <p>鼓让“不知不觉”的推进从情绪变成时间。</p>
+                    <p data-mirror-en="The drums give the words “without noticing” a pulse.">鼓让“不知不觉”的推进从情绪变成时间。</p>
                 </article>
                 <article class="participant-card">
                     <div class="participant-media">
-                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/sean-zhou-engineer.webp" aria-label="Sean Zhou animated engineer portrait">
+                        <video data-mirror-motion muted loop playsinline preload="none" poster="/assets/mirror/people/sean-zhou-engineer.webp" aria-label="Sean Zhou animated engineer portrait" data-mirror-zh-label="录音师 Sean Zhou 动画肖像">
                             <source data-src="/assets/mirror/people-motion/sean-zhou-engineer.mp4" type="video/mp4">
                         </video>
                     </div>
                     <span>Engineer / 录音师</span>
                     <strong>Sean Zhou</strong>
-                    <p>把现场表演、房间和声音边界收进同一个版本。</p>
+                    <p data-mirror-en="Captured the sound of the room alongside the live performances.">把现场表演、房间和声音边界收进同一个版本。</p>
                 </article>
             </div>
         </section>
 
         <section id="credits" class="snow-section snow-credits mirror-credits" aria-labelledby="credits-title">
             <div class="snow-section-header">
-                <p class="snow-kicker">制作名单 / Credits</p>
-                <h2 id="credits-title">制作与录音信息 / Production and recording information</h2>
+                <p class="snow-kicker" data-mirror-en="Credits">制作名单</p>
+                <h2 id="credits-title" data-mirror-en="Production and recording">制作与录音信息</h2>
             </div>
             <div class="credits-layout">
                 <div class="credits-card">
-                    <h3>核心信息 / Core</h3>
+                    <h3 data-mirror-en="Song details">歌曲信息</h3>
                     <dl>
                         <div><dt>Song title / 歌名</dt><dd>Mirror / 镜子</dd></div>
                         <div><dt>Artist / 演唱</dt><dd>银子 Zi Yin</dd></div>
@@ -530,7 +534,7 @@
                     </dl>
                 </div>
                 <div class="credits-card credits-card-wide">
-                    <h3>现场角色 / Session roles</h3>
+                    <h3 data-mirror-en="Session roles">录音阵容</h3>
                     <ul class="musician-list">
                         <li><span>Lead vocal / 主唱</span><strong>银子 Zi Yin</strong></li>
                         <li><span>Producer / 制作人</span><strong>Kevin Yuen</strong></li>
@@ -552,13 +556,13 @@
         <div class="container">
             <p>&copy; Zi Yin / 银子</p>
             <div class="footer-links">
-                <a href="/">首页 / Homepage</a>
-                <a href="https://thisisyz.com/works/mirror">thisisyz.com/mirror</a>
+                <a href="/" data-mirror-en="Home">首页</a>
+                <a href="https://thisisyz.com/works/mirror">thisisyz.com/works/mirror</a>
                 <a href="mailto:silver.ziyin@gmail.com">silver.ziyin@gmail.com</a>
             </div>
         </div>
     </footer>
 <script src="/script.js?v=20260720-language-availability1" defer></script>
-    <script src="/mirror.js?v=20261118-audio-priority1" defer></script>
+    <script src="/mirror.js?v=20261220-mirror-edition1" defer></script>
 </body>
 </html>

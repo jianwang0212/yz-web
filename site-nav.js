@@ -15,6 +15,9 @@
         '/essays/vocal-training-system',
         '/berklee',
         '/works/beautiful-memory',
+        '/works/one-person',
+        '/works/snow-white',
+        '/works/mirror',
         '/interests',
         '/contact',
         '/projects',
@@ -29,6 +32,9 @@
         const withoutExtension = path.endsWith('.html') ? path.slice(0, -5) || '/' : path;
         const physicalAliases = {
             '/index': '/',
+            '/mirror': '/works/mirror',
+            '/snow-white': '/works/snow-white',
+            '/one-person': '/works/one-person',
             '/beautiful-memory': '/works/beautiful-memory',
             '/essays/index': '/essays',
             '/papers/apartment-sublet': '/projects/apartment-sublet',
@@ -304,4 +310,117 @@
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initHints, {once:true});
     else initHints();
+})();
+
+// Local record navigation. All chapter content is server-rendered and addressable by its original fragment.
+(function () {
+    const record = document.querySelector('main[data-record]');
+    if (!record) return;
+    const one = selector => record.querySelector(selector);
+    const all = selector => Array.from(record.querySelectorAll(selector));
+    const tabs = all('.edition-tabs a');
+    const links = all('.edition-index a');
+    const index = one('.edition-index');
+    const bar = one('.edition-tabs');
+    const chapters = all(':scope > section:not(#mv)');
+    const slides = all('.edition-slide');
+    const screen = one('.snow-mv-frame');
+    const frame = one('iframe');
+    const poster = one('.edition-poster');
+    const film = one('[data-film]');
+    const listen = one('#only-audio');
+    const panel = one('.snow-audio-panel');
+    const master = panel.querySelector('audio');
+    const original = frame.src;
+    let slide = 0;
+
+    function language() {
+        const en = document.documentElement.lang === 'en';
+        bar.setAttribute('aria-label', en ? 'Song chapters' : '歌曲章节');
+        index.setAttribute('aria-label', en ? 'Studio chapters' : '幕后章节');
+        one('[data-step="-1"]').setAttribute('aria-label', en ? 'Previous' : '上一幅');
+        one('[data-step="1"]').setAttribute('aria-label', en ? 'Next' : '下一幅');
+        window.dispatchEvent(new CustomEvent('recordlanguage', {detail: en ? 'en' : 'zh'}));
+    }
+    // Keep an active frame alive when translating the text around it.
+    let last = '';
+    function syncLanguage() {
+        if (last === document.documentElement.lang) return;
+        last = document.documentElement.lang;
+        language();
+    }
+    new MutationObserver(syncLanguage).observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
+    document.addEventListener('DOMContentLoaded', syncLanguage);
+
+    function showAudio() {
+        screen.hidden = true;
+        poster.hidden = false;
+        if (frame.isConnected) frame.remove();
+        panel.hidden = false;
+        film.setAttribute('aria-pressed', 'false');
+        listen.setAttribute('aria-pressed', 'true');
+    }
+    function playFilm() {
+        if (!screen.hidden) { frame.focus(); return; }
+        all('audio').forEach(audio => audio.pause());
+        film.setAttribute('aria-pressed', 'true');
+        listen.setAttribute('aria-pressed', 'false');
+        panel.hidden = true;
+        poster.hidden = true;
+        frame.src = original.replace('autoplay=0','autoplay=1');
+        if (!frame.isConnected) screen.prepend(frame);
+        screen.hidden = false;
+        frame.focus({preventScroll:true});
+    }
+    poster.addEventListener('click', playFilm);
+    film.addEventListener('click', playFilm);
+    listen.addEventListener('click', () => {
+        showAudio();
+        if (master.id !== 'master' && master.paused) master.play().catch(() => master.focus());
+    });
+    all('audio').forEach(audio => audio.addEventListener('play', showAudio));
+    one('#bililink').addEventListener('click', () => {
+        all('audio').forEach(audio => audio.pause());
+        screen.hidden = true;
+        poster.hidden = false;
+        frame.remove();
+    });
+    panel.hidden = true;
+    all('[data-step]').forEach(button => button.addEventListener('click', () => {
+        slide = (slide + Number(button.dataset.step) + slides.length) % slides.length;
+        slides.forEach((item,n) => { item.hidden = n !== slide; });
+    }));
+
+    function navigate(hash, jump) {
+        const target = document.getElementById(hash.slice(1));
+        const chosen = target?.closest('main > section');
+        const section = chapters.includes(chosen) ? chosen : one('#highlights');
+        const inIndex = links.some(a => a.hash === '#' + section.id);
+        index.hidden = !inIndex;
+        for (const item of chapters) item.hidden = item !== section;
+        for (const a of [...links, ...tabs]) {
+            const active = a.hasAttribute('data-notes') ? inIndex : a.hash === '#' + section.id;
+            if (active) a.setAttribute('aria-current','location');
+            else a.removeAttribute('aria-current');
+        }
+        if (target === panel || target === master) showAudio();
+        if (target && jump) {
+            const anchor = chosen === one('#mv') ? chosen : chosen === target ? bar : target;
+            anchor.scrollIntoView({block:'start'});
+        }
+    }
+    record.addEventListener('click', event => {
+        const a = event.target.closest('.edition-tabs a, .edition-index a, .edition-slide a');
+        if (!a || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        event.stopPropagation();
+        if (location.hash !== a.hash) history.pushState(null, '', new URL(a.hash, location.href));
+        navigate(a.hash, false);
+        if (a.closest('.edition-slide')) one('.edition-index a[aria-current]')?.focus({preventScroll:true});
+        const top = bar.getBoundingClientRect().top;
+        if (top < 64 || top > innerHeight * .62) bar.scrollIntoView({block:'start'});
+    }, true);
+    window.addEventListener('hashchange', () => navigate(location.hash, true));
+    navigate(location.hash, false);
+    if (location.hash) window.addEventListener('DOMContentLoaded', () => navigate(location.hash, true));
 })();
