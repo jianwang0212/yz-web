@@ -19,6 +19,15 @@
   <link rel="stylesheet" href="/assets/beautiful-memory/song-0c2155943472/beautiful-memory.css?v=0c2155943472">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicRecording","name":"美好的回忆","alternateName":"Beautiful Memories","byArtist":{"@type":"Person","name":"银子","alternateName":"Zi Yin"},"url":"https://thisisyz.com/works/beautiful-memory","duration":"PT3M48S","inLanguage":"zh-CN"}</script>
   <script src="/assets/beautiful-memory/song-0c2155943472/beautiful-memory.js?v=3aeb8ca5fde0" defer></script>
+  <style>
+    #bilibili { aspect-ratio: 16/9; }
+    #bilibili iframe { display: block; border: 0; width: 100%; height: 100%; }
+    #filmLinks { justify-content: space-between; flex-wrap: wrap; gap: 0 14px; }
+    #filmLinks > * { display: inline-flex; align-items: center; min-height: 40px; }
+    #bili-toggle { font-weight: 600; }
+    #bili-toggle:hover { color: var(--red); }
+    @media print { #bilibili { display: none; } }
+  </style>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" class="definitions" aria-hidden="true">
@@ -63,7 +72,50 @@
     <button id="wide" data-label="full" aria-label="全屏" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
     <button id="close" aria-label="收起视频" data-label="close" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   </section>
-  <div class="film-links" id="filmLinks" hidden><a id="bililink" data-t="bili" hidden target="_blank" rel="noopener noreferrer">去哔哩哔哩看</a></div>
+  <template id="bili-template">
+    <iframe src="https://player.bilibili.com/player.html?isOutside=true&amp;bvid=BV1eQUHzoECg&amp;p=1&amp;autoplay=0&amp;high_quality=1&amp;danmaku=0" title="美好的回忆 · 哔哩哔哩" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+  </template>
+  <div id="bilibili" class="screen" hidden></div>
+  <div class="film-links" id="filmLinks">
+    <button id="bili-toggle" type="button" aria-controls="bilibili" aria-expanded="false" hidden></button>
+    <a id="bililink" data-t="bili" href="https://www.bilibili.com/video/BV1eQUHzoECg/" target="_blank" rel="noopener noreferrer">去哔哩哔哩看</a>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const screen = document.getElementById('bilibili');
+      const local = document.getElementById('mv');
+      const toggle = document.getElementById('bili-toggle');
+      const players = local.parentElement.querySelectorAll('audio, video');
+      function setSource(external) {
+        const english = document.documentElement.lang === 'en';
+        if (external) {
+          players.forEach(player => player.pause());
+          const frame = document.getElementById('bili-template').content.firstElementChild.cloneNode();
+          if (english) frame.title = 'Beautiful Memories · Bilibili (Chinese lyrics)';
+          screen.replaceChildren(frame);
+        } else {
+          screen.replaceChildren();
+        }
+        local.hidden = external;
+        screen.hidden = !external;
+        toggle.setAttribute('aria-expanded', String(external));
+        toggle.textContent = external
+          ? (english ? 'Back to English subtitles' : '切回本站播放')
+          : (english ? 'Bilibili player · Chinese lyrics' : '切换到 B 站播放器');
+      }
+      const back = () => { if (!screen.hidden) setSource(false); };
+      toggle.hidden = false;
+      toggle.onclick = () => setSource(screen.hidden);
+      players.forEach(player => player.addEventListener('play', back));
+      document.getElementById('bililink').addEventListener('click', () => {
+        back();
+        players.forEach(player => player.pause());
+      });
+      new MutationObserver(() => setSource(false)).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+      document.addEventListener('keydown', event => { if (event.key === 'Escape') back(); });
+      setSource(location.hash === '#bilibili');
+    });
+  </script>
   <div class="transport" id="listen">
     <audio id="master" preload="none" src="/assets/beautiful-memory/song-0c2155943472/beautiful-memory-master-256.mp3"></audio>
     <button class="play" id="play"><svg aria-hidden="true"><use href="#triangle"/></svg><span data-t="listen">听歌</span></button>
