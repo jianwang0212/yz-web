@@ -40,9 +40,9 @@ test('Beautiful Memories uses the music archive layout and the published Bilibil
   assert.equal(embeds.length, 1);
   const mv = new URL(embeds[0][1].replaceAll('&amp;', '&'));
   assert.equal(mv.origin, 'https://player.bilibili.com');
-  assert.equal(mv.searchParams.get('bvid'), 'BV1wBUHzqEVU');
+  assert.equal(mv.searchParams.get('bvid'), 'BV1PfUszSE5n');
   assert.equal(mv.searchParams.get('autoplay'), '0');
-  expectIncludes(song, 'href="https://www.bilibili.com/video/BV1wBUHzqEVU/"');
+  expectIncludes(song, 'href="https://www.bilibili.com/video/BV1PfUszSE5n/"');
   expectIncludes(song, '女生和声：张园');
   const player = readFileSync(new URL('..' + folder + 'beautiful-memory.js', import.meta.url), 'utf8');
   assert.doesNotMatch(song + player, /<video\b|\.mp4\b|bili-toggle|filmBase|data-film-base|file:\/\/|\/Users\/|Assignment12_|Review\.html/);
