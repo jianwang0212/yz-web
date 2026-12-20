@@ -5,6 +5,7 @@ const $=id=>document.getElementById(id);
 const all=query=>Array.from(document.querySelectorAll(query));
 const html=document.documentElement;
 const {audioBase}=html.dataset;
+data.text.backing=['女生和声：张园','Female backing vocals: Zhang Yuan'];
 let {filmBase}=html.dataset;
 const master=$('master'),film=$('film'),take=$('take'),players=[master,film,take];
 const languageName=()=>lang?'en':'zh';
@@ -67,7 +68,7 @@ function showVideo(show){
  else $('watch').focus({preventScroll:true});
 }
 function setFilmLanguage(){
- const uri=filmBase+'film-'+languageName()+'.mp4';
+ const uri=filmBase+'film-'+languageName()+'.mp4?v=b8a6e4babceb';
  $('direct').href=uri;
  if(film.getAttribute('src')===uri)return;
  const keep=watching&&!film.paused;

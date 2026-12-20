@@ -18,8 +18,9 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2048%2048'%3E%3Cpath%20d='M2%2011L45%2021L16%2039L14%2026Z'%20fill='%23265567'/%3E%3Cpath%20d='M2%2011L23%2024L16%2039L14%2026Z'%20fill='%23eeab65'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/assets/beautiful-memory/song-0c2155943472/beautiful-memory.css?v=0c2155943472">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicRecording","name":"美好的回忆","alternateName":"Beautiful Memories","byArtist":{"@type":"Person","name":"银子","alternateName":"Zi Yin"},"url":"https://thisisyz.com/works/beautiful-memory","duration":"PT3M48S","inLanguage":"zh-CN"}</script>
-  <script src="/assets/beautiful-memory/song-0c2155943472/beautiful-memory.js?v=3aeb8ca5fde0" defer></script>
+  <script src="/assets/beautiful-memory/song-0c2155943472/beautiful-memory.js?v=62591b5da6c0" defer></script>
   <style>
+    footer small { display: block; margin-top: 4px; font-size: 0.92em; line-height: 1.5; }
     #bilibili { aspect-ratio: 16/9; }
     #bilibili iframe { display: block; border: 0; width: 100%; height: 100%; }
     #filmLinks { justify-content: space-between; flex-wrap: wrap; gap: 0 14px; }
@@ -73,12 +74,12 @@
     <button id="close" aria-label="收起视频" data-label="close" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   </section>
   <template id="bili-template">
-    <iframe src="https://player.bilibili.com/player.html?isOutside=true&amp;bvid=BV1eQUHzoECg&amp;p=1&amp;autoplay=0&amp;high_quality=1&amp;danmaku=0" title="美好的回忆 · 哔哩哔哩" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+    <iframe src="https://player.bilibili.com/player.html?isOutside=true&amp;bvid=BV1wBUHzqEVU&amp;p=1&amp;autoplay=0&amp;high_quality=1&amp;danmaku=0" title="美好的回忆 · 哔哩哔哩" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
   </template>
   <div id="bilibili" class="screen" hidden></div>
   <div class="film-links" id="filmLinks">
     <button id="bili-toggle" type="button" aria-controls="bilibili" aria-expanded="false" hidden></button>
-    <a id="bililink" data-t="bili" href="https://www.bilibili.com/video/BV1eQUHzoECg/" target="_blank" rel="noopener noreferrer">去哔哩哔哩看</a>
+    <a id="bililink" data-t="bili" href="https://www.bilibili.com/video/BV1wBUHzqEVU/" target="_blank" rel="noopener noreferrer">去哔哩哔哩看</a>
   </div>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -187,7 +188,10 @@
   </section>
 </main>
 <footer class="wrap">
-  <span data-t="credits">词曲、钢琴、演唱、制作：银子</span>
+  <div>
+    <span data-t="credits">词曲、钢琴、演唱、制作：银子</span>
+    <small data-t="backing">女生和声：张园</small>
+  </div>
   <a href="https://thisisyz.com/works"><span aria-hidden="true">←</span> <span data-t="back">返回作品</span></a>
 </footer>
 </body>
