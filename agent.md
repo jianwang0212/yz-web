@@ -49,3 +49,8 @@
 
 ## Server monitoring subject
 - Mail subject names actual resource/data issues using short server labels (e.g. Futu内存过高), not red/yellow/collection counters. Critical before missing-data before warnings; dedupe CPU7/30 alerts. All-valid/no-alert says资源指标正常, never claim normal on missing data. Preserve HTML body, schedules, recipients and daily dedupe; do not resend an already-delivered date for a subject-only change.
+
+## Music record editions
+- The homepage features four equal, single-link sleeves. Song titles keep both names; the rest of the content follows the global language choice. Retain the original clean URLs and audio / chapter fragment IDs.
+- Record pages share scoped styles in snow-white.css and record navigation in site-nav.js. A single Bilibili frame owns film playback; remove it before playing a master or studio take. Never recreate it on translation. Keep the protected score flow intact.
+- When deploying, compare the live HTML, scripts, and styles against the approved release file list, not just the server Git checkout. Media can be provisioned separately.

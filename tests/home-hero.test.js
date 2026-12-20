@@ -215,52 +215,21 @@ test('home page features music archives before resume records', () => {
   expectIncludes(indexHtml, 'Mirror / 镜子');
   expectIncludes(indexHtml, 'I can\'t / 一个人做不好');
   expectIncludes(indexHtml, '<section id="home-snow" class="home-snow-feature"');
-  expectIncludes(indexHtml, '<article class="home-snow-card">');
-  expectIncludes(indexHtml, 'href="/works/snow-white" class="home-snow-primary"');
-  expectIncludes(indexHtml, '<article class="home-snow-card home-mirror-card">');
-  expectIncludes(indexHtml, 'href="/works/mirror" class="home-snow-primary"');
-  expectIncludes(indexHtml, '<article class="home-snow-card home-one-person-card">');
-  expectIncludes(indexHtml, 'href="/works/one-person" class="home-snow-primary"');
-  assert.equal(
-    indexHtml.includes('Kevin Yuen 制作的中文 Jazz ballad'),
-    false,
-    'Home Mirror card should not show the producer line'
-  );
-  assert.equal(
-    indexHtml.includes('class="home-snow-secondary"'),
-    false,
-    'Home music share cards should expose only primary open actions'
-  );
-  assert.equal(
-    indexHtml.includes('class="home-snow-preview"'),
-    false,
-    'Home page should keep Snow White as a compact share card, not a full score preview'
-  );
-
-  for (const key of [
-    'homeMusic.graduation.kicker',
-    'homeMusic.new.kicker',
-    'homeMusic.onePerson.title',
-    'homeMusic.onePerson.desc',
-    'homeMusic.snowWhite.desc',
-    'homeMusic.mirror.desc',
-    'homeMusic.open',
-  ]) {
-    expectIncludes(indexHtml, `data-i18n="${key}"`);
-    const occurrences = i18nJs.match(new RegExp(`'${key.replaceAll('.', '\\.')}':`, 'g')) || [];
-    assert.equal(occurrences.length, 2, `Expected Chinese and English translations for ${key}`);
+  const shelf = indexHtml.slice(snowIndex, resumeIndex);
+  const cards = [...shelf.matchAll(/<a class="sleeve" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+  assert.deepEqual(cards.map(match => match[1]), [
+    '/works/beautiful-memory', '/works/one-person', '/works/snow-white', '/works/mirror'
+  ]);
+  assert.doesNotMatch(shelf, /home-snow-primary|打开作品页|<button/);
+  for (const [, , body] of cards) {
+    assert.match(body, /<img [^>]*src="\/assets\//);
+    assert.match(body, /<h2>[^<]+<\/h2>/);
+    assert.match(body, /lang="zh-CN"/);
+    assert.match(body, /lang="en"/);
+    assert.doesNotMatch(body, /<a /);
   }
-
-  for (const key of [
-    'homeMusic.section.aria',
-    'homeMusic.onePerson.aria',
-    'homeMusic.snowWhite.aria',
-    'homeMusic.mirror.aria',
-  ]) {
-    expectIncludes(indexHtml, `data-i18n-aria-label="${key}"`);
-    const occurrences = i18nJs.match(new RegExp(`'${key.replaceAll('.', '\\.')}':`, 'g')) || [];
-    assert.equal(occurrences.length, 2, `Expected Chinese and English translations for ${key}`);
-  }
+  expectIncludes(shelf, 'data-i18n-aria-label="homeMusic.section.aria"');
+  assert.equal(i18nJs.split("'homeMusic.section.aria':").length, 3);
 });
 
 test('home metadata participates in the language switch', () => {

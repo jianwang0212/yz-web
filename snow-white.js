@@ -1,171 +1,3 @@
-const snowCopy = {
-    zh: {
-        '.snow-hero .snow-kicker': '原创音乐作品',
-        '#snow-title': '白雪公主 <span>Snow White</span>',
-        '.snow-hero-cta a:nth-child(1)': '试听',
-        '.snow-hero-cta a:nth-child(2)': '视觉世界',
-        '.snow-hero-cta a:nth-child(3)': '资料包',
-        '.snow-meta-grid div:nth-child(1) span': '演唱',
-        '.snow-meta-grid div:nth-child(2) span': '作曲',
-        '.snow-meta-grid div:nth-child(3) span': '作词',
-        '.snow-audio-header > div:first-child span': '母带',
-        '.snow-audio-actions a:first-child': 'MP3',
-        '.snow-audio-actions a:nth-child(2)': 'WAV',
-        '.snow-audio-actions a:nth-child(3)': 'B站合集',
-        '.hero-season-card span': 'B站合集',
-        '.hero-season-card small': '3 个视频 · 05-01 更新',
-        '.snow-story .snow-kicker': '创作故事',
-        '#story-title': '我耳朵里的白色长什么样子？',
-        '.story-stats div:nth-child(1) span': '份曲谱与分谱',
-        '.story-stats div:nth-child(2) span': '项目预算',
-        '.story-stats div:nth-child(3) span': '录音与母带',
-        '.snow-notes .snow-kicker': '制作笔记',
-        '#notes-title': '从钢琴编配开始。',
-        '.notes-grid article:nth-child(1) h3': '钢琴编配',
-        '.notes-grid article:nth-child(1) p': '钢琴草稿强调固定动机、弱拍强化、左手切拍、经过低音、副旋律线，以及 16 分音符和三连音带来的情绪推动。',
-        '.notes-grid article:nth-child(2) h3': '混音复盘',
-        '.notes-grid article:nth-child(2) p': '后期笔记提醒先把 vocal、drums、piano 的基本平衡做好，再处理 reverb、compression、panning 和 guitar focal points。',
-        '.snow-videos .snow-kicker': '视频合集',
-        '#videos-title': '原创-白雪公主的制作',
-        '.snow-videos .section-lede': 'B站合集目前有 3 个视频，更新到 2026-05-01，按创作顺序排列。',
-        '.season-feature-copy span': 'Bilibili · 3 个视频',
-        '.season-feature-copy strong': '从一首原创歌的灵感，到 Demo、Leadsheet、编曲层次和动态。',
-        '.season-feature-copy small': '写歌、Demo 搭建、Lead Sheet、编曲层次与动态。',
-        '.episode-card:nth-child(1) .episode-meta span:nth-child(3)': '110 次播放',
-        '.episode-card:nth-child(1) p': '内容：从“白色”和童话意象出发，讲旋律、灵感、作词作曲最初如何成形。',
-        '.episode-card:nth-child(2) .episode-meta span:nth-child(3)': '57 次播放',
-        '.episode-card:nth-child(2) p': '内容：把原创想法落进 Logic 工程、Lead Sheet 和初步编曲方向，展示 Demo 是怎么搭起来的。',
-        '.episode-card:nth-child(3) .episode-meta span:nth-child(3)': '150 次播放',
-        '.episode-card:nth-child(3) p': '内容：讲编曲的层次、动态和乐器功能，重点不是堆叠音色，而是让歌曲推进成立。',
-        '.snow-lyrics .snow-kicker': '歌词',
-        '#lyrics-title': '中文歌词',
-        '.lyrics-grid article[lang="zh-Hant"] h3': '中文',
-        '.snow-credits .snow-kicker': '制作名单',
-        '#credits-title': '制作与录音信息',
-        '.credits-card:nth-child(1) h3': '核心信息',
-        '.credits-card:nth-child(2) h3': '时间线',
-        '.credits-card:nth-child(3) h3': '技术团队',
-        '.credits-card-wide h3': '乐手与鸣谢',
-        '.snow-resources .snow-kicker': '资料',
-        '#resources-title': '曲谱、文档与制作文件',
-        '.resource-preview span': '第一页预览',
-        '.resource-preview strong': '全谱',
-        '.resource-download-button': '下载完整总谱',
-        '.resource-list button:nth-child(1)': '<span>加密 PDF</span> 主旋律谱',
-        '.resource-list button:nth-child(2)': '<span>加密 PDF</span> 人声谱',
-        '.resource-list a:nth-child(3)': '<span>PDF</span> 歌词',
-        '.resource-list a:nth-child(4)': '<span>PDF</span> 制作名单',
-        '.resource-list button:nth-child(5)': '<span>加密 PDF</span> 分谱',
-        '.resource-list a:nth-child(6)': '<span>PDF</span> 制作笔记',
-        '.resource-list button:nth-child(7)': '<span>加密 PDF</span> 钢琴编配',
-        '.resource-list a:nth-child(8)': '<span>XLSX</span> 预算',
-        '.resource-list a:nth-child(9)': '<span>Bilibili</span> B站合集',
-        '#snow-download-form .snow-kicker': '密码下载',
-        '#snow-download-title': '输入访问密码',
-        'label[for="snow-download-password"]': '访问密码',
-        '.snow-download-submit': '下载',
-        '.snow-footer .footer-links a:first-child': '首页'
-    },
-    en: {
-        '.snow-hero .snow-kicker': 'Original music work',
-        '#snow-title': 'Snow White <span>白雪公主</span>',
-        '.snow-hero-cta a:nth-child(1)': 'Listen',
-        '.snow-hero-cta a:nth-child(2)': 'Visuals',
-        '.snow-hero-cta a:nth-child(3)': 'Files',
-        '.snow-meta-grid div:nth-child(1) span': 'Artist',
-        '.snow-meta-grid div:nth-child(2) span': 'Composer',
-        '.snow-meta-grid div:nth-child(3) span': 'Lyrics',
-        '.snow-audio-header > div:first-child span': 'Mastered',
-        '.snow-audio-actions a:first-child': 'MP3',
-        '.snow-audio-actions a:nth-child(2)': 'WAV',
-        '.snow-audio-actions a:nth-child(3)': 'Bilibili season',
-        '.hero-season-card span': 'Bilibili Season',
-        '.hero-season-card small': '3 videos · updated 05-01',
-        '.snow-story .snow-kicker': 'Song story',
-        '#story-title': 'What does white look like to my ears?',
-        '.story-stats div:nth-child(1) span': 'score files and parts',
-        '.story-stats div:nth-child(2) span': 'project budget',
-        '.story-stats div:nth-child(3) span': 'recording and mastering',
-        '.snow-notes .snow-kicker': 'Production notes',
-        '#notes-title': 'Starting from piano arranging.',
-        '.notes-grid article:nth-child(1) h3': 'Piano arranging',
-        '.notes-grid article:nth-child(1) p': 'The piano sketch focuses on fixed motifs, offbeat emphasis, left-hand syncopation, passing bass motion, countermelody, and 16th-note or triplet motion for emotional lift.',
-        '.notes-grid article:nth-child(2) h3': 'Mixing review',
-        '.notes-grid article:nth-child(2) p': 'The later mixing notes return to the core balance of vocal, drums, and piano before refining reverb, compression, panning, and guitar focal points.',
-        '.snow-videos .snow-kicker': 'Video season',
-        '#videos-title': 'Making Snow White',
-        '.snow-videos .section-lede': 'The Bilibili season currently has 3 videos, updated through 2026-05-01. Each card below links to the original episode.',
-        '.season-feature-copy span': 'Bilibili · 3 videos',
-        '.season-feature-copy strong': 'From a song idea to a demo, lead sheet, arrangement layers, and dynamics.',
-        '.season-feature-copy small': 'Songwriting, demo building, lead sheet, arrangement layers, and dynamics.',
-        '.episode-card:nth-child(1) .episode-meta span:nth-child(3)': '110 plays',
-        '.episode-card:nth-child(1) p': 'Basic content: the songwriting origin, including melody, inspiration, and the first lyric/composition decisions.',
-        '.episode-card:nth-child(2) .episode-meta span:nth-child(3)': '57 plays',
-        '.episode-card:nth-child(2) p': 'Basic content: turning the song idea into a Logic demo, lead sheet, and concrete arrangement direction.',
-        '.episode-card:nth-child(3) .episode-meta span:nth-child(3)': '150 plays',
-        '.episode-card:nth-child(3) p': 'Basic content: arrangement layers and dynamics, focusing on musical function rather than simply adding instruments.',
-        '.snow-lyrics .snow-kicker': 'Lyrics',
-        '#lyrics-title': 'English translation',
-        '.lyrics-grid article[lang="en"] h3': 'English',
-        '.snow-credits .snow-kicker': 'Credits',
-        '#credits-title': 'Production and recording information',
-        '.credits-card:nth-child(1) h3': 'Core',
-        '.credits-card:nth-child(2) h3': 'Timeline',
-        '.credits-card:nth-child(3) h3': 'Technical',
-        '.credits-card-wide h3': 'Musicians and thanks',
-        '.snow-resources .snow-kicker': 'Resources',
-        '#resources-title': 'Score, documents, and production files',
-        '.resource-preview span': 'First-page preview',
-        '.resource-preview strong': 'Full Score',
-        '.resource-download-button': 'Download full score',
-        '.resource-list button:nth-child(1)': '<span>Locked PDF</span> Lead Sheet',
-        '.resource-list button:nth-child(2)': '<span>Locked PDF</span> Vocal Score',
-        '.resource-list a:nth-child(3)': '<span>PDF</span> Lyrics',
-        '.resource-list a:nth-child(4)': '<span>PDF</span> Credit List',
-        '.resource-list button:nth-child(5)': '<span>Locked PDF</span> Charts',
-        '.resource-list a:nth-child(6)': '<span>PDF</span> Production Notes',
-        '.resource-list button:nth-child(7)': '<span>Locked PDF</span> Piano Arrangement',
-        '.resource-list a:nth-child(8)': '<span>XLSX</span> Budget',
-        '.resource-list a:nth-child(9)': '<span>Bilibili</span> Season',
-        '#snow-download-form .snow-kicker': 'Protected download',
-        '#snow-download-title': 'Enter access code',
-        'label[for="snow-download-password"]': 'Access code',
-        '.snow-download-submit': 'Download',
-        '.snow-footer .footer-links a:first-child': 'Homepage'
-    }
-};
-
-const snowNavCopy = {
-    zh: {
-        'nav.home': '首页',
-        'nav.yearReview': '年度总结',
-        'nav.works': '作品',
-        'nav.contact': '联系',
-        'nav.more': '更多',
-        'nav.projects': '项目',
-        'nav.engineering': '工程 / GitHub',
-        'nav.timeline': '时间线',
-        'nav.resume': '简历',
-        'nav.finance': '财务仪表盘',
-        'nav.interests': '兴趣爱好',
-        'nav.highlights': '主要亮点'
-    },
-    en: {
-        'nav.home': 'Home',
-        'nav.yearReview': 'Year Review',
-        'nav.works': 'Works',
-        'nav.contact': 'Contact',
-        'nav.more': 'More',
-        'nav.projects': 'Projects',
-        'nav.engineering': 'Engineering / GitHub',
-        'nav.timeline': 'Timeline',
-        'nav.resume': 'Resume',
-        'nav.finance': 'Finance Dashboard',
-        'nav.interests': 'Interests',
-        'nav.highlights': 'Highlights'
-    }
-};
-
 const snowDownloadLabels = {
     zh: {
         'full-score': '全谱',
@@ -183,13 +15,10 @@ const snowDownloadLabels = {
     }
 };
 
-function getSnowLanguage() {
-    if (window.ziPageSupportsEnglish === false) return 'zh';
-    return localStorage.getItem('language') === 'en' ? 'en' : 'zh';
-}
+let snowLanguage = localStorage.getItem('language') === 'en' ? 'en' : 'zh';
 
 function snowText(key) {
-    const lang = getSnowLanguage();
+    const lang = snowLanguage;
     const messages = {
         zh: {
             downloading: '下载中',
@@ -209,67 +38,53 @@ function snowText(key) {
     return messages[lang][key];
 }
 
-function applySnowLanguage() {
-    const lang = getSnowLanguage();
-    const translations = snowCopy[lang];
+// Resolve labels once. Changing language must not rebuild the player, forms or galleries.
+const snowLabels = [];
+function registerSnowLabel(element, property, en, zh = element[property]) {
+    snowLabels.push({ element, property, zh, en });
+}
 
-    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+document.querySelectorAll('[data-snow-en]').forEach((node) => {
+    registerSnowLabel(node, 'textContent', node.dataset.snowEn);
+});
+document.querySelectorAll('[data-snow-alt]').forEach((node) => {
+    registerSnowLabel(node, 'alt', node.dataset.snowAlt);
+});
+document.querySelectorAll('[data-snow-label]').forEach((node) => {
+    registerSnowLabel(node, 'ariaLabel', node.dataset.snowLabel, node.getAttribute('aria-label'));
+});
 
-    document.querySelectorAll('[data-i18n]').forEach((element) => {
-        const key = element.getAttribute('data-i18n');
-        const value = snowNavCopy[lang][key];
-        if (value) {
-            element.textContent = value;
-        }
-    });
+// Keep the published credits intact in the source. The last slash separates
+// languages even for roles such as “Drums / percussion / 鼓与打击乐”.
+document.querySelectorAll('.credits-card dt, .musician-list li > span, .resource-list > *').forEach((el) => {
+    const node = el.lastChild;
+    if (!node || node.nodeType !== Node.TEXT_NODE) return;
+    const divider = node.data.lastIndexOf(' / ');
+    if (divider < 0) return;
+    const left = node.data.slice(0, divider).trim();
+    const right = node.data.slice(divider + 3).trim();
+    const gap = node.previousSibling ? ' ' : '';
+    const [zh, en] = /[一-龥]/.test(left) ? [left, right] : [right, left];
+    registerSnowLabel(node, 'data', gap + en, gap + zh);
+});
 
-    document.querySelectorAll('.lang-btn, .lang-btn-mobile').forEach((button) => {
-        const isActive = button.id.includes(lang);
-        button.classList.toggle('active', isActive);
-        button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-    });
-
-    Object.entries(translations).forEach(([selector, value]) => {
-        document.querySelectorAll(selector).forEach((element) => {
-            if (value.includes('<')) {
-                element.innerHTML = value;
-            } else {
-                element.textContent = value;
-            }
-        });
-    });
-
+function applySnowLanguage(language) {
+    snowLanguage = window.ziPageSupportsEnglish === false || language !== 'en' ? 'zh' : 'en';
+    document.documentElement.lang = snowLanguage === 'zh' ? 'zh-CN' : 'en';
+    for (const label of snowLabels) {
+        const value = label[snowLanguage];
+        if (label.property === 'ariaLabel') label.element.setAttribute('aria-label', value);
+        else label.element[label.property] = value;
+    }
     document.querySelectorAll('[data-protected-file]').forEach((button) => {
-        const key = button.dataset.protectedFile;
-        if (snowDownloadLabels[lang][key]) {
-            button.dataset.downloadLabel = snowDownloadLabels[lang][key];
-        }
+        button.dataset.downloadLabel = snowDownloadLabels[snowLanguage][button.dataset.protectedFile];
     });
 }
 
-function initSnowLanguage() {
-    applySnowLanguage();
-    window.addEventListener('site-language-change', applySnowLanguage);
-
-    document.addEventListener('click', (event) => {
-        const button = event.target.closest('#lang-zh, #lang-en, #lang-zh-mobile, #lang-en-mobile, .lang-btn, .lang-btn-mobile');
-        if (!button) return;
-
-        const text = button.textContent.trim().toLowerCase();
-        const lang = button.id.includes('en') || text === 'english' ? 'en' : 'zh';
-        event.preventDefault();
-        event.stopPropagation();
-        localStorage.setItem('language', lang);
-        applySnowLanguage();
-        window.dispatchEvent(new CustomEvent('site-language-change', { detail: { language: lang } }));
-    });
-}
-
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initSnowLanguage);
-} else {
-    initSnowLanguage();
-}
+applySnowLanguage(snowLanguage);
+window.addEventListener('recordlanguage', (event) => applySnowLanguage(event.detail));
+window.addEventListener('site-language-change', (event) =>
+    applySnowLanguage(event.detail?.language || localStorage.getItem('language')));
 
 const audio = document.getElementById('snow-audio-player');
 const canvas = document.getElementById('snow-visualizer');
@@ -415,6 +230,22 @@ const closeDownloadButtons = document.querySelectorAll('[data-snow-download-clos
 if (protectedDownloadButtons.length && downloadModal && downloadForm && downloadPassword) {
     let pendingFile = '';
     let lastTrigger = null;
+    let statusKey = '';
+
+    function setDownloadStatus(key) {
+        statusKey = key;
+        if (downloadStatus) downloadStatus.textContent = key ? snowText(key) : '';
+    }
+
+    function updateDialogLanguage() {
+        if (downloadModal.hidden) return;
+        if (downloadTarget) downloadTarget.textContent = snowDownloadLabels[snowLanguage][pendingFile];
+        setDownloadStatus(statusKey);
+        const submit = downloadForm.querySelector('button[type="submit"]');
+        if (submit?.disabled) submit.textContent = snowText('downloading');
+    }
+    window.addEventListener('recordlanguage', updateDialogLanguage);
+    window.addEventListener('site-language-change', updateDialogLanguage);
 
     const downloadNames = {
         'full-score': 'snow-white-full-score.pdf',
@@ -430,9 +261,7 @@ if (protectedDownloadButtons.length && downloadModal && downloadForm && download
         if (downloadTarget) {
             downloadTarget.textContent = button.dataset.downloadLabel || 'Protected score file';
         }
-        if (downloadStatus) {
-            downloadStatus.textContent = '';
-        }
+        setDownloadStatus('');
         downloadPassword.value = '';
         downloadModal.hidden = false;
         downloadPassword.focus();
@@ -442,9 +271,7 @@ if (protectedDownloadButtons.length && downloadModal && downloadForm && download
         downloadModal.hidden = true;
         pendingFile = '';
         downloadForm.reset();
-        if (downloadStatus) {
-            downloadStatus.textContent = '';
-        }
+        setDownloadStatus('');
         if (lastTrigger) {
             lastTrigger.focus();
         }
@@ -484,9 +311,7 @@ if (protectedDownloadButtons.length && downloadModal && downloadForm && download
             submitButton.disabled = true;
             submitButton.textContent = snowText('downloading');
         }
-        if (downloadStatus) {
-            downloadStatus.textContent = '';
-        }
+        setDownloadStatus('');
 
         try {
             const response = await fetch('/api/snow-white/download', {
@@ -501,11 +326,7 @@ if (protectedDownloadButtons.length && downloadModal && downloadForm && download
             });
 
             if (!response.ok) {
-                if (downloadStatus) {
-                    downloadStatus.textContent = response.status === 401
-                        ? snowText('incorrect')
-                        : snowText('failed');
-                }
+                setDownloadStatus(response.status === 401 ? 'incorrect' : 'failed');
                 return;
             }
 
@@ -513,9 +334,7 @@ if (protectedDownloadButtons.length && downloadModal && downloadForm && download
             saveBlob(blob, downloadNames[pendingFile] || 'snow-white-score.pdf');
             closeDownloadModal();
         } catch (_error) {
-            if (downloadStatus) {
-                downloadStatus.textContent = snowText('network');
-            }
+            setDownloadStatus('network');
         } finally {
             if (submitButton) {
                 submitButton.disabled = false;

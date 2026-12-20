@@ -87,7 +87,7 @@ function synchronizedSource(source, shouldHaveNavigation) {
     : source.replace(/<body([^>]*)>/i, `<body$1>\n    ${navigation}`);
   next = next.replace(navStylePattern, '\n').replace(navScriptPattern, '\n');
   next = next.replace(sharedScriptPattern, `$1/script.js?v=${sharedScriptVersion}$2`);
-  const assets = `    <link rel="stylesheet" href="/site-nav.css?v=${navVersion}">\n    <script src="/site-nav.js?v=${navVersion}" defer></script>\n`;
+  const assets = `    <link rel="stylesheet" href="/site-nav.css?v=${navVersion}">\n    <script src="/site-nav.js?v=${navVersion}${source.includes('<main data-record=') ? '&amp;music=20261220' : ''}" defer></script>\n`;
   return next.replace(/\s*<\/head>/i, `\n${assets}</head>`);
 }
 
