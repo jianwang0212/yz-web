@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T11:44:56.159Z",
-    "cpu": 15.49828986613427,
-    "memoryBytes": 3318202368,
-    "totalTokens": 14020357444,
-    "todayTokens": 1266507563,
-    "activeAgents": 23,
-    "estimatedCostUsd": 6998.111152099999,
-    "agents": [
-      {
-        "agentId": "026712064b78ed0d",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a288f7-da19-7220-85e3-aed09427087b",
-        "sessionTitle": null,
-        "workspaceLabel": null,
-        "cpu": 1.10067652792111,
-        "memoryBytes": 886079488,
-        "confidence": "high"
-      },
-      {
-        "agentId": "8c19d6a3709cb200",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a288ee-b9ff-7080-90c6-06e5415a14a0",
-        "sessionTitle": "查一下 metamusk 有没有TRUTH 需要独立的 Sui 地址，暂缓处理。这个 SUI 地址?",
-        "workspaceLabel": "Docking2611",
-        "cpu": 1.10067652792111,
-        "memoryBytes": 886079488,
-        "confidence": "high"
-      },
-      {
-        "agentId": "f5fbc1d43d1fcfc1",
-        "processName": "codex",
-        "status": "running",
-        "sessionId": "01a288f7-3552-7a13-be75-d27854fa9a96",
-        "sessionTitle": null,
-        "workspaceLabel": null,
-        "cpu": 1.10067652792111,
-        "memoryBytes": 886079488,
-        "confidence": "high"
-      },
-      {
-        "agentId": "f81c647e30e7bc93",
-        "processName": "Codex (Aperitif Renderer)",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.18181818181818182,
-        "memoryBytes": 69304320,
-        "confidence": "low"
-      },
-      {
-        "agentId": "53a952ddc30af943",
-        "processName": "codex",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": ".codex",
-        "cpu": 0.3823529411764706,
-        "memoryBytes": 94437376,
-        "confidence": "low"
-      },
-      {
-        "agentId": "31eac331c8c9962f",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000015390771693292702,
-        "memoryBytes": 7323648,
-        "confidence": "low"
-      },
-      {
-        "agentId": "784fcf53feb9b21e",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0,
-        "memoryBytes": 7323648,
-        "confidence": "low"
-      },
-      {
-        "agentId": "591e5637c235ddf0",
-        "processName": "browser_crashpad_handler",
-        "status": "idle",
-        "sessionId": null,
-        "sessionTitle": null,
-        "workspaceLabel": "/",
-        "cpu": 0.000057313159101329664,
-        "memoryBytes": 8110080,
-        "confidence": "low"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-18T11:50:17.730Z",
     "cpu": 14.815591163109781,
     "memoryBytes": 3022766080,
@@ -57019,6 +56920,105 @@
         "workspaceLabel": "/",
         "cpu": 1.5321552367369684,
         "memoryBytes": 104759296,
+        "confidence": "low"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-20T16:06:04.974Z",
+    "cpu": 11.33710412469982,
+    "memoryBytes": 3105996800,
+    "totalTokens": 15432151526,
+    "todayTokens": 3359216,
+    "activeAgents": 31,
+    "estimatedCostUsd": 7849.58916395,
+    "agents": [
+      {
+        "agentId": "2de79c0fc055bc0b",
+        "processName": "codex",
+        "status": "running",
+        "sessionId": "01a293ee-9c60-78e0-be4b-e3ba38949521",
+        "sessionTitle": "# Files mentioned by the user:\n\n## codex-clipboard-2190e408-872d-4272-9fc0-276f7dccfbb3.png: /var/folders/c6/tp1m3chx0d76s9y06pf62fq40000gn/T/codex-clipboard-2190e408-872d-4272-9fc0-276f7dccfbb3.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.\n\n## My request:\n你独立检查一下这些 pages [https://thisisyz.com/projects/fundos/#live/book](https://thisisyz.com/projects/fundos/#live/book) 感觉做的不是很协调. 还是觉得是 dhasboard 和 fundos 的机械结合. 你看看可以把界面做的怎么更优雅一些; 结构更清晰一些, 一些 dashboard 和 fundOS 重复的地方就直接去掉, 优先保留 fundOS 的 design. 然后里面的所有文字, 句子你都审核一下, 不要出现废话, 比如这句日账中有正式凭证的天数：0 / 30。其余为估算或待核；这不是盘中对账失败次数，月度结论以正式结单为准。\n\n不含已停用的 7670 和模拟盘。金额按港元显示；两户分别剔除划转，合并时只扣外部资金。 一定要重点突出! 最好用简单的 color code. [$plan:plan](/Users/Zi/.codex/plugins/cache/openai-bundled/plan/0.45.2/skills/plan/SKILL.md)  你先全部读一遍然后给我个计划, 然后再开始做",
+        "workspaceLabel": "Docking2611",
+        "cpu": 0.6107067873047555,
+        "memoryBytes": 718700544,
+        "confidence": "high"
+      },
+      {
+        "agentId": "c7a7e860fb8d6d2c",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.007393274505127593,
+        "memoryBytes": 62586880,
+        "confidence": "low"
+      },
+      {
+        "agentId": "c35874ff66730dd1",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.06534700691628906,
+        "memoryBytes": 102268928,
+        "confidence": "low"
+      },
+      {
+        "agentId": "842971250ba086a7",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000006593652949670647,
+        "memoryBytes": 7307264,
+        "confidence": "low"
+      },
+      {
+        "agentId": "4c9ab941b136c1e6",
+        "processName": "browser_crashpad_handler",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.000006593652949670647,
+        "memoryBytes": 7307264,
+        "confidence": "low"
+      },
+      {
+        "agentId": "28aa32e528596daf",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.00952899537163082,
+        "memoryBytes": 58998784,
+        "confidence": "low"
+      },
+      {
+        "agentId": "a7d23132287ec027",
+        "processName": "Codex (Aperitif Renderer)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 0.004563605248146035,
+        "memoryBytes": 48775168,
+        "confidence": "low"
+      },
+      {
+        "agentId": "b7f41dab24be3444",
+        "processName": "Codex (Aperitif)",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": "/",
+        "cpu": 1.5272835112692764,
+        "memoryBytes": 64782336,
         "confidence": "low"
       }
     ]
