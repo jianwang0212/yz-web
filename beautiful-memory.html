@@ -27,6 +27,14 @@
     #filmLinks > * { display: inline-flex; align-items: center; min-height: 40px; }
     #bili-toggle { font-weight: 600; }
     #bili-toggle:hover { color: var(--red); }
+    /* Small screens: keep the controls off the hand-written lyrics. */
+    @media screen and (max-width: 600px) {
+      #mv.watching { aspect-ratio: auto; padding-bottom: 48px; background: #133546; }
+      #mv.watching #film:not(:fullscreen) { position: relative; height: auto; aspect-ratio: 16 / 9; }
+      #mv.watching :is(#wide, #close, #replay) { top: auto; bottom: 7px; }
+      #mv.watching #quality { top: auto !important; bottom: 7px; }
+      #mv.watching #replay { width: 34px; height: 34px; transform: translateX(-50%); }
+    }
     @media print { #bilibili { display: none; } }
   </style>
 </head>
