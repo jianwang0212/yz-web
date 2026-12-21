@@ -1,33 +1,22 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-21T05:53:23.752Z",
+  "syncedAt": "2026-12-21T05:58:52.234Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
     "label": "本地 MacBookPro"
   },
   "summary": {
-    "activeAgents": 33,
-    "todayTokens": 208967792,
-    "weekTokens": 5643418651,
-    "totalTokens": 15637760102,
-    "estimatedCostUsd": 7983.8707739,
-    "cpu": 8.815290403479024,
-    "memoryBytes": 4184276992
+    "activeAgents": 35,
+    "todayTokens": 211722048,
+    "weekTokens": 5646172907,
+    "totalTokens": 15640514358,
+    "estimatedCostUsd": 7985.4140423,
+    "cpu": 8.799926044608473,
+    "memoryBytes": 4191813632
   },
   "agents": [
-    {
-      "agentId": "fce17067af7865e7",
-      "processName": "codex",
-      "status": "running",
-      "sessionId": "01a28946-bdbc-7b92-b683-68184abad865",
-      "sessionTitle": "你对我的 dashboard 有什么看法呢? 我有一个 fundOS, 还有个 broker dashboard, 把这两个放在一起怎么样?",
-      "workspaceLabel": "Docking2611",
-      "cpu": 0.512752564949856,
-      "memoryBytes": 882327552,
-      "confidence": "high"
-    },
     {
       "agentId": "c7a7e860fb8d6d2c",
       "processName": "Codex (Aperitif Renderer)",
@@ -35,7 +24,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002377812041388791,
+      "cpu": 0.002363367799113737,
       "memoryBytes": 81510400,
       "confidence": "low"
     },
@@ -46,8 +35,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.048522226969590014,
-      "memoryBytes": 128204800,
+      "cpu": 0.04843057607090104,
+      "memoryBytes": 128958464,
       "confidence": "low"
     },
     {
@@ -57,7 +46,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000009935469128013551,
+      "cpu": 0.000009919257246017419,
       "memoryBytes": 7585792,
       "confidence": "low"
     },
@@ -68,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.000004967734564006776,
+      "cpu": 0.000004959628623008709,
       "memoryBytes": 7307264,
       "confidence": "low"
     },
@@ -79,8 +68,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.002220382357368659,
-      "memoryBytes": 99254272,
+      "cpu": 0.0022067211489910795,
+      "memoryBytes": 99336192,
       "confidence": "low"
     },
     {
@@ -90,8 +79,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 1.1577481778051535,
-      "memoryBytes": 118276096,
+      "cpu": 1.1554118513301534,
+      "memoryBytes": 118325248,
       "confidence": "low"
     },
     {
@@ -101,18 +90,29 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.10874140232009033,
-      "memoryBytes": 78495744,
+      "cpu": 0.10873643435669238,
+      "memoryBytes": 78561280,
+      "confidence": "low"
+    },
+    {
+      "agentId": "97f5e0cecd2d4629",
+      "processName": "Codex (Aperitif)",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.004225757915292762,
+      "memoryBytes": 36765696,
       "confidence": "low"
     }
   ],
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 5646554238,
-      "inputTokens": 67885558,
-      "outputTokens": 13660834,
-      "costUSD": 3315.520962399998
+      "totalTokens": 5649308494,
+      "inputTokens": 67908519,
+      "outputTokens": 13667578,
+      "costUSD": 3317.064230799998
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-21T05:53:31.895Z"
+  "receivedAt": "2026-12-21T05:58:56.120Z"
 }
