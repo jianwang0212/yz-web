@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "local-html-dashboard",
-  "syncedAt": "2026-12-21T01:42:38.984Z",
+  "syncedAt": "2026-12-21T01:48:04.310Z",
   "machine": {
     "id": "macbookpro",
     "name": "MacBookPro",
@@ -9,12 +9,12 @@
   },
   "summary": {
     "activeAgents": 34,
-    "todayTokens": 86840857,
-    "weekTokens": 5521291716,
-    "totalTokens": 15515633167,
-    "estimatedCostUsd": 7903.0568883,
-    "cpu": 12.414781960095446,
-    "memoryBytes": 5149384704
+    "todayTokens": 93619722,
+    "weekTokens": 5528070581,
+    "totalTokens": 15522412032,
+    "estimatedCostUsd": 7906.5075471,
+    "cpu": 10.13975997781122,
+    "memoryBytes": 4918870016
   },
   "agents": [
     {
@@ -24,20 +24,9 @@
       "sessionId": "01a28946-bdbc-7b92-b683-68184abad865",
       "sessionTitle": "你对我的 dashboard 有什么看法呢? 我有一个 fundOS, 还有个 broker dashboard, 把这两个放在一起怎么样?",
       "workspaceLabel": "Docking2611",
-      "cpu": 0.5158976471340203,
-      "memoryBytes": 936460288,
+      "cpu": 0.5166657218978515,
+      "memoryBytes": 937623552,
       "confidence": "high"
-    },
-    {
-      "agentId": "a0ae88f168e01f94",
-      "processName": "Codex (Aperitif Renderer)",
-      "status": "idle",
-      "sessionId": null,
-      "sessionTitle": null,
-      "workspaceLabel": "/",
-      "cpu": 0.007042253521126761,
-      "memoryBytes": 60375040,
-      "confidence": "low"
     },
     {
       "agentId": "c7a7e860fb8d6d2c",
@@ -46,7 +35,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0026039652460876066,
+      "cpu": 0.0025825917970747673,
       "memoryBytes": 73711616,
       "confidence": "low"
     },
@@ -57,8 +46,8 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.04037435223141775,
-      "memoryBytes": 130908160,
+      "cpu": 0.040273089904878795,
+      "memoryBytes": 131252224,
       "confidence": "low"
     },
     {
@@ -68,7 +57,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00001073796676599286,
+      "cpu": 0.000010719492324843494,
       "memoryBytes": 7634944,
       "confidence": "low"
     },
@@ -79,19 +68,30 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.00000536898338299643,
+      "cpu": 0.000005359746162421747,
       "memoryBytes": 7307264,
       "confidence": "low"
     },
     {
-      "agentId": "036d26fdfeed53db",
-      "processName": "codex",
-      "status": "running",
+      "agentId": "5d6ad684e2102f8c",
+      "processName": "Codex (Aperitif Renderer)",
+      "status": "idle",
       "sessionId": null,
       "sessionTitle": null,
-      "workspaceLabel": "agy-forecast-p0-20261220",
-      "cpu": 3.379194630872483,
-      "memoryBytes": 532684800,
+      "workspaceLabel": "/",
+      "cpu": 0.09310344827586207,
+      "memoryBytes": 69713920,
+      "confidence": "low"
+    },
+    {
+      "agentId": "c4b4797cc36790bc",
+      "processName": "agy",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "agy-hk-delivery-export-20261220",
+      "cpu": 1.0353356890459364,
+      "memoryBytes": 293814272,
       "confidence": "low"
     },
     {
@@ -101,7 +101,7 @@
       "sessionId": null,
       "sessionTitle": null,
       "workspaceLabel": "/",
-      "cpu": 0.0023884514435695537,
+      "cpu": 0.002394523828114833,
       "memoryBytes": 131596288,
       "confidence": "low"
     }
@@ -109,10 +109,10 @@
   "models": [
     {
       "model": "gpt-6.3-astra",
-      "totalTokens": 5524427303,
-      "inputTokens": 65614731,
-      "outputTokens": 13289500,
-      "costUSD": 3234.7070767999985
+      "totalTokens": 5531206168,
+      "inputTokens": 65649175,
+      "outputTokens": 13301554,
+      "costUSD": 3238.1577355999984
     },
     {
       "model": "gpt-6.1-sol",
@@ -155,5 +155,5 @@
     "processWatcher": "ok",
     "logWatcher": "ok"
   },
-  "receivedAt": "2026-12-21T01:42:41.839Z"
+  "receivedAt": "2026-12-21T01:48:07.288Z"
 }
